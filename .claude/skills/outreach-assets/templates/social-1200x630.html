@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1200">
+<meta name="robots" content="noindex,nofollow">
+<meta name="outreach:kind" content="social">
+<meta name="outreach:size" content="1200x630">
+<title>{{service}} | {{biz.name}}</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+@page{size:1200px 630px;margin:0}
+{{{css}}}
+.canvas{width:1200px;height:630px;display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:56px;align-items:center;padding:78px 84px 70px 88px}
+.left{position:relative;z-index:1;min-width:0}
+.left .eyebrow{font-size:15px}
+.left h1{font-size:{{h1Size}}px;line-height:1.04;letter-spacing:-.02em;margin-top:18px;text-wrap:balance}
+.left .tag{font-family:var(--serif);font-weight:500;font-size:28px;color:var(--mist);margin-top:18px;letter-spacing:-.01em}
+.row{display:flex;align-items:center;gap:26px;margin-top:36px;flex-wrap:wrap}
+.pill{font-size:30px;padding:14px 34px;box-shadow:0 18px 40px -22px rgba(63,224,208,.7)}
+.lic{font-size:15px}
+.right{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:18px}
+.right .logo-tile{width:330px;border-radius:26px;padding:22px 28px;box-shadow:0 40px 90px -50px rgba(0,0,0,.95)}
+.name{font-size:15px;color:var(--mist);font-weight:500;letter-spacing:.04em;white-space:nowrap}
+.canvas .sample{top:auto;bottom:40px;font-size:13px;padding:6px 18px}
+</style>
+</head>
+<body>
+<main class="canvas">
+  <div class="frame" aria-hidden="true"></div>
+  {{{sampleBanner}}}
+  <div class="left">
+    <p class="eyebrow">{{biz.serviceArea}}</p>
+    <h1>{{service}}</h1>
+    <p class="tag">{{biz.tagline}}</p>
+    <div class="row">
+      <span class="pill">{{biz.phone}}</span>
+      <span class="lic">{{biz.licence}}</span>
+    </div>
+  </div>
+  <div class="right">
+    <div class="logo-tile"><img src="{{logo}}" alt="{{biz.name}}"></div>
+    <span class="name">{{biz.name}}</span>
+  </div>
+</main>
+</body>
+</html>

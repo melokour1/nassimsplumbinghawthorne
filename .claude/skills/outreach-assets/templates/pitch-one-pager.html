@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="outreach:kind" content="page">
+<meta name="outreach:onepage" content="true">
+<title>Website audit one-pager | {{biz.name}}</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+@page{size:Letter;margin:0}
+{{{css}}}
+.who{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:22px;align-items:start}
+.who p.body{font-size:11.5px;line-height:1.55}
+.who p.body b{color:var(--white)}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;font-size:10.5px}
+.kv dt{color:var(--steel);margin:0}
+.kv dd{color:var(--white);margin:0;font-weight:600}
+dl{margin:0}
+</style>
+</head>
+<body>
+<main class="page">
+  {{{sampleBanner}}}
+  <header class="head">
+    <div class="logo-tile"><img src="{{logo}}" alt="{{biz.name}}"></div>
+    <div class="head-main">
+      <p class="eyebrow">{{biz.tagline}}</p>
+      <h1>The website audit on one page</h1>
+      <p class="lede">What was checked, what was fixed, where the checklists stand now, and what is still needed from the owner.</p>
+    </div>
+    <address class="nap"><b>{{biz.name}}</b>{{biz.address}}<br>{{biz.phone}}<br>{{biz.licence}}</address>
+  </header>
+
+  <section class="sec who">
+    <div>
+      <p class="eyebrow">Who this is</p>
+      <p class="body" style="margin-top:8px"><b>{{biz.name}}</b> is a licensed plumbing business at {{biz.address}}, serving the {{biz.serviceArea}}. {{biz.tagline}}</p>
+      <p class="src">Source: {{biz.source}}</p>
+    </div>
+    <dl class="kv" style="margin-top:22px">
+      <dt>Phone</dt><dd>{{biz.phone}}</dd>
+      <dt>Licence</dt><dd>{{biz.licence}}</dd>
+      <dt>Service area</dt><dd>{{biz.serviceArea}}</dd>
+    </dl>
+  </section>
+
+  <section class="sec">
+    <p class="eyebrow">The scores</p>
+    <div class="scores" style="margin-top:9px">
+      {{{scoreCards}}}
+    </div>
+  </section>
+
+  <section class="sec cols">
+    <div>
+      <p class="eyebrow">What was audited</p>
+      <div style="margin-top:8px">{{{auditedBlock}}}</div>
+    </div>
+    <div>
+      <p class="eyebrow">What was fixed</p>
+      <div style="margin-top:8px">{{{fixedBlock}}}</div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <p class="eyebrow">What the owner needs to supply next</p>
+    <div style="margin-top:9px">{{{needsBlock}}}</div>
+  </section>
+
+  <footer class="foot">
+    <div>
+      <p class="honest">{{honestLine}} Search engines decide what they show and where.</p>
+      <p class="rule">{{figureRule}} No figure here is an estimate.</p>
+    </div>
+    <p class="meta">Prepared {{prepared}}<br>{{biz.name}} · {{biz.phone}}</p>
+  </footer>
+</main>
+</body>
+</html>

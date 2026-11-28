@@ -1,0 +1,356 @@
+{
+  "version": 1,
+  "updated": "2026-11-28",
+  "about": "Shared contract for citations-write (reads it) and citations-check (enforces it). One entry per directory. HONESTY RULE: no limit or category list in this file was read from the directory's own help pages during this run (the run allows no web lookups), so every one is marked \"unverified\". Each unverified limit is deliberately conservative: it is set at or below the figure the author recalls, so copy that fits here should fit the real form. Each unverified category list is a best recollection of the directory's own labels and must be confirmed in the directory's category picker by the owner. When the owner confirms a value, change it here, set confidence to \"documented\" and put the help-page URL that was actually read in the note.",
+  "confidenceValues": {
+    "documented": "Read on the directory's own help page; the URL is in the note.",
+    "unverified": "Not read from a source in this run. Conservative value or best recollection. Listed in ownerMustConfirm."
+  },
+  "draftFields": {
+    "name": "## Business name",
+    "address": "## Address",
+    "phone": "## Phone",
+    "licence": "## Licence",
+    "website": "## Website",
+    "hours": "## Hours",
+    "primaryCategory": "## Primary category",
+    "secondaryCategories": "## Secondary categories",
+    "shortDescription": "## Short description",
+    "longDescription": "## Long description",
+    "services": "## Services"
+  },
+  "unknownAllowed": ["website", "hours", "email"],
+  "unknownText": "UNKNOWN — see reports/needs-from-owner.md",
+  "limitKeys": {
+    "name": "Maximum characters in the business name.",
+    "shortDescription": "Maximum characters in the short description (spaces and punctuation count).",
+    "longDescription": "Maximum characters in the long description (spaces, punctuation and line breaks count).",
+    "serviceItem": "Maximum characters in one Services entry.",
+    "servicesMax": "Maximum number of Services entries.",
+    "secondaryCategoriesMax": "Maximum number of secondary categories."
+  },
+  "directories": {
+    "google-business-profile": {
+      "displayName": "Google Business Profile",
+      "fields": {
+        "name": "Business name",
+        "address": "Business location (address)",
+        "phone": "Phone number",
+        "website": "Website",
+        "hours": "Hours (structured days and times)",
+        "primaryCategory": "Business category (primary)",
+        "secondaryCategories": "Additional categories",
+        "shortDescription": "No separate field. Use as the opening of the description if the owner prefers the shorter version",
+        "longDescription": "Description (\"From the business\")",
+        "services": "Services (custom service names under the category)",
+        "licence": "No dedicated field. Stated in the description"
+      },
+      "limits": {
+        "name": { "max": 50, "confidence": "unverified", "note": "Conservative. The name is 21 characters, so any plausible limit fits." },
+        "shortDescription": { "max": 250, "confidence": "unverified", "note": "Conservative. Not a separate form field; recalled as roughly the part of the description shown before it is cut off." },
+        "longDescription": { "max": 750, "confidence": "unverified", "note": "Recalled figure for the business description, not read from Google's help page in this run." },
+        "serviceItem": { "max": 40, "confidence": "unverified", "note": "Conservative; long enough for the longest service name in AGENTS.md (31 characters)." },
+        "servicesMax": { "max": 20, "confidence": "unverified", "note": "Set to the 20 services in AGENTS.md; the real cap is not known." },
+        "secondaryCategoriesMax": { "max": 9, "confidence": "unverified", "note": "Recalled figure for additional categories, not read from a source in this run." }
+      },
+      "categories": {
+        "primary": ["Plumber"],
+        "secondary": ["Drainage service", "Gas installation service", "Hot water system supplier", "Water softening equipment supplier", "Bathroom remodeler", "Kitchen remodeler"],
+        "confidence": "unverified",
+        "note": "Best recollection of Google's category labels. Confirm each one in the profile's category picker; pick only categories for work the business really does."
+      },
+      "requiredFields": ["name", "address", "phone", "licence", "website", "hours", "primaryCategory", "secondaryCategories", "shortDescription", "longDescription", "services"]
+    },
+    "yelp": {
+      "displayName": "Yelp",
+      "fields": {
+        "name": "Business name",
+        "address": "Address",
+        "phone": "Phone",
+        "website": "Web address",
+        "hours": "Hours (structured days and times)",
+        "primaryCategory": "Categories (first)",
+        "secondaryCategories": "Categories (others)",
+        "shortDescription": "Short intro where the form offers one",
+        "longDescription": "From the business: Specialties",
+        "services": "Services offered",
+        "licence": "No dedicated free field assumed. Stated in the description"
+      },
+      "limits": {
+        "name": { "max": 50, "confidence": "unverified", "note": "Conservative. The name is 21 characters." },
+        "shortDescription": { "max": 150, "confidence": "unverified", "note": "Conservative." },
+        "longDescription": { "max": 1000, "confidence": "unverified", "note": "Conservative; set below the figure recalled for the Specialties section." },
+        "serviceItem": { "max": 40, "confidence": "unverified", "note": "Conservative." },
+        "servicesMax": { "max": 20, "confidence": "unverified", "note": "Set to the 20 services in AGENTS.md; the real cap is not known." },
+        "secondaryCategoriesMax": { "max": 2, "confidence": "unverified", "note": "Recalled as three categories in total (one primary, two more)." }
+      },
+      "categories": {
+        "primary": ["Plumbing"],
+        "secondary": ["Water Heater Installation/Repair", "Hydro-jetting", "Backflow Services", "Water Purification Services"],
+        "confidence": "unverified",
+        "note": "Best recollection of Yelp's category labels. Confirm in Yelp for Business."
+      },
+      "requiredFields": ["name", "address", "phone", "licence", "website", "hours", "primaryCategory", "secondaryCategories", "shortDescription", "longDescription", "services"]
+    },
+    "bing-places": {
+      "displayName": "Bing Places",
+      "fields": {
+        "name": "Business name",
+        "address": "Address",
+        "phone": "Phone",
+        "website": "Website",
+        "hours": "Working hours (structured days and times)",
+        "primaryCategory": "Primary category",
+        "secondaryCategories": "Other categories",
+        "shortDescription": "Short intro where the form offers one",
+        "longDescription": "Description",
+        "services": "Services / specialities where the form offers them",
+        "licence": "No dedicated field assumed. Stated in the description"
+      },
+      "limits": {
+        "name": { "max": 50, "confidence": "unverified", "note": "Conservative. The name is 21 characters." },
+        "shortDescription": { "max": 150, "confidence": "unverified", "note": "Conservative." },
+        "longDescription": { "max": 500, "confidence": "unverified", "note": "Conservative; the real limit is not known." },
+        "serviceItem": { "max": 40, "confidence": "unverified", "note": "Conservative." },
+        "servicesMax": { "max": 20, "confidence": "unverified", "note": "Set to the 20 services in AGENTS.md; the real cap is not known." },
+        "secondaryCategoriesMax": { "max": 3, "confidence": "unverified", "note": "Conservative; the real cap is not known." }
+      },
+      "categories": {
+        "primary": ["Plumbers"],
+        "secondary": ["Plumbing Contractors", "Water Heaters", "Drain Cleaning"],
+        "confidence": "unverified",
+        "note": "Label spellings are a guess. Confirm the exact labels in the Bing Places category search."
+      },
+      "requiredFields": ["name", "address", "phone", "licence", "website", "hours", "primaryCategory", "secondaryCategories", "shortDescription", "longDescription", "services"]
+    },
+    "apple-business-connect": {
+      "displayName": "Apple Business Connect",
+      "fields": {
+        "name": "Location name",
+        "address": "Address",
+        "phone": "Phone",
+        "website": "Website",
+        "hours": "Hours (structured days and times)",
+        "primaryCategory": "Primary category",
+        "secondaryCategories": "Additional categories",
+        "shortDescription": "Short intro where the form offers one",
+        "longDescription": "About (description shown on the place card)",
+        "services": "No dedicated list assumed. Kept for the owner's reference",
+        "licence": "No dedicated field assumed. Stated in the description"
+      },
+      "limits": {
+        "name": { "max": 50, "confidence": "unverified", "note": "Conservative. The name is 21 characters." },
+        "shortDescription": { "max": 100, "confidence": "unverified", "note": "Conservative." },
+        "longDescription": { "max": 500, "confidence": "unverified", "note": "Recalled figure for the About text, not read from Apple's help page in this run." },
+        "serviceItem": { "max": 40, "confidence": "unverified", "note": "Conservative." },
+        "servicesMax": { "max": 20, "confidence": "unverified", "note": "Set to the 20 services in AGENTS.md; the real cap is not known." },
+        "secondaryCategoriesMax": { "max": 2, "confidence": "unverified", "note": "Conservative; the real cap is not known." }
+      },
+      "categories": {
+        "primary": ["Plumber"],
+        "secondary": [],
+        "confidence": "unverified",
+        "note": "Only the primary label is recalled. No secondary labels are known, so drafts write None until the owner supplies the labels Apple offers."
+      },
+      "requiredFields": ["name", "address", "phone", "licence", "website", "hours", "primaryCategory", "secondaryCategories", "shortDescription", "longDescription", "services"]
+    },
+    "yellow-pages": {
+      "displayName": "Yellow Pages (YP.com)",
+      "fields": {
+        "name": "Business name",
+        "address": "Address",
+        "phone": "Phone",
+        "website": "Website",
+        "hours": "Hours (structured days and times)",
+        "primaryCategory": "Primary category (heading)",
+        "secondaryCategories": "Additional categories",
+        "shortDescription": "Slogan / short intro where the form offers one",
+        "longDescription": "General info (business description)",
+        "services": "Services / products",
+        "licence": "No dedicated field assumed. Stated in the description"
+      },
+      "limits": {
+        "name": { "max": 50, "confidence": "unverified", "note": "Conservative. The name is 21 characters." },
+        "shortDescription": { "max": 150, "confidence": "unverified", "note": "Conservative." },
+        "longDescription": { "max": 500, "confidence": "unverified", "note": "Conservative; the real limit is not known." },
+        "serviceItem": { "max": 40, "confidence": "unverified", "note": "Conservative." },
+        "servicesMax": { "max": 20, "confidence": "unverified", "note": "Set to the 20 services in AGENTS.md; the real cap is not known." },
+        "secondaryCategoriesMax": { "max": 3, "confidence": "unverified", "note": "Conservative; the real cap is not known." }
+      },
+      "categories": {
+        "primary": ["Plumbers"],
+        "secondary": ["Plumbing-Drain & Sewer Cleaning", "Water Heater Repair", "Water Heaters", "Sewer Cleaners & Repairers"],
+        "confidence": "unverified",
+        "note": "Best recollection of YP heading names. Confirm the exact headings when claiming the listing."
+      },
+      "requiredFields": ["name", "address", "phone", "licence", "website", "hours", "primaryCategory", "secondaryCategories", "shortDescription", "longDescription", "services"]
+    },
+    "angi": {
+      "displayName": "Angi",
+      "fields": {
+        "name": "Business name",
+        "address": "Business address",
+        "phone": "Phone",
+        "website": "Website",
+        "hours": "Business hours (structured days and times)",
+        "primaryCategory": "Main service category",
+        "secondaryCategories": "Other service categories",
+        "shortDescription": "Short intro where the form offers one",
+        "longDescription": "Business description",
+        "services": "Services offered",
+        "licence": "Licence field where the profile offers one; also stated in the description"
+      },
+      "limits": {
+        "name": { "max": 50, "confidence": "unverified", "note": "Conservative. The name is 21 characters." },
+        "shortDescription": { "max": 150, "confidence": "unverified", "note": "Conservative." },
+        "longDescription": { "max": 500, "confidence": "unverified", "note": "Conservative; the real limit is not known." },
+        "serviceItem": { "max": 40, "confidence": "unverified", "note": "Conservative." },
+        "servicesMax": { "max": 20, "confidence": "unverified", "note": "Set to the 20 services in AGENTS.md; the real cap is not known." },
+        "secondaryCategoriesMax": { "max": 3, "confidence": "unverified", "note": "Conservative; the real cap is not known." }
+      },
+      "categories": {
+        "primary": ["Plumbing"],
+        "secondary": ["Drain Cleaning", "Water Heaters", "Sewer Cleaning", "Water Softeners"],
+        "confidence": "unverified",
+        "note": "Best recollection of Angi category names. Confirm in the Angi pro profile."
+      },
+      "requiredFields": ["name", "address", "phone", "licence", "website", "hours", "primaryCategory", "secondaryCategories", "shortDescription", "longDescription", "services"]
+    },
+    "nextdoor": {
+      "displayName": "Nextdoor",
+      "fields": {
+        "name": "Business name",
+        "address": "Address",
+        "phone": "Phone",
+        "website": "Website",
+        "hours": "Hours (structured days and times)",
+        "primaryCategory": "Category",
+        "secondaryCategories": "Additional categories where offered",
+        "shortDescription": "Short intro where the form offers one",
+        "longDescription": "Your story (business description)",
+        "services": "No dedicated list assumed. Kept for the owner's reference",
+        "licence": "No dedicated field assumed. Stated in the description"
+      },
+      "limits": {
+        "name": { "max": 50, "confidence": "unverified", "note": "Conservative. The name is 21 characters." },
+        "shortDescription": { "max": 150, "confidence": "unverified", "note": "Conservative." },
+        "longDescription": { "max": 500, "confidence": "unverified", "note": "Conservative; the real limit is not known." },
+        "serviceItem": { "max": 40, "confidence": "unverified", "note": "Conservative." },
+        "servicesMax": { "max": 20, "confidence": "unverified", "note": "Set to the 20 services in AGENTS.md; the real cap is not known." },
+        "secondaryCategoriesMax": { "max": 1, "confidence": "unverified", "note": "Conservative; the real cap is not known." }
+      },
+      "categories": {
+        "primary": ["Plumber"],
+        "secondary": ["Water Heater Installation & Repair"],
+        "confidence": "unverified",
+        "note": "Label spellings are a guess. Confirm in the Nextdoor business page category picker."
+      },
+      "requiredFields": ["name", "address", "phone", "licence", "website", "hours", "primaryCategory", "secondaryCategories", "shortDescription", "longDescription", "services"]
+    },
+    "bbb": {
+      "displayName": "Better Business Bureau (BBB)",
+      "fields": {
+        "name": "Business name",
+        "address": "Business address",
+        "phone": "Phone",
+        "website": "Website",
+        "hours": "Hours of operation (structured days and times)",
+        "primaryCategory": "Primary business category",
+        "secondaryCategories": "Additional categories",
+        "shortDescription": "Short intro where the form offers one",
+        "longDescription": "Business description / overview",
+        "services": "Products and services",
+        "licence": "Licensing information; also stated in the description"
+      },
+      "limits": {
+        "name": { "max": 50, "confidence": "unverified", "note": "Conservative. The name is 21 characters." },
+        "shortDescription": { "max": 150, "confidence": "unverified", "note": "Conservative." },
+        "longDescription": { "max": 500, "confidence": "unverified", "note": "Conservative; the real limit is not known." },
+        "serviceItem": { "max": 40, "confidence": "unverified", "note": "Conservative." },
+        "servicesMax": { "max": 20, "confidence": "unverified", "note": "Set to the 20 services in AGENTS.md; the real cap is not known." },
+        "secondaryCategoriesMax": { "max": 2, "confidence": "unverified", "note": "Conservative; the real cap is not known." }
+      },
+      "categories": {
+        "primary": ["Plumber"],
+        "secondary": ["Drain Cleaning", "Water Heaters", "Sewer Contractors"],
+        "confidence": "unverified",
+        "note": "Best recollection of BBB category names. Confirm with the local BBB when the profile is created. Never write that the business is BBB accredited or rated."
+      },
+      "requiredFields": ["name", "address", "phone", "licence", "website", "hours", "primaryCategory", "secondaryCategories", "shortDescription", "longDescription", "services"]
+    },
+    "thumbtack": {
+      "displayName": "Thumbtack",
+      "fields": {
+        "name": "Business name",
+        "address": "Business address",
+        "phone": "Phone",
+        "website": "Website",
+        "hours": "Availability (structured days and times)",
+        "primaryCategory": "Main service",
+        "secondaryCategories": "Other services offered",
+        "shortDescription": "Short intro where the form offers one",
+        "longDescription": "Introduction (business description)",
+        "services": "Services selected on the profile",
+        "licence": "Licence / credentials section; also stated in the description"
+      },
+      "limits": {
+        "name": { "max": 50, "confidence": "unverified", "note": "Conservative. The name is 21 characters." },
+        "shortDescription": { "max": 150, "confidence": "unverified", "note": "Conservative." },
+        "longDescription": { "max": 500, "confidence": "unverified", "note": "Conservative; the real limit is not known. The form may also set a minimum length, which is not known either." },
+        "serviceItem": { "max": 40, "confidence": "unverified", "note": "Conservative." },
+        "servicesMax": { "max": 20, "confidence": "unverified", "note": "Set to the 20 services in AGENTS.md; the real cap is not known." },
+        "secondaryCategoriesMax": { "max": 3, "confidence": "unverified", "note": "Conservative; the real cap is not known." }
+      },
+      "categories": {
+        "primary": ["Plumbing"],
+        "secondary": ["Plumbing Drain Repair", "Plumbing Pipe Repair", "Water Heater Installation or Replacement", "Water Heater Repair or Maintenance", "Toilet Repair"],
+        "confidence": "unverified",
+        "note": "Best recollection of Thumbtack service names. Confirm in the Thumbtack service picker."
+      },
+      "requiredFields": ["name", "address", "phone", "licence", "website", "hours", "primaryCategory", "secondaryCategories", "shortDescription", "longDescription", "services"]
+    },
+    "facebook": {
+      "displayName": "Facebook Page",
+      "fields": {
+        "name": "Page name",
+        "address": "Address",
+        "phone": "Phone",
+        "website": "Website",
+        "hours": "Hours (structured, or the \"no hours available\" option)",
+        "primaryCategory": "Category (first)",
+        "secondaryCategories": "Categories (others)",
+        "shortDescription": "Bio / intro",
+        "longDescription": "About / additional information",
+        "services": "Services section",
+        "licence": "No dedicated field. Stated in the description"
+      },
+      "limits": {
+        "name": { "max": 50, "confidence": "unverified", "note": "Conservative. The name is 21 characters." },
+        "shortDescription": { "max": 100, "confidence": "unverified", "note": "Conservative; set just below the figure recalled for the Page bio." },
+        "longDescription": { "max": 255, "confidence": "unverified", "note": "Recalled figure for the About text, not read from Meta's help pages in this run." },
+        "serviceItem": { "max": 40, "confidence": "unverified", "note": "Conservative." },
+        "servicesMax": { "max": 20, "confidence": "unverified", "note": "Set to the 20 services in AGENTS.md; the real cap is not known." },
+        "secondaryCategoriesMax": { "max": 2, "confidence": "unverified", "note": "Recalled as three categories in total (one primary, two more)." }
+      },
+      "categories": {
+        "primary": ["Plumbing Service"],
+        "secondary": ["Contractor", "Water Heater Installation & Repair Service"],
+        "confidence": "unverified",
+        "note": "Best recollection of Facebook Page category labels. Confirm in the Page's category field."
+      },
+      "requiredFields": ["name", "address", "phone", "licence", "website", "hours", "primaryCategory", "secondaryCategories", "shortDescription", "longDescription", "services"]
+    }
+  },
+  "ownerMustConfirm": [
+    { "directory": "google-business-profile", "confirm": ["limits.name", "limits.shortDescription", "limits.longDescription", "limits.serviceItem", "limits.servicesMax", "limits.secondaryCategoriesMax", "categories.primary", "categories.secondary"], "how": "Open the profile editor; note the character counter under Description and the labels offered in the category picker." },
+    { "directory": "yelp", "confirm": ["limits.name", "limits.shortDescription", "limits.longDescription", "limits.serviceItem", "limits.servicesMax", "limits.secondaryCategoriesMax", "categories.primary", "categories.secondary"], "how": "In Yelp for Business, note the counter on the Specialties box and the category labels offered." },
+    { "directory": "bing-places", "confirm": ["limits.name", "limits.shortDescription", "limits.longDescription", "limits.serviceItem", "limits.servicesMax", "limits.secondaryCategoriesMax", "categories.primary", "categories.secondary"], "how": "In Bing Places, note the description counter and search the category list for the exact plumber labels." },
+    { "directory": "apple-business-connect", "confirm": ["limits.name", "limits.shortDescription", "limits.longDescription", "limits.serviceItem", "limits.servicesMax", "limits.secondaryCategoriesMax", "categories.primary", "categories.secondary"], "how": "In Apple Business Connect, note the About counter and the primary and additional category labels offered." },
+    { "directory": "yellow-pages", "confirm": ["limits.name", "limits.shortDescription", "limits.longDescription", "limits.serviceItem", "limits.servicesMax", "limits.secondaryCategoriesMax", "categories.primary", "categories.secondary"], "how": "When claiming the YP listing, note the description limit and the heading names offered." },
+    { "directory": "angi", "confirm": ["limits.name", "limits.shortDescription", "limits.longDescription", "limits.serviceItem", "limits.servicesMax", "limits.secondaryCategoriesMax", "categories.primary", "categories.secondary"], "how": "In the Angi pro profile, note the description limit and the service categories offered." },
+    { "directory": "nextdoor", "confirm": ["limits.name", "limits.shortDescription", "limits.longDescription", "limits.serviceItem", "limits.servicesMax", "limits.secondaryCategoriesMax", "categories.primary", "categories.secondary"], "how": "On the Nextdoor business page, note the story limit and the categories offered." },
+    { "directory": "bbb", "confirm": ["limits.name", "limits.shortDescription", "limits.longDescription", "limits.serviceItem", "limits.servicesMax", "limits.secondaryCategoriesMax", "categories.primary", "categories.secondary"], "how": "Ask the local BBB or check the profile form for the description limit and category names." },
+    { "directory": "thumbtack", "confirm": ["limits.name", "limits.shortDescription", "limits.longDescription", "limits.serviceItem", "limits.servicesMax", "limits.secondaryCategoriesMax", "categories.primary", "categories.secondary"], "how": "In the Thumbtack profile, note the introduction limit (and any minimum) and the service names offered." },
+    { "directory": "facebook", "confirm": ["limits.name", "limits.shortDescription", "limits.longDescription", "limits.serviceItem", "limits.servicesMax", "limits.secondaryCategoriesMax", "categories.primary", "categories.secondary"], "how": "In the Page's About section, note the bio and About counters and the category labels offered." }
+  ]
+}

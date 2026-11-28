@@ -1,0 +1,1752 @@
+{
+  "figureRule": "Figures come only from this repo's own audit reports.",
+  "sample": true,
+  "prepared": "2099-01-01",
+  "beforeRef": "origin/main",
+  "business": {
+    "name": {
+      "text": "Nassim's Plumbing LLC",
+      "source": "AGENTS.md"
+    },
+    "address": {
+      "text": "4249 W 138th St #B, Hawthorne, CA 90250",
+      "source": "AGENTS.md"
+    },
+    "phone": {
+      "text": "(310) 617-9503",
+      "source": "AGENTS.md"
+    },
+    "phoneLink": {
+      "text": "tel:+13106179503",
+      "source": "AGENTS.md"
+    },
+    "licence": {
+      "text": "CA Lic. No 1155035",
+      "source": "AGENTS.md"
+    },
+    "serviceArea": {
+      "text": "South Bay, Los Angeles County, CA",
+      "source": "AGENTS.md"
+    },
+    "tagline": {
+      "text": "Quality Work. Honest Service.",
+      "source": "AGENTS.md"
+    },
+    "services": [
+      {
+        "name": {
+          "text": "Emergency Plumbing",
+          "source": "AGENTS.md"
+        },
+        "slug": "emergency-plumbing"
+      },
+      {
+        "name": {
+          "text": "Drain Cleaning",
+          "source": "AGENTS.md"
+        },
+        "slug": "drain-cleaning"
+      },
+      {
+        "name": {
+          "text": "Hydro Jetting",
+          "source": "AGENTS.md"
+        },
+        "slug": "hydro-jetting"
+      },
+      {
+        "name": {
+          "text": "Sewer Line Repair & Replacement",
+          "source": "AGENTS.md"
+        },
+        "slug": "sewer-line-repair"
+      },
+      {
+        "name": {
+          "text": "Water Leak Detection",
+          "source": "AGENTS.md"
+        },
+        "slug": "water-leak-detection"
+      },
+      {
+        "name": {
+          "text": "Slab Leak Repair",
+          "source": "AGENTS.md"
+        },
+        "slug": "slab-leak-repair"
+      },
+      {
+        "name": {
+          "text": "Repiping",
+          "source": "AGENTS.md"
+        },
+        "slug": "repiping"
+      },
+      {
+        "name": {
+          "text": "Water Heaters",
+          "source": "AGENTS.md"
+        },
+        "slug": "water-heaters"
+      },
+      {
+        "name": {
+          "text": "Tankless Water Heaters",
+          "source": "AGENTS.md"
+        },
+        "slug": "tankless-water-heaters"
+      },
+      {
+        "name": {
+          "text": "Boiler Repair & Install",
+          "source": "AGENTS.md"
+        },
+        "slug": "boiler-repair"
+      },
+      {
+        "name": {
+          "text": "Gas Line Repair",
+          "source": "AGENTS.md"
+        },
+        "slug": "gas-line-repair"
+      },
+      {
+        "name": {
+          "text": "Backflow Prevention",
+          "source": "AGENTS.md"
+        },
+        "slug": "backflow-prevention"
+      },
+      {
+        "name": {
+          "text": "Toilet Repair & Installation",
+          "source": "AGENTS.md"
+        },
+        "slug": "toilet-repair"
+      },
+      {
+        "name": {
+          "text": "Shower Installation",
+          "source": "AGENTS.md"
+        },
+        "slug": "shower-installation"
+      },
+      {
+        "name": {
+          "text": "Garbage Disposal Installation",
+          "source": "AGENTS.md"
+        },
+        "slug": "garbage-disposal"
+      },
+      {
+        "name": {
+          "text": "Bathroom & Kitchen Remodeling",
+          "source": "AGENTS.md"
+        },
+        "slug": "bathroom-kitchen-remodeling"
+      },
+      {
+        "name": {
+          "text": "Water Filtration",
+          "source": "AGENTS.md"
+        },
+        "slug": "water-filtration"
+      },
+      {
+        "name": {
+          "text": "Water Softeners",
+          "source": "AGENTS.md"
+        },
+        "slug": "water-softeners"
+      },
+      {
+        "name": {
+          "text": "Commercial Plumbing",
+          "source": "AGENTS.md"
+        },
+        "slug": "commercial-plumbing"
+      },
+      {
+        "name": {
+          "text": "Service Agreements",
+          "source": "AGENTS.md"
+        },
+        "slug": "service-agreements"
+      }
+    ]
+  },
+  "siteUrl": {
+    "text": "",
+    "source": "tools/build-services.cjs"
+  },
+  "audits": {
+    "design": {
+      "before": {
+        "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/before.json",
+        "found": true,
+        "label": {
+          "text": "SAMPLE-BEFORE (fake data, not a real audit)",
+          "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/before.json"
+        },
+        "date": "2099-01-01",
+        "itemsTotal": {
+          "value": 11,
+          "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/before.json"
+        },
+        "itemsPassed": {
+          "value": 5,
+          "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/before.json"
+        },
+        "score": {
+          "value": 45,
+          "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/before.json"
+        },
+        "averagePageScore": null,
+        "pagesAudited": {
+          "value": 3,
+          "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/before.json"
+        }
+      },
+      "after": {
+        "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json",
+        "found": true,
+        "label": {
+          "text": "SAMPLE-AFTER (fake data, not a real audit)",
+          "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
+        },
+        "date": "2099-01-01",
+        "itemsTotal": {
+          "value": 11,
+          "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
+        },
+        "itemsPassed": {
+          "value": 10,
+          "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
+        },
+        "score": {
+          "value": 91,
+          "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
+        },
+        "averagePageScore": null,
+        "pagesAudited": {
+          "value": 5,
+          "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
+        }
+      },
+      "items": [
+        {
+          "id": {
+            "value": 1,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
+          },
+          "label": {
+            "text": "Colors match brief tokens",
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
+          },
+          "before": {
+            "passed": {
+              "value": 2,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/before.json"
+            },
+            "total": {
+              "value": 3,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/before.json"
+            }
+          },
+          "after": {
+            "passed": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
+            },
+            "total": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
+            }
+          },
+          "status": "fixed"
+        },
+        {
+          "id": {
+            "value": 2,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
+          },
+          "label": {
+            "text": "Fraunces and Inter per the scale",
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
+          },
+          "before": {
+            "passed": {
+              "value": 3,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/before.json"
+            },
+            "total": {
+              "value": 3,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/before.json"
+            }
+          },
+          "after": {
+            "passed": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
+            },
+            "total": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
+            }
+          },
+          "status": "passing"
+        },
+        {
+          "id": {
+            "value": 3,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
+          },
+          "label": {
+            "text": "Contrast meets WCAG AA",
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
+          },
+          "before": {
+            "passed": {
+              "value": 0,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/before.json"
+            },
+            "total": {
+              "value": 3,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/before.json"
+            }
+          },
+          "after": {
+            "passed": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
+            },
+            "total": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
+            }
+          },
+          "status": "fixed"
+        },
+        {
+          "id": {
+            "value": 4,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
+          },
+          "label": {
+            "text": "No clipped or overflowing text",
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
+          },
+          "before": {
+            "passed": {
+              "value": 0,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/before.json"
+            },
+            "total": {
+              "value": 3,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/before.json"
+            }
+          },
+          "after": {
+            "passed": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
+            },
+            "total": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
+            }
+          },
+          "status": "fixed"
+        },
+        {
+          "id": {
+            "value": 5,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
+          },
+          "label": {
+            "text": "Logo per the brief",
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
+          },
+          "before": {
+            "passed": {
+              "value": 3,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/before.json"
+            },
+            "total": {
+              "value": 3,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/before.json"
+            }
+          },
+          "after": {
+            "passed": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
+            },
+            "total": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
+            }
+          },
+          "status": "passing"
+        },
+        {
+          "id": {
+            "value": 6,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
+          },
+          "label": {
+            "text": "Consistent spacing",
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
+          },
+          "before": {
+            "passed": {
+              "value": 0,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/before.json"
+            },
+            "total": {
+              "value": 3,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/before.json"
+            }
+          },
+          "after": {
+            "passed": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
+            },
+            "total": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
+            }
+          },
+          "status": "fixed"
+        },
+        {
+          "id": {
+            "value": 7,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
+          },
+          "label": {
+            "text": "One clear call to action above the fold",
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
+          },
+          "before": {
+            "passed": {
+              "value": 0,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/before.json"
+            },
+            "total": {
+              "value": 3,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/before.json"
+            }
+          },
+          "after": {
+            "passed": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
+            },
+            "total": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
+            }
+          },
+          "status": "fixed"
+        },
+        {
+          "id": {
+            "value": 8,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
+          },
+          "label": {
+            "text": "Phone shown and linked to tel",
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
+          },
+          "before": {
+            "passed": {
+              "value": 3,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/before.json"
+            },
+            "total": {
+              "value": 3,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/before.json"
+            }
+          },
+          "after": {
+            "passed": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
+            },
+            "total": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
+            }
+          },
+          "status": "passing"
+        },
+        {
+          "id": {
+            "value": 9,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
+          },
+          "label": {
+            "text": "License number shown",
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
+          },
+          "before": {
+            "passed": {
+              "value": 3,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/before.json"
+            },
+            "total": {
+              "value": 3,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/before.json"
+            }
+          },
+          "after": {
+            "passed": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
+            },
+            "total": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
+            }
+          },
+          "status": "passing"
+        },
+        {
+          "id": {
+            "value": 10,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
+          },
+          "label": {
+            "text": "No placeholder text",
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
+          },
+          "before": {
+            "passed": {
+              "value": 3,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/before.json"
+            },
+            "total": {
+              "value": 3,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/before.json"
+            }
+          },
+          "after": {
+            "passed": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
+            },
+            "total": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
+            }
+          },
+          "status": "passing"
+        },
+        {
+          "id": {
+            "value": 11,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
+          },
+          "label": {
+            "text": "No invented figures",
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
+          },
+          "before": {
+            "passed": {
+              "value": 0,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/before.json"
+            },
+            "total": {
+              "value": 3,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/before.json"
+            }
+          },
+          "after": {
+            "passed": {
+              "value": 0,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
+            },
+            "total": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
+            }
+          },
+          "status": "open"
+        }
+      ]
+    },
+    "seo": {
+      "before": {
+        "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json",
+        "found": true,
+        "label": {
+          "text": "SAMPLE-BEFORE (fake data, not a real audit)",
+          "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
+        },
+        "date": "2099-01-01",
+        "itemsTotal": {
+          "value": 16,
+          "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
+        },
+        "itemsPassed": {
+          "value": 6,
+          "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
+        },
+        "score": {
+          "value": 38,
+          "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
+        },
+        "averagePageScore": null,
+        "pagesAudited": {
+          "value": 3,
+          "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
+        }
+      },
+      "after": {
+        "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json",
+        "found": true,
+        "label": {
+          "text": "SAMPLE-AFTER (fake data, not a real audit)",
+          "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+        },
+        "date": "2099-01-01",
+        "itemsTotal": {
+          "value": 16,
+          "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+        },
+        "itemsPassed": {
+          "value": 14,
+          "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+        },
+        "score": {
+          "value": 88,
+          "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+        },
+        "averagePageScore": null,
+        "pagesAudited": {
+          "value": 5,
+          "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+        }
+      },
+      "items": [
+        {
+          "id": {
+            "value": 1,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+          },
+          "label": {
+            "text": "Unique title within length",
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+          },
+          "before": {
+            "passed": {
+              "value": 2,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
+            },
+            "total": {
+              "value": 3,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
+            }
+          },
+          "after": {
+            "passed": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+            },
+            "total": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+            }
+          },
+          "status": "fixed"
+        },
+        {
+          "id": {
+            "value": 2,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+          },
+          "label": {
+            "text": "Unique meta description within length",
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+          },
+          "before": {
+            "passed": {
+              "value": 0,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
+            },
+            "total": {
+              "value": 3,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
+            }
+          },
+          "after": {
+            "passed": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+            },
+            "total": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+            }
+          },
+          "status": "fixed"
+        },
+        {
+          "id": {
+            "value": 3,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+          },
+          "label": {
+            "text": "Exactly one H1",
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+          },
+          "before": {
+            "passed": {
+              "value": 3,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
+            },
+            "total": {
+              "value": 3,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
+            }
+          },
+          "after": {
+            "passed": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+            },
+            "total": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+            }
+          },
+          "status": "passing"
+        },
+        {
+          "id": {
+            "value": 4,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+          },
+          "label": {
+            "text": "H2-H6 in order",
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+          },
+          "before": {
+            "passed": {
+              "value": 0,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
+            },
+            "total": {
+              "value": 3,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
+            }
+          },
+          "after": {
+            "passed": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+            },
+            "total": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+            }
+          },
+          "status": "fixed"
+        },
+        {
+          "id": {
+            "value": 5,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+          },
+          "label": {
+            "text": "Alt text on every image",
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+          },
+          "before": {
+            "passed": {
+              "value": 3,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
+            },
+            "total": {
+              "value": 3,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
+            }
+          },
+          "after": {
+            "passed": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+            },
+            "total": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+            }
+          },
+          "status": "passing"
+        },
+        {
+          "id": {
+            "value": 6,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+          },
+          "label": {
+            "text": "Canonical tag",
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+          },
+          "before": {
+            "passed": {
+              "value": 0,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
+            },
+            "total": {
+              "value": 3,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
+            }
+          },
+          "after": {
+            "passed": {
+              "value": 0,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+            },
+            "total": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+            }
+          },
+          "status": "open"
+        },
+        {
+          "id": {
+            "value": 7,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+          },
+          "label": {
+            "text": "Plumber schema valid and matching the NAP",
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+          },
+          "before": {
+            "passed": {
+              "value": 3,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
+            },
+            "total": {
+              "value": 3,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
+            }
+          },
+          "after": {
+            "passed": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+            },
+            "total": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+            }
+          },
+          "status": "passing"
+        },
+        {
+          "id": {
+            "value": 8,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+          },
+          "label": {
+            "text": "Service schema on each service page",
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+          },
+          "before": {
+            "passed": {
+              "value": 0,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
+            },
+            "total": {
+              "value": 3,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
+            }
+          },
+          "after": {
+            "passed": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+            },
+            "total": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+            }
+          },
+          "status": "fixed"
+        },
+        {
+          "id": {
+            "value": 9,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+          },
+          "label": {
+            "text": "robots.txt correct",
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+          },
+          "before": {
+            "passed": {
+              "value": 0,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
+            },
+            "total": {
+              "value": 3,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
+            }
+          },
+          "after": {
+            "passed": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+            },
+            "total": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+            }
+          },
+          "status": "fixed"
+        },
+        {
+          "id": {
+            "value": 10,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+          },
+          "label": {
+            "text": "sitemap.xml lists every public page",
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+          },
+          "before": {
+            "passed": {
+              "value": 0,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
+            },
+            "total": {
+              "value": 3,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
+            }
+          },
+          "after": {
+            "passed": {
+              "value": 0,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+            },
+            "total": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+            }
+          },
+          "status": "open"
+        },
+        {
+          "id": {
+            "value": 11,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+          },
+          "label": {
+            "text": "admin.html and operator.html not indexable",
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+          },
+          "before": {
+            "passed": {
+              "value": 3,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
+            },
+            "total": {
+              "value": 3,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
+            }
+          },
+          "after": {
+            "passed": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+            },
+            "total": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+            }
+          },
+          "status": "passing"
+        },
+        {
+          "id": {
+            "value": 12,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+          },
+          "label": {
+            "text": "Internal links between service and city pages",
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+          },
+          "before": {
+            "passed": {
+              "value": 0,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
+            },
+            "total": {
+              "value": 3,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
+            }
+          },
+          "after": {
+            "passed": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+            },
+            "total": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+            }
+          },
+          "status": "fixed"
+        },
+        {
+          "id": {
+            "value": 13,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+          },
+          "label": {
+            "text": "No broken links",
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+          },
+          "before": {
+            "passed": {
+              "value": 3,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
+            },
+            "total": {
+              "value": 3,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
+            }
+          },
+          "after": {
+            "passed": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+            },
+            "total": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+            }
+          },
+          "status": "passing"
+        },
+        {
+          "id": {
+            "value": 14,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+          },
+          "label": {
+            "text": "Mobile viewport",
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+          },
+          "before": {
+            "passed": {
+              "value": 3,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
+            },
+            "total": {
+              "value": 3,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
+            }
+          },
+          "after": {
+            "passed": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+            },
+            "total": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+            }
+          },
+          "status": "passing"
+        },
+        {
+          "id": {
+            "value": 15,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+          },
+          "label": {
+            "text": "Open Graph tags",
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+          },
+          "before": {
+            "passed": {
+              "value": 0,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
+            },
+            "total": {
+              "value": 3,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
+            }
+          },
+          "after": {
+            "passed": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+            },
+            "total": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+            }
+          },
+          "status": "fixed"
+        },
+        {
+          "id": {
+            "value": 16,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+          },
+          "label": {
+            "text": "Page weight within budget",
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+          },
+          "before": {
+            "passed": {
+              "value": 0,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
+            },
+            "total": {
+              "value": 3,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
+            }
+          },
+          "after": {
+            "passed": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+            },
+            "total": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+            }
+          },
+          "status": "fixed"
+        }
+      ]
+    },
+    "geo": {
+      "before": {
+        "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/before.json",
+        "found": true,
+        "label": {
+          "text": "SAMPLE-BEFORE (fake data, not a real audit)",
+          "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/before.json"
+        },
+        "date": "2099-01-01",
+        "itemsTotal": {
+          "value": 7,
+          "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/before.json"
+        },
+        "itemsPassed": {
+          "value": 1,
+          "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/before.json"
+        },
+        "score": {
+          "value": 14,
+          "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/before.json"
+        },
+        "averagePageScore": {
+          "value": 29,
+          "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/before.json"
+        },
+        "pagesAudited": {
+          "value": 3,
+          "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/before.json"
+        }
+      },
+      "after": {
+        "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/after.json",
+        "found": true,
+        "label": {
+          "text": "SAMPLE-AFTER (fake data, not a real audit)",
+          "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/after.json"
+        },
+        "date": "2099-01-01",
+        "itemsTotal": {
+          "value": 7,
+          "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/after.json"
+        },
+        "itemsPassed": {
+          "value": 6,
+          "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/after.json"
+        },
+        "score": {
+          "value": 86,
+          "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/after.json"
+        },
+        "averagePageScore": {
+          "value": 86,
+          "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/after.json"
+        },
+        "pagesAudited": {
+          "value": 5,
+          "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/after.json"
+        }
+      },
+      "items": [
+        {
+          "id": {
+            "value": 1,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/after.json"
+          },
+          "label": {
+            "text": "Direct answer in the first two sentences",
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/after.json"
+          },
+          "before": {
+            "passed": {
+              "value": 0,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/before.json"
+            },
+            "total": {
+              "value": 3,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/before.json"
+            }
+          },
+          "after": {
+            "passed": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/after.json"
+            },
+            "total": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/after.json"
+            }
+          },
+          "status": "fixed"
+        },
+        {
+          "id": {
+            "value": 2,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/after.json"
+          },
+          "label": {
+            "text": "Business, service and city named plainly",
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/after.json"
+          },
+          "before": {
+            "passed": {
+              "value": 3,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/before.json"
+            },
+            "total": {
+              "value": 3,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/before.json"
+            }
+          },
+          "after": {
+            "passed": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/after.json"
+            },
+            "total": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/after.json"
+            }
+          },
+          "status": "passing"
+        },
+        {
+          "id": {
+            "value": 3,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/after.json"
+          },
+          "label": {
+            "text": "FAQ section with real customer questions",
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/after.json"
+          },
+          "before": {
+            "passed": {
+              "value": 0,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/before.json"
+            },
+            "total": {
+              "value": 3,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/before.json"
+            }
+          },
+          "after": {
+            "passed": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/after.json"
+            },
+            "total": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/after.json"
+            }
+          },
+          "status": "fixed"
+        },
+        {
+          "id": {
+            "value": 4,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/after.json"
+          },
+          "label": {
+            "text": "FAQ schema",
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/after.json"
+          },
+          "before": {
+            "passed": {
+              "value": 0,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/before.json"
+            },
+            "total": {
+              "value": 3,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/before.json"
+            }
+          },
+          "after": {
+            "passed": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/after.json"
+            },
+            "total": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/after.json"
+            }
+          },
+          "status": "fixed"
+        },
+        {
+          "id": {
+            "value": 5,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/after.json"
+          },
+          "label": {
+            "text": "No unsourced statistic",
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/after.json"
+          },
+          "before": {
+            "passed": {
+              "value": 0,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/before.json"
+            },
+            "total": {
+              "value": 3,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/before.json"
+            }
+          },
+          "after": {
+            "passed": {
+              "value": 0,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/after.json"
+            },
+            "total": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/after.json"
+            }
+          },
+          "status": "open"
+        },
+        {
+          "id": {
+            "value": 6,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/after.json"
+          },
+          "label": {
+            "text": "Visible last-updated date",
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/after.json"
+          },
+          "before": {
+            "passed": {
+              "value": 0,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/before.json"
+            },
+            "total": {
+              "value": 3,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/before.json"
+            }
+          },
+          "after": {
+            "passed": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/after.json"
+            },
+            "total": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/after.json"
+            }
+          },
+          "status": "fixed"
+        },
+        {
+          "id": {
+            "value": 7,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/after.json"
+          },
+          "label": {
+            "text": "No vague filler",
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/after.json"
+          },
+          "before": {
+            "passed": {
+              "value": 3,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/before.json"
+            },
+            "total": {
+              "value": 3,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/before.json"
+            }
+          },
+          "after": {
+            "passed": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/after.json"
+            },
+            "total": {
+              "value": 5,
+              "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/after.json"
+            }
+          },
+          "status": "passing"
+        }
+      ]
+    }
+  },
+  "pages": {
+    "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json, .claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json",
+    "basis": "audit",
+    "added": [
+      {
+        "text": "service-areas/sample-city-a.html",
+        "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json, .claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+      },
+      {
+        "text": "service-areas/sample-city-b.html",
+        "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json, .claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+      }
+    ],
+    "changed": [
+      {
+        "text": "index.html",
+        "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json, .claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+      },
+      {
+        "text": "services/index.html",
+        "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json, .claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+      },
+      {
+        "text": "services/sample-service-a.html",
+        "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json, .claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+      }
+    ]
+  },
+  "flags": [
+    {
+      "audit": "design",
+      "id": {
+        "value": 11,
+        "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
+      },
+      "label": {
+        "text": "No invented figures",
+        "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
+      },
+      "failing": {
+        "value": 5,
+        "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
+      },
+      "total": {
+        "value": 5,
+        "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
+      }
+    },
+    {
+      "audit": "seo",
+      "id": {
+        "value": 6,
+        "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+      },
+      "label": {
+        "text": "Canonical tag",
+        "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+      },
+      "failing": {
+        "value": 5,
+        "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+      },
+      "total": {
+        "value": 5,
+        "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+      }
+    },
+    {
+      "audit": "seo",
+      "id": {
+        "value": 10,
+        "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+      },
+      "label": {
+        "text": "sitemap.xml lists every public page",
+        "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+      },
+      "failing": {
+        "value": 5,
+        "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+      },
+      "total": {
+        "value": 5,
+        "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
+      }
+    },
+    {
+      "audit": "geo",
+      "id": {
+        "value": 5,
+        "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/after.json"
+      },
+      "label": {
+        "text": "No unsourced statistic",
+        "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/after.json"
+      },
+      "failing": {
+        "value": 5,
+        "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/after.json"
+      },
+      "total": {
+        "value": 5,
+        "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/after.json"
+      }
+    }
+  ],
+  "serp": [
+    {
+      "path": "index.html",
+      "before": {
+        "title": {
+          "text": "Nassim’s Plumbing — South Bay Plumber | Quality Work. Honest Service.",
+          "source": "git show origin/main:index.html"
+        },
+        "description": {
+          "text": "Licensed plumbing across the South Bay of Los Angeles. Drain cleaning, water heaters, leak detection, repiping and emergency service. CA Lic. No 1155035.",
+          "source": "git show origin/main:index.html"
+        }
+      },
+      "after": {
+        "title": {
+          "text": "Nassim’s Plumbing — South Bay Plumber | Quality Work. Honest Service.",
+          "source": "index.html"
+        },
+        "description": {
+          "text": "Licensed plumbing across the South Bay of Los Angeles. Drain cleaning, water heaters, leak detection, repiping and emergency service. CA Lic. No 1155035.",
+          "source": "index.html"
+        }
+      },
+      "beforeSource": "git show origin/main:index.html"
+    },
+    {
+      "path": "services/drain-cleaning.html",
+      "before": {
+        "title": {
+          "text": "Drain Cleaning in the South Bay, CA | Nassim’s Plumbing",
+          "source": "git show origin/main:services/drain-cleaning.html"
+        },
+        "description": {
+          "text": "Kitchen, bath, laundry or main line. We clear it, then tell you honestly whether it was a one-off or the start of a pattern.",
+          "source": "git show origin/main:services/drain-cleaning.html"
+        }
+      },
+      "after": {
+        "title": {
+          "text": "Drain Cleaning in the South Bay, CA | Nassim’s Plumbing",
+          "source": "services/drain-cleaning.html"
+        },
+        "description": {
+          "text": "Kitchen, bath, laundry or main line. We clear it, then tell you honestly whether it was a one-off or the start of a pattern.",
+          "source": "services/drain-cleaning.html"
+        }
+      },
+      "beforeSource": "git show origin/main:services/drain-cleaning.html"
+    },
+    {
+      "path": "services/water-heaters.html",
+      "before": {
+        "title": {
+          "text": "Water Heaters in the South Bay, CA | Nassim’s Plumbing",
+          "source": "git show origin/main:services/water-heaters.html"
+        },
+        "description": {
+          "text": "Repaired, flushed or replaced - with the venting, seismic strapping and expansion control done the way code actually requires.",
+          "source": "git show origin/main:services/water-heaters.html"
+        }
+      },
+      "after": {
+        "title": {
+          "text": "Water Heaters in the South Bay, CA | Nassim’s Plumbing",
+          "source": "services/water-heaters.html"
+        },
+        "description": {
+          "text": "Repaired, flushed or replaced - with the venting, seismic strapping and expansion control done the way code actually requires.",
+          "source": "services/water-heaters.html"
+        }
+      },
+      "beforeSource": "git show origin/main:services/water-heaters.html"
+    },
+    {
+      "path": "services/water-leak-detection.html",
+      "before": {
+        "title": {
+          "text": "Water Leak Detection in the South Bay, CA | Nassim’s Plumbing",
+          "source": "git show origin/main:services/water-leak-detection.html"
+        },
+        "description": {
+          "text": "The stain on the ceiling is rarely above the leak. We locate the source properly so the repair is one small opening instead of four exploratory ones.",
+          "source": "git show origin/main:services/water-leak-detection.html"
+        }
+      },
+      "after": {
+        "title": {
+          "text": "Water Leak Detection in the South Bay, CA | Nassim’s Plumbing",
+          "source": "services/water-leak-detection.html"
+        },
+        "description": {
+          "text": "The stain on the ceiling is rarely above the leak. We locate the source properly so the repair is one small opening instead of four exploratory ones.",
+          "source": "services/water-leak-detection.html"
+        }
+      },
+      "beforeSource": "git show origin/main:services/water-leak-detection.html"
+    }
+  ],
+  "needs": {
+    "source": "reports/needs-from-owner.md",
+    "found": true,
+    "items": [
+      {
+        "heading": {
+          "text": "Live site URL (the public address of the website)",
+          "source": "reports/needs-from-owner.md"
+        },
+        "missing": {
+          "text": "not found anywhere in the repo (no canonical tag, no og:url, no url in the schema, nothing in README, vercel.json, package.json or api/).",
+          "source": "reports/needs-from-owner.md"
+        },
+        "unlocks": {
+          "text": "canonical tags on every page, sitemap.xml and the sitemap line in robots.txt, og:url and absolute og:image, url in the Plumber schema, the website field in all ten directory listings.",
+          "source": "reports/needs-from-owner.md"
+        }
+      },
+      {
+        "heading": {
+          "text": "Existing claims on the site that are not confirmed",
+          "source": "reports/needs-from-owner.md"
+        },
+        "missing": null,
+        "unlocks": null
+      },
+      {
+        "heading": {
+          "text": "Cities served — confirm the list",
+          "source": "reports/needs-from-owner.md"
+        },
+        "missing": {
+          "text": "your confirmation that all 16 are right, and what \"Palos Verdes\" means (Palos Verdes Estates, Rancho Palos Verdes, or the whole peninsula).",
+          "source": "reports/needs-from-owner.md"
+        },
+        "unlocks": {
+          "text": "final per-city service-area pages and the service-area field in listings.",
+          "source": "reports/needs-from-owner.md"
+        }
+      },
+      {
+        "heading": {
+          "text": "Business hours",
+          "source": "reports/needs-from-owner.md"
+        },
+        "missing": {
+          "text": "opening days and times. The site only says \"Scheduled work — by appointment\" and \"Emergency line — call anytime\".",
+          "source": "reports/needs-from-owner.md"
+        },
+        "unlocks": {
+          "text": "openingHoursSpecification in the schema and the hours field in every directory listing.",
+          "source": "reports/needs-from-owner.md"
+        }
+      },
+      {
+        "heading": {
+          "text": "Contact email",
+          "source": "reports/needs-from-owner.md"
+        },
+        "missing": {
+          "text": "no email address is on the site.",
+          "source": "reports/needs-from-owner.md"
+        },
+        "unlocks": {
+          "text": "the email field in directory listings and schema.",
+          "source": "reports/needs-from-owner.md"
+        }
+      },
+      {
+        "heading": {
+          "text": "Google Business Profile and existing listings",
+          "source": "reports/needs-from-owner.md"
+        },
+        "missing": {
+          "text": "whether a Google Business Profile, Yelp page or any other listing already exists, and their links.",
+          "source": "reports/needs-from-owner.md"
+        },
+        "unlocks": {
+          "text": "sameAs links in schema, a \"find us on Google\" link, updating existing listings instead of creating duplicates.",
+          "source": "reports/needs-from-owner.md"
+        }
+      },
+      {
+        "heading": {
+          "text": "Reviews and testimonials",
+          "source": "reports/needs-from-owner.md"
+        },
+        "missing": {
+          "text": "any real customer reviews you are happy to have quoted, with permission.",
+          "source": "reports/needs-from-owner.md"
+        },
+        "unlocks": {
+          "text": "a testimonials section. (Review schema stays off regardless unless you ask for it.)",
+          "source": "reports/needs-from-owner.md"
+        }
+      },
+      {
+        "heading": {
+          "text": "Years in business, awards, team size, response times, prices",
+          "source": "reports/needs-from-owner.md"
+        },
+        "missing": {
+          "text": "all of them.",
+          "source": "reports/needs-from-owner.md"
+        },
+        "unlocks": {
+          "text": "stating them in pages and listings, each only as you confirm it.",
+          "source": "reports/needs-from-owner.md"
+        }
+      }
+    ]
+  },
+  "social": [
+    {
+      "name": {
+        "text": "Drain Cleaning",
+        "source": "AGENTS.md"
+      },
+      "slug": "drain-cleaning"
+    },
+    {
+      "name": {
+        "text": "Water Heaters",
+        "source": "AGENTS.md"
+      },
+      "slug": "water-heaters"
+    },
+    {
+      "name": {
+        "text": "Water Leak Detection",
+        "source": "AGENTS.md"
+      },
+      "slug": "water-leak-detection"
+    }
+  ],
+  "warnings": []
+}

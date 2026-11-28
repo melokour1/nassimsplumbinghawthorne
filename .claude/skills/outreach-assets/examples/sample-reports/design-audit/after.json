@@ -1,0 +1,316 @@
+{
+ "label": "SAMPLE-AFTER (fake data, not a real audit)",
+ "date": "2099-01-01",
+ "pages": [
+  {
+   "path": "index.html",
+   "items": [
+    {
+     "id": 1,
+     "label": "Colors match brief tokens",
+     "pass": true
+    },
+    {
+     "id": 2,
+     "label": "Fraunces and Inter per the scale",
+     "pass": true
+    },
+    {
+     "id": 3,
+     "label": "Contrast meets WCAG AA",
+     "pass": true
+    },
+    {
+     "id": 4,
+     "label": "No clipped or overflowing text",
+     "pass": true
+    },
+    {
+     "id": 5,
+     "label": "Logo per the brief",
+     "pass": true
+    },
+    {
+     "id": 6,
+     "label": "Consistent spacing",
+     "pass": true
+    },
+    {
+     "id": 7,
+     "label": "One clear call to action above the fold",
+     "pass": true
+    },
+    {
+     "id": 8,
+     "label": "Phone shown and linked to tel",
+     "pass": true
+    },
+    {
+     "id": 9,
+     "label": "License number shown",
+     "pass": true
+    },
+    {
+     "id": 10,
+     "label": "No placeholder text",
+     "pass": true
+    },
+    {
+     "id": 11,
+     "label": "No invented figures",
+     "pass": false
+    }
+   ],
+   "score": 91
+  },
+  {
+   "path": "services/index.html",
+   "items": [
+    {
+     "id": 1,
+     "label": "Colors match brief tokens",
+     "pass": true
+    },
+    {
+     "id": 2,
+     "label": "Fraunces and Inter per the scale",
+     "pass": true
+    },
+    {
+     "id": 3,
+     "label": "Contrast meets WCAG AA",
+     "pass": true
+    },
+    {
+     "id": 4,
+     "label": "No clipped or overflowing text",
+     "pass": true
+    },
+    {
+     "id": 5,
+     "label": "Logo per the brief",
+     "pass": true
+    },
+    {
+     "id": 6,
+     "label": "Consistent spacing",
+     "pass": true
+    },
+    {
+     "id": 7,
+     "label": "One clear call to action above the fold",
+     "pass": true
+    },
+    {
+     "id": 8,
+     "label": "Phone shown and linked to tel",
+     "pass": true
+    },
+    {
+     "id": 9,
+     "label": "License number shown",
+     "pass": true
+    },
+    {
+     "id": 10,
+     "label": "No placeholder text",
+     "pass": true
+    },
+    {
+     "id": 11,
+     "label": "No invented figures",
+     "pass": false
+    }
+   ],
+   "score": 91
+  },
+  {
+   "path": "services/sample-service-a.html",
+   "items": [
+    {
+     "id": 1,
+     "label": "Colors match brief tokens",
+     "pass": true
+    },
+    {
+     "id": 2,
+     "label": "Fraunces and Inter per the scale",
+     "pass": true
+    },
+    {
+     "id": 3,
+     "label": "Contrast meets WCAG AA",
+     "pass": true
+    },
+    {
+     "id": 4,
+     "label": "No clipped or overflowing text",
+     "pass": true
+    },
+    {
+     "id": 5,
+     "label": "Logo per the brief",
+     "pass": true
+    },
+    {
+     "id": 6,
+     "label": "Consistent spacing",
+     "pass": true
+    },
+    {
+     "id": 7,
+     "label": "One clear call to action above the fold",
+     "pass": true
+    },
+    {
+     "id": 8,
+     "label": "Phone shown and linked to tel",
+     "pass": true
+    },
+    {
+     "id": 9,
+     "label": "License number shown",
+     "pass": true
+    },
+    {
+     "id": 10,
+     "label": "No placeholder text",
+     "pass": true
+    },
+    {
+     "id": 11,
+     "label": "No invented figures",
+     "pass": false
+    }
+   ],
+   "score": 91
+  },
+  {
+   "path": "service-areas/sample-city-a.html",
+   "items": [
+    {
+     "id": 1,
+     "label": "Colors match brief tokens",
+     "pass": true
+    },
+    {
+     "id": 2,
+     "label": "Fraunces and Inter per the scale",
+     "pass": true
+    },
+    {
+     "id": 3,
+     "label": "Contrast meets WCAG AA",
+     "pass": true
+    },
+    {
+     "id": 4,
+     "label": "No clipped or overflowing text",
+     "pass": true
+    },
+    {
+     "id": 5,
+     "label": "Logo per the brief",
+     "pass": true
+    },
+    {
+     "id": 6,
+     "label": "Consistent spacing",
+     "pass": true
+    },
+    {
+     "id": 7,
+     "label": "One clear call to action above the fold",
+     "pass": true
+    },
+    {
+     "id": 8,
+     "label": "Phone shown and linked to tel",
+     "pass": true
+    },
+    {
+     "id": 9,
+     "label": "License number shown",
+     "pass": true
+    },
+    {
+     "id": 10,
+     "label": "No placeholder text",
+     "pass": true
+    },
+    {
+     "id": 11,
+     "label": "No invented figures",
+     "pass": false
+    }
+   ],
+   "score": 91
+  },
+  {
+   "path": "service-areas/sample-city-b.html",
+   "items": [
+    {
+     "id": 1,
+     "label": "Colors match brief tokens",
+     "pass": true
+    },
+    {
+     "id": 2,
+     "label": "Fraunces and Inter per the scale",
+     "pass": true
+    },
+    {
+     "id": 3,
+     "label": "Contrast meets WCAG AA",
+     "pass": true
+    },
+    {
+     "id": 4,
+     "label": "No clipped or overflowing text",
+     "pass": true
+    },
+    {
+     "id": 5,
+     "label": "Logo per the brief",
+     "pass": true
+    },
+    {
+     "id": 6,
+     "label": "Consistent spacing",
+     "pass": true
+    },
+    {
+     "id": 7,
+     "label": "One clear call to action above the fold",
+     "pass": true
+    },
+    {
+     "id": 8,
+     "label": "Phone shown and linked to tel",
+     "pass": true
+    },
+    {
+     "id": 9,
+     "label": "License number shown",
+     "pass": true
+    },
+    {
+     "id": 10,
+     "label": "No placeholder text",
+     "pass": true
+    },
+    {
+     "id": 11,
+     "label": "No invented figures",
+     "pass": false
+    }
+   ],
+   "score": 91
+  }
+ ],
+ "summary": {
+  "itemsTotal": 11,
+  "itemsPassed": 10,
+  "score": 91
+ }
+}
