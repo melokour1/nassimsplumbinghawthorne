@@ -52,8 +52,8 @@ and CDN script the pages already reference.
 
 5. Report exactly what the script found: the score (`itemsPassed` of 11, and
    the average page percentage), each failing item with its flags, and the
-   notes for "not measurable" contrast and fonts decided from the declared
-   stack. Quote flags as written. Do not add, soften, merge away or re-judge a
+   notes for "not measurable" contrast, fonts decided from the declared
+   stack and permitted wording skipped by item 11. Quote flags as written. Do not add, soften, merge away or re-judge a
    flag, and do not propose design changes that are not the direct reverse of
    a flag.
 
@@ -97,7 +97,22 @@ that is written to disk.
 - Overlays drawn with `::before` / `::after` are checked for colour but are
   not part of a contrast background.
 - Item 11 finds figures by pattern. It cannot tell a confirmed figure from an
-  unconfirmed one beyond the confirmed strings listed in the checklist.
+  unconfirmed one beyond the confirmed strings listed in the checklist and the
+  permitted wording below.
+
+## Permitted wording (item 11)
+
+The owner's hours rule allows wording the site already states. Item 11
+therefore skips the exact strings in `scripts/permitted-wording.json`, each
+only in the place that file names, with the `AGENTS.md` section it comes from:
+`24/7 response` on the Emergency Plumbing related-work card of a service page
+and at the start of the emergency page's `og:description`, and the home-page
+counter `24 Hour emergency line`. The report lists each skipped string as a
+note on item 11; include those notes in the result. Any other `24/7` or
+`24-hour` wording, the same strings anywhere else, and every other figure
+still fail. Do not add an entry to make a flag go away: an entry is added only
+after the owner's rule and `AGENTS.md` section 2 record that wording, and
+`checklist.md` item 11 is updated with it.
 
 ## Fixtures
 

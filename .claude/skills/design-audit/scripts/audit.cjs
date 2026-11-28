@@ -14,6 +14,9 @@
    Exit code: 0 every item passes, 1 at least one item fails, 2 the run
    itself could not be done (bad arguments, no browser, no pages).
 
+   Item 11 exempts only the exact strings listed in permitted-wording.json
+   (next to this file), each in the one place that file names.
+
    Read-only: it never writes inside --root. The only things it changes are
    in the browser tab (see "instrumentation" below) and its own report and
    screenshot files.
@@ -65,6 +68,25 @@ const SPACING = {
 const SKIP_DIRS = new Set(['node_modules', 'tools', 'fixtures', 'reports', 'outreach', 'brief', 'citations',
   '.claude', '.git', 'websiteinspirationvideo', 'nassimsplumbinginfo', '.vercel']);
 const SKIP_FILES = new Set(['admin.html', 'operator.html']);
+
+// Item 11: exact wording the site already states (AGENTS.md section 2), which the
+// owner's hours rule permits. Nothing else is exempt.
+const PERMITTED_FILE = path.join(__dirname, 'permitted-wording.json');
+function readPermitted(file) {
+  let j;
+  try { j = JSON.parse(fs.readFileSync(file, 'utf8')); } catch (e) { die('cannot read ' + file + ': ' + (e && e.message)); }
+  if (!j || !Array.isArray(j.entries)) die('no "entries" array in ' + file);
+  const str = v => typeof v === 'string' && v.trim() !== '';
+  const one = s => s.replace(/\s+/g, ' ').trim();
+  return j.entries.map((e, i) => {
+    const at = 'entry ' + (i + 1) + ' of ' + file;
+    if (!e || !str(e.id) || !str(e.string) || !str(e.source)) die(at + ' needs "id", "string" and "source"');
+    if (e.in !== 'page text' && e.in !== 'og:description') die(at + ': "in" must be "page text" or "og:description"');
+    if (!Array.isArray(e.pages) || !e.pages.length || !e.pages.every(str)) die(at + ' needs a "pages" list');
+    if (e.context !== undefined && (!str(e.context) || e.in !== 'page text')) die(at + ': "context" must be text and only goes with "page text"');
+    return { id: e.id, string: one(e.string), in: e.in, pages: e.pages, context: e.context === undefined ? null : one(e.context) };
+  });
+}
 
 const ITEM_NAMES = {
   1: 'Colours match the brief tokens',
@@ -600,6 +622,7 @@ function inPage(cfg, phase) {
 
   /* ===== text units for items 8-11 ===== */
   const units = []; // {text, el}
+  const joinedOf = new Map(); // element -> the text of its direct text-holding children (and its own), joined
   {
     const seen = new Set();
     const push = (text, el, joined) => { text = norm(text); if (!text || seen.has(text)) return; seen.add(text); units.push({ text, el, joined: !!joined }); };
@@ -615,6 +638,7 @@ function inPage(cfg, phase) {
       const parts = Array.from(new Set(recs.concat(own ? [own] : [])));
       parts.sort((a, b) => (a.node.compareDocumentPosition(b.node) & Node.DOCUMENT_POSITION_FOLLOWING ? -1 : 1));
       const joined = parts.map(r => r.text).join(' ');
+      joinedOf.set(p, norm(joined));
       if (joined.length <= 200) push(joined, p, true);
     }
   }
@@ -698,9 +722,40 @@ function inPage(cfg, phase) {
     // confirmed strings are removed before the patterns run
     const confirmed = [T.phoneDisplay, T.license, T.licenseNumber, T.nap && T.nap.street, T.nap && T.nap.cityStateZip].filter(Boolean);
     const strip = t => { for (const c of confirmed) t = t.split(c).join(' '); return t; };
+    // permitted wording (permitted-wording.json): an exact string in a recorded place, nothing wider
+    const globOk = (pat, p) => new RegExp('^' + String(pat).split('*').map(x => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('[^/]*') + '$').test(p);
+    const permitted = (cfg.permitted || []).filter(e => e.pages.some(g => globOk(g, cfg.page || '')));
+    const noted = new Set();
+    const allow = (e, where) => { if (!noted.has(e.id)) { noted.add(e.id); note(11, 'permitted wording "' + e.string + '" in ' + where + ' (permitted-wording.json: ' + e.id + ') is not counted as a figure'); } return true; };
+    const permitEl = rec => { // one element's whole text
+      const t = norm(rec.text);
+      for (const e of permitted) {
+        if (e.in !== 'page text' || t !== e.string) continue;
+        if (e.context && joinedOf.get(rec.el.parentElement) !== e.context) continue;
+        return allow(e, 'page text');
+      }
+      return false;
+    };
+    const permitJoined = u => { // a parent's children read together
+      for (const e of permitted) {
+        if (e.in !== 'page text') continue;
+        if (e.context ? u.text === e.context : u.text === e.string) return allow(e, 'page text');
+      }
+      return false;
+    };
+    const permitHead = u => { // returns the text still to be checked
+      if (u.label !== '<meta og:description>') return u.text;
+      for (const e of permitted) {
+        if (e.in !== 'og:description' || u.text.indexOf(e.string) !== 0) continue;
+        if (/[A-Za-z0-9]/.test(u.text.charAt(e.string.length))) continue;
+        allow(e, u.label);
+        return u.text.slice(e.string.length);
+      }
+      return u.text;
+    };
     const seen = new Set(), found = new Set();
-    const scan = (text, where, el, joined) => {
-      const t = strip(text);
+    const scan = (text, where, el, joined, rest) => {
+      const t = strip(rest === undefined ? text : rest);
       for (const [name, re] of pats) {
         const m = t.match(re); if (!m) continue;
         const hit = name + '|' + norm(m[0]).toLowerCase();
@@ -710,9 +765,10 @@ function inPage(cfg, phase) {
         flag(11, name + ' figure "' + norm(m[0]) + '" in ' + where + ': "' + clip(text, 70) + '"', el ? sel(el) : undefined);
       }
     };
-    for (const u of units.filter(x => !x.joined)) scan(u.text, 'page text', u.el);
-    for (const u of units.filter(x => x.joined)) scan(u.text, 'page text', u.el, true);
-    for (const u of headUnits) scan(u.text, u.label);
+    // every element, not the de-duplicated units: the same words can be permitted in one place and not in another
+    for (const rec of textEls) if (!permitEl(rec)) scan(rec.text, 'page text', rec.el);
+    for (const u of units.filter(x => x.joined)) if (!permitJoined(u)) scan(u.text, 'page text', u.el, true);
+    for (const u of headUnits) scan(u.text, u.label, undefined, false, permitHead(u));
   }
 
   /* ===== item 3: contrast (last, because it scrolls) ===== */
@@ -876,7 +932,7 @@ async function auditOne(browser, base, rel, vp, cfg, shotFile) {
       await sleep(200);
     }
 
-    const full = await page.evaluate(inPage, Object.assign({}, cfg, { ids: [1, 2, 3, 4, 5, 6, 8, 9, 10, 11], viewport: { width: vp.width, height: vp.height } }), 'full');
+    const full = await page.evaluate(inPage, Object.assign({}, cfg, { ids: [1, 2, 3, 4, 5, 6, 8, 9, 10, 11], page: rel, viewport: { width: vp.width, height: vp.height } }), 'full');
     result.items = Object.assign({}, full, fold);
   } catch (e) {
     result.error = String(e && e.message || e);
@@ -964,6 +1020,7 @@ function toMarkdown(rep) {
   const concurrency = Math.max(1, Math.min(8, parseInt(args.concurrency, 10) || 4));
 
   const { tokens, allowed } = readBrief(briefFile);
+  const permitted = readPermitted(PERMITTED_FILE);
   const widths = [
     { name: 'desktop', width: tokens.desktopWidth || 1440, height: VIEWPORT_HEIGHT.desktop, mobile: false },
     { name: 'mobile', width: tokens.mobileWidth || 390, height: VIEWPORT_HEIGHT.mobile, mobile: true }
@@ -998,7 +1055,7 @@ function toMarkdown(rep) {
       '--disable-renderer-backgrounding', '--disable-backgrounding-occluded-windows', '--mute-audio', '--no-first-run']
   });
 
-  const cfg = { tokens, allowed, colorTolerance: COLOR_TOLERANCE, logoPlacements: LOGO_PLACEMENTS, logoSizeTolerance: LOGO_SIZE_TOLERANCE, spacing: SPACING };
+  const cfg = { tokens, allowed, colorTolerance: COLOR_TOLERANCE, logoPlacements: LOGO_PLACEMENTS, logoSizeTolerance: LOGO_SIZE_TOLERANCE, spacing: SPACING, permitted };
   const jobs = [];
   for (const rel of pages) for (const vp of widths) jobs.push({ rel, vp });
   const raw = {}; // rel -> width -> result

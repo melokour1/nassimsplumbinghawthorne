@@ -169,8 +169,8 @@ description, `og:title` or `og:description`.
 **Pass:** no figure of the kinds the owner has not confirmed appears in the
 visible text, `<title>`, meta description, `og:title` or `og:description`.
 The confirmed strings (`(310) 617-9503`, `CA Lic. No 1155035`, `1155035`,
-`4249 W 138th St #B`, `Hawthorne, CA 90250`) are removed first. Each of these
-then fails:
+`4249 W 138th St #B`, `Hawthorne, CA 90250`) are removed first, and the
+permitted wording below is skipped. Each of these then fails:
 
 - Years in business: `25 years of experience`, `15 Years on the tools`,
   `10+ years`, `over 20 years`, `since 1998`, `est. 2005`.
@@ -178,7 +178,7 @@ then fails:
   `best of 2024`.
 - Team size: `team of 12`, `8 licensed plumbers`, `5 trucks`.
 - Response time: `24/7`, any number of minutes or hours (`30 minutes`,
-  `24 Hour emergency line`), `within the hour`.
+  `24-hour service`), `within the hour`.
 - Price: a currency amount, `49 dollars`, `20% off`.
 - Rating or review: `4.9 stars`, `5/5`, `★`, `300+ reviews`,
   `1,000 customers`.
@@ -188,3 +188,35 @@ Text in sibling elements is also read joined one level up, so a figure and its
 caption in two elements (`15` + `Years on the tools`) is caught. Claims with
 no number in them (such as "same-day") are not figures and are not flagged
 here.
+
+### Permitted wording (the only exemptions)
+
+The owner's hours rule is: "Use only what the site already states. Never write
+'24/7' or '24-hour' unless the site already says so." Wording the site already
+states, as recorded in `AGENTS.md` section 2 ("Hours — exact wording already
+on the site"), is therefore not an invented figure. The exemptions are the
+entries of `scripts/permitted-wording.json` and nothing else. Each entry is
+one exact string in one recorded place, with the `AGENTS.md` section it comes
+from:
+
+| Exact string | Where it is exempt | How it must appear |
+| --- | --- | --- |
+| `24/7 response` | visible text of `services/*.html` | the whole text of one element, whose parent's whole text is exactly `Emergency Plumbing 24/7 response` (the related-work card for Emergency Plumbing) |
+| `24/7 response` | `og:description` of `services/emergency-plumbing.html` | at the very start of the content; the rest of the content is still checked |
+| `24 Hour emergency line` | visible text of `index.html` | the whole text of the counter and its caption read together (`24` + `Hour emergency line`) |
+
+Matching is exact after collapsing whitespace: same characters, same case, no
+extra words. Everything else still fails, including:
+
+- the same string in a place the file does not name (`24/7 response` on the
+  home page, in a meta description, or on a card for anything other than
+  Emergency Plumbing);
+- a longer or different wording (`24/7 service`, `24/7 response in Torrance`,
+  `24/7 response, 30-minute arrival`, `24-hour`, `open 24 hours`,
+  `24 Hour emergency service`);
+- every other kind of figure in the list above, wherever it is.
+
+A skipped string is listed in the report as a note on item 11, never as a
+flag. To change what is permitted, the owner's rule and `AGENTS.md` section 2
+change first; then the entry in `scripts/permitted-wording.json` and this
+table are updated to match. A malformed file stops the run with exit code 2.

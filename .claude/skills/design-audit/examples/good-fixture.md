@@ -27,4 +27,8 @@ Date 2026-11-28 · 2 page(s) · widths 1440 and 390 px · checklist `.claude/ski
 
 None. Every item passes on every page.
 
+## Notes (not flags)
+
+- services/drain-cleaning.html, item 11 [1440, 390]: permitted wording "24/7 response" in page text (permitted-wording.json: emergency-card-24-7-response) is not counted as a figure
+
 Screenshots: `reports/screenshots/good-fixture/` (one full-page PNG per page per width, not versioned).

@@ -133,7 +133,7 @@
           "status": "pass",
           "flags": [],
           "notes": [],
-          "measured": 71,
+          "measured": 77,
           "notMeasurable": 0
         },
         {
@@ -203,7 +203,15 @@
           "name": "No invented figures",
           "status": "pass",
           "flags": [],
-          "notes": []
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"24/7 response\" in page text (permitted-wording.json: emergency-card-24-7-response) is not counted as a figure"
+            }
+          ]
         }
       ]
     }
@@ -295,6 +303,6 @@
         "pagesFailed": []
       }
     ],
-    "seconds": 8
+    "seconds": 7
   }
 }

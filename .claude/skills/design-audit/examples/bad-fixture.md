@@ -45,7 +45,7 @@ Date 2026-11-28 · 2 page(s) · widths 1440 and 390 px · checklist `.claude/ski
 **3. Contrast meets WCAG AA**
 
 - [1440, 390] contrast 3.55:1, needs 4.5:1 (#ffffff on #ff3366, 16px): "Limited offer: 20% off this month." — `section.sec > div.wrap.tight > div.promo`
-- [1440, 390] contrast 1.26:1, needs 4.5:1 (#777777 on #888888, 16px): "Grey text on a grey box that nobody can…" — `section.sec > div.wrap.tight > div.muted`
+- [1440] contrast 1.26:1, needs 4.5:1 (#777777 on #888888, 16px): "Grey text on a grey box that nobody can…" — `section.sec > div.wrap.tight > div.muted`
 
 **4. No clipped or overflowing text**
 
@@ -104,6 +104,7 @@ Date 2026-11-28 · 2 page(s) · widths 1440 and 390 px · checklist `.claude/ski
 - [1440, 390] rating or review figure "4.9 stars" in page text: "Award-winning team of 12 plumbers. Rated 4.9 stars from 300+ reviews.…" — `div.wrap.tight > div.sec-head > p.comic`
 - [1440, 390] price figure "20% off" in page text: "Limited offer: 20% off this month." — `section.sec > div.wrap.tight > div.promo`
 - [1440, 390] percentage figure "20%" in page text: "Limited offer: 20% off this month." — `section.sec > div.wrap.tight > div.promo`
+- [1440, 390] response time figure "24/7" in page text: "24/7 response" — `div.rel-grid > a.rel > span`
 
 ### services/drain-cleaning.html
 
@@ -125,7 +126,7 @@ Date 2026-11-28 · 2 page(s) · widths 1440 and 390 px · checklist `.claude/ski
 **3. Contrast meets WCAG AA**
 
 - [1440, 390] contrast 3.55:1, needs 4.5:1 (#ffffff on #ff3366, 16px): "Limited offer: 20% off this month." — `section.sec > div.wrap.tight > div.promo`
-- [1440, 390] contrast 1.26:1, needs 4.5:1 (#777777 on #888888, 16px): "Grey text on a grey box that nobody can…" — `section.sec > div.wrap.tight > div.muted`
+- [1440] contrast 1.26:1, needs 4.5:1 (#777777 on #888888, 16px): "Grey text on a grey box that nobody can…" — `section.sec > div.wrap.tight > div.muted`
 
 **4. No clipped or overflowing text**
 
@@ -185,10 +186,11 @@ Date 2026-11-28 · 2 page(s) · widths 1440 and 390 px · checklist `.claude/ski
 - [1440, 390] rating or review figure "4.9 stars" in page text: "Award-winning team of 12 plumbers. Rated 4.9 stars from 300+ reviews.…" — `div.wrap.tight > div.sec-head > p.comic`
 - [1440, 390] price figure "20% off" in page text: "Limited offer: 20% off this month." — `section.sec > div.wrap.tight > div.promo`
 - [1440, 390] percentage figure "20%" in page text: "Limited offer: 20% off this month." — `section.sec > div.wrap.tight > div.promo`
+- [1440, 390] response time figure "24/7" in page text: "24/7 service, 30-minute arrival" — `div.rel-grid > a.rel > span`
 
 ## Notes (not flags)
 
-- index.html, item 3 [390]: 9 text element(s) not measurable (off screen ×9): neither passed nor failed
-- services/drain-cleaning.html, item 3 [390]: 9 text element(s) not measurable (off screen ×9): neither passed nor failed
+- index.html, item 3 [390]: 11 text element(s) not measurable (off screen ×11): neither passed nor failed
+- services/drain-cleaning.html, item 3 [390]: 11 text element(s) not measurable (off screen ×11): neither passed nor failed
 
 Screenshots: `reports/screenshots/bad-fixture/` (one full-page PNG per page per width, not versioned).

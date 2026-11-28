@@ -22,6 +22,12 @@ a `.sec`, a `.cta-band`, and a `.foot-tg` footer with the NAP and the line
 `CA Lic. No 1155035`. It has no sticky bar, so "book" is the only primary
 action above the fold at both widths.
 
+`services/drain-cleaning.html` also carries one related-work card,
+`Emergency Plumbing` / `24/7 response`. That exact wording in that place is
+in `.claude/skills/design-audit/scripts/permitted-wording.json` (from
+`AGENTS.md` section 2), so item 11 must still pass; the report shows it as a
+note on item 11, not a flag.
+
 ## bad/ — expected: exit code 1, score 0/11
 
 Both pages fail every item, at both widths unless noted.
@@ -38,7 +44,7 @@ Both pages fail every item, at both widths unless noted.
 | 8 phone | written `310.617.9503`, linked to `tel:3106179503` | top bar, nav, hero, footer |
 | 9 licence | `CA Lic. No 1155035` is absent | footer |
 | 10 placeholder | lorem ipsum, `TODO`, `TBD`, `[YOUR HEADLINE HERE]`, `[CITY]`, `{{service_name}}`, "Your text here" | `h1`, lede, `<title>`, meta description |
-| 11 figures | "25 years of experience", "Award-winning", "team of 12 plumbers", "4.9 stars", "300+ reviews", "30 minutes", "$49", "20% off" | `h2.sans`, `p.comic`, `.promo` |
+| 11 figures | "25 years of experience", "Award-winning", "team of 12 plumbers", "4.9 stars", "300+ reviews", "30 minutes", "$49", "20% off"; and two uses of 24/7 that are not permitted wording: "24/7 service, 30-minute arrival" on an Emergency Plumbing card (`services/drain-cleaning.html`, wrong wording), and "24/7 response" on a card headed "Torrance" (`index.html`, right wording in a place that is not recorded) | `h2.sans`, `p.comic`, `.promo`, `.rel span` |
 
 The owner's brief requires at least items 1, 3, 4, 7, 8, 9, 10 and 11 to fail;
 2, 5 and 6 are added so that every item has a failing case.

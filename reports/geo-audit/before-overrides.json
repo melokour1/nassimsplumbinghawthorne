@@ -1,0 +1,4 @@
+[
+  { "path": "services/index.html", "id": 1, "status": "fail",
+    "reason": "The two sentences say what (residential and light commercial plumbing) and where (the South Bay, Torrance, Inglewood, El Segundo, Gardena) but not who provides it: the business is not named, only 'we'. The proxy passed on the word 'plumbing', which here describes the service, not the provider. Checklist item 1 requires 'who provides it where'." }
+]
