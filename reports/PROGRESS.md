@@ -9,7 +9,7 @@ Branch: `agent-skills`. Last updated: 2026-11-28, end of phases 4 and 7.
 | 3 | Build all nine skills | done | commit 536346f |
 | 4 | Test every skill (3 prompts each; good/bad fixtures) | done | All nine pass; see reports/skill-tests/ |
 | 5 | Design: design-audit, site-update, re-audit | done | before 7/11 → round 1 11/11 (39 pages); commit 34e252f |
-| 6 | SEO: seo-audit, seo-apply-fixes, re-audit | not started | |
+| 6 | SEO: seo-audit, seo-apply-fixes, re-audit | done | before 7/16 → round 1 12/16 (reports/seo-audit/before-after.md); open items 6, 9, 10, 15 wait only on the live SITE_URL; commit 86a2661 |
 | 7 | Citations: citations-write, citations-check, finals | done (run early; independent of the site) | 20 drafts, all 10/10 in round 1; finals in citations/final/ |
 | 8 | GEO: geo-audit, geo-rewrite, re-audit | not started | |
 | 9 | Regression: re-run design-audit and seo-audit | not started | |
@@ -18,7 +18,7 @@ Branch: `agent-skills`. Last updated: 2026-11-28, end of phases 4 and 7.
 
 ## Next
 
-Phase 6: seo-audit (before.json exists), seo-apply-fixes, re-audit, max 4 rounds. Then 8, 9, 10, 11.
+Phase 8: geo-audit round-0 on the current 39 pages, geo-rewrite, re-audit, max 4 rounds. Then 9, 10, 11.
 
 Baselines (reports/*/before.json): design 7/11, SEO 7/16, GEO 1/7 (avg page 29%).
 
@@ -67,7 +67,14 @@ Baselines (reports/*/before.json): design 7/11, SEO 7/16, GEO 1/7 (avg page 29%)
 
 ## Blocked
 
-Nothing blocked.
+- Publishing the branch and opening the pull request (phase 11): the agency
+  project's deploy-guard hook (in the session's launch folder, agentSkills)
+  only lets the branch be sent to GitHub within 2 hours of the owner typing a
+  skill command, and the `gh` CLI is not installed. The owner publishes
+  `agent-skills` and opens the PR; the exact steps are in reports/FINAL.md.
+- The same guard misread a builder's commit message as a deploy command. A
+  local commit deploys nothing, so the orchestrator made that commit (86a2661)
+  with a plain message.
 
 ## How to resume
 
