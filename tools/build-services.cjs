@@ -26,6 +26,22 @@ const BIZ = {
   maps: "https://maps.google.com/?q=4249+W+138th+St+%23B,+Hawthorne,+CA+90250"
 };
 
+/* The date the page copy last changed, typed by hand (ISO). Never computed at
+   build time: two runs of this script must give byte-identical output.
+   Shown in the footer of every page as "Last updated <Month D, YYYY>". */
+const LAST_UPDATED = '2026-11-28';
+const MONTH_NAMES = ['January', 'February', 'March', 'April', 'May', 'June',
+  'July', 'August', 'September', 'October', 'November', 'December'];
+function lastUpdated(){
+  const [y, m, d] = LAST_UPDATED.split('-').map(Number);
+  return `<span class="updated">Last updated <time datetime="${LAST_UPDATED}">${MONTH_NAMES[m - 1]} ${d}, ${y}</time></span>`;
+}
+
+/* Plain table text into HTML text: only &, < and > are escaped. */
+function esc(s){
+  return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+}
+
 /* ---------------------------------------------------------------- icons */
 /* 48x48 line-art glyphs. Reused at card size and blown up on the hero plate. */
 const I = {
@@ -321,6 +337,181 @@ const CARDS = {
 };
 SERVICES.forEach(s => { s.card = CARDS[s.slug] || s.short; });
 
+/* GEO fields per service (geo-rewrite skill). Plain text only: straight
+   apostrophes, no HTML, no entities; the templates escape it.
+     answer  two sentences, 60 words or fewer: what the service is, then who
+             provides it (name, licence, Hawthorne). Shown as the hero lede
+             in place of `lede`; `lede` still feeds the meta description.
+     faq     3-6 { q, a }: general explanations of the service, no claim
+             about this business beyond AGENTS.md section 1. Rendered as the
+             visible FAQ band AND the FAQPage JSON-LD, from this one array.
+   Self-check: node .claude/skills/geo-rewrite/scripts/lint-faq.cjs --root . */
+const SERVICE_GEO = {
+  'emergency-plumbing': {
+    answer: "Emergency plumbing is urgent repair of a fault that keeps doing damage, like a burst pipe. Nassim's Plumbing LLC, a licensed plumber in Hawthorne, CA, stops and fixes them across the South Bay.",
+    faq: [
+      { q: 'What counts as a plumbing emergency?', a: 'A plumbing emergency is a fault that keeps doing damage while you wait. A burst or split supply pipe, sewage coming back up through a tub or floor drain, a water heater leaking from the tank, and water running with no visible source all qualify. A dripping tap or a single slow sink is a nuisance rather than an emergency, and it can usually wait for a scheduled visit.' },
+      { q: 'Where is the main water shut-off valve, and how do I close it?', a: 'The main shut-off is usually where the water line enters the building, often near a front hose bib, in a garage, or beside the meter at the street. Most valves close by turning the handle clockwise, or by turning a lever so it sits across the pipe. If the valve is stiff, do not force it with a tool; the valve at the meter can be closed instead.' },
+      { q: 'What should I do while waiting for an emergency plumber?', a: 'Once the water is off, move valuables and electrical items away from the wet area and keep clear of standing water near outlets. Open a tap at the lowest point of the house to drain the water left in the pipes. Stop using drains if sewage is backing up. Take photos of the damage for your records, and note where the water first appeared, since that helps the plumber find the cause.' }
+    ]
+  },
+  'drain-cleaning': {
+    answer: "Drain cleaning removes clogs and buildup from kitchen, bath, laundry and main drain lines. Nassim's Plumbing LLC, a licensed plumber in Hawthorne, CA, clears blocked drains across the South Bay.",
+    faq: [
+      { q: 'Why does my drain keep clogging after it has been cleared?', a: 'A drain that blocks again soon after clearing was often only poked through rather than cleaned to its full width, so the rest of the buildup catches new debris. Repeat clogs can also point to a problem in the pipe itself, such as roots at a joint, a sagging section that holds water, or a damaged pipe. A camera inspection shows which of these is the cause.' },
+      { q: 'What should not go down a kitchen drain?', a: 'Grease, oil and fat are the main cause of kitchen drain clogs, because they cool and set on the pipe wall. Coffee grounds, eggshells, rice, pasta and fibrous peelings add to the buildup. Wipe greasy pans with a paper towel before washing them, use a sink strainer, and run plenty of water after using a garbage disposal. Wet wipes and paper towels should never be flushed.' },
+      { q: 'What happens during a professional drain cleaning?', a: 'The plumber first works out whether the clog is in the branch line serving one fixture or in the main line shared by the whole building. A drain machine then feeds a steel cable with a cutting head through the pipe from the fixture or a cleanout. Once the line flows, the fixture is reconnected and water is run through it to confirm it drains properly. A camera may follow if the line resists.' }
+    ]
+  },
+  'hydro-jetting': {
+    answer: "Hydro jetting cleans drain and sewer lines with high-pressure water that scours the pipe wall. Nassim's Plumbing LLC, a licensed plumber in Hawthorne, CA, jets kitchen lines and mains across the South Bay.",
+    faq: [
+      { q: 'How is hydro jetting different from cabling a drain?', a: 'A cable spins a cutting head through a blockage and opens a channel, which gets water moving again but can leave buildup on the pipe wall. Hydro jetting sends water at high pressure through a nozzle that scours the full circumference of the pipe and flushes the debris downstream. That makes jetting the better fit for grease and root film that keep closing a line.' },
+      { q: 'When is hydro jetting worth it?', a: 'Jetting suits lines that block again and again even after cabling, kitchen lines coated in hardened grease, commercial waste lines, and mains with fine roots growing in at the joints. It is less useful for a single soft clog close to a fixture, which a plunger or hand auger can clear. A plumber can look at the history of the line and a camera view before suggesting it.' },
+      { q: 'Is hydro jetting safe for older pipes?', a: "It depends on the pipe's condition rather than its age alone. Sound cast iron, clay and plastic lines can usually be jetted with the pressure and nozzle matched to the material. Pipe that is cracked, badly corroded or partly collapsed can be made worse, so a camera inspection normally comes first. If the line is not a good candidate, repair comes before cleaning." }
+    ]
+  },
+  'sewer-line-repair': {
+    answer: "Sewer line repair fixes the pipe that carries waste to the public sewer. Nassim's Plumbing LLC, a licensed Hawthorne, CA plumber, inspects and repairs sewer laterals.",
+    faq: [
+      { q: 'What are the signs of a damaged sewer line?', a: 'Warning signs include several drains backing up at once, water rising in a tub or shower when a toilet flushes, gurgling from drains, a sewage smell outside the house, and a patch of yard that stays wet or grows greener than the rest. Repeat clogs in the main line are another clue. A camera inspection confirms whether the sewer line is the cause.' },
+      { q: 'Can a sewer line be replaced without digging up the whole yard?', a: 'Often, yes. Trenchless methods either pull a new pipe through the path of the old one or line the old pipe from the inside, usually working from small access pits. They are not suitable for every line: a pipe that has collapsed, sags badly or runs at the wrong slope may still need a trench. A camera inspection shows which method fits the line.' },
+      { q: 'Should a sewer line be repaired or fully replaced?', a: 'A single defect in an otherwise sound pipe, such as a cracked joint or a root entry point, can often be repaired on its own. When the camera shows damage along much of the line, such as repeated cracks, heavy corrosion or several sags, replacing the whole lateral is usually the sounder choice. Local codes may require a permit for either; ask your plumber.' }
+    ]
+  },
+  'water-leak-detection': {
+    answer: "Water leak detection finds hidden leaks in supply pipes, walls and floors before anything is opened. Nassim's Plumbing LLC, a licensed plumber in Hawthorne, CA, locates leaks across the South Bay.",
+    faq: [
+      { q: 'How can I tell if I have a hidden water leak?', a: "Common signs are a water bill that rises without a change in use, the meter's flow indicator moving while every tap is off, warm spots on a floor, damp or musty smells in a closet, and paint that bubbles or stains that grow. Turning off every fixture and watching the meter is a simple first check that a homeowner can do before calling a plumber." },
+      { q: 'How do plumbers find a leak without opening walls?', a: 'Leak detection works by narrowing down. The plumber isolates parts of the system and pressure tests them one at a time to rule out sections of pipe. Acoustic listening equipment then picks up the sound water makes as it escapes a pressurized line, and thermal imaging can show warm or cool patches. The goal is to mark one spot, so only one small opening is needed for the repair.' },
+      { q: 'Is a slow hidden leak worth finding if the damage looks small?', a: 'Yes. Water from a slow leak keeps soaking into framing, drywall, flooring or the soil under a slab, and the visible stain usually shows only part of the damage. Over time that can lead to rot, mold and higher water bills. Finding the source early keeps the repair small and gives you a clear record of what was found.' }
+    ]
+  },
+  'slab-leak-repair': {
+    answer: "Slab leak repair fixes a water pipe that has failed under a concrete foundation. Nassim's Plumbing LLC, a licensed plumber in Hawthorne, CA, repairs or re-routes these lines across the South Bay.",
+    faq: [
+      { q: 'What are the signs of a slab leak?', a: 'Typical signs are a warm spot on the floor, the sound of running water when nothing is on, damp carpet or flooring in one area, cracks appearing in flooring, a drop in hot water pressure, and a water bill that rises for no reason. A hot water line leaking under the slab often shows as warmth first. A plumber can confirm it with meter and pressure tests.' },
+      { q: 'Should a slab leak be repaired through the floor or re-routed?', a: 'A spot repair opens the floor and slab directly over the leak and fixes that section of pipe. A re-route abandons the leaking line under the slab and runs a new one through the walls or attic instead. Spot repair suits a single failure in otherwise sound pipe; re-routing often makes more sense when the line has started to fail in more than one place.' },
+      { q: 'Why do slab leaks happen?', a: 'Copper supply lines under a slab can wear through from the inside because of water chemistry and flow, or from the outside where the pipe rubs against concrete or sits in corrosive soil. Shifting ground and poor original installation can add stress at bends and joints. Once a pinhole appears in a run, other weak points in that same run are often close behind.' }
+    ]
+  },
+  'repiping': {
+    answer: "Repiping replaces old or failing water supply pipes with new copper or PEX. Nassim's Plumbing LLC, a licensed plumber in Hawthorne, CA, plans whole-house and partial repipes across the South Bay.",
+    faq: [
+      { q: 'How do I know if my house needs repiping?', a: 'Signs include low water pressure that gets worse when another tap opens, rusty or discolored water when a tap is first opened, repeated pinhole leaks on the same run, and visible corrosion at exposed pipes. Houses still on original galvanized steel piping are the most common candidates, because galvanized pipe closes up from the inside as it corrodes.' },
+      { q: 'Should I choose copper or PEX for a repipe?', a: 'Both are accepted for home water supply. Copper is rigid, long proven and handles heat well, while PEX is flexible plastic tubing that needs fewer fittings and can be routed through walls with smaller openings. The right choice depends on the layout of the house, the local water, and what the building department accepts. A plumber can explain the trade-offs for your home.' },
+      { q: 'Can I stay in my home during repiping?', a: 'Usually, yes. A repipe is normally staged so the new lines are run and connected while the old system still works, and the water is shut off only for the switchover at each section. Expect small openings in drywall where pipes are reached, which are patched afterwards. Clearing furniture from walls with plumbing and keeping a path to the work areas helps the job go smoothly.' }
+    ]
+  },
+  'water-heaters': {
+    answer: "Water heater service is the repair and replacement of the tank that heats a home's water. Nassim's Plumbing LLC, a licensed plumber in Hawthorne, CA, services gas and electric tanks across the South Bay.",
+    faq: [
+      { q: 'What are the signs a tank water heater is failing?', a: 'Common warning signs are hot water that runs out sooner than it used to, rumbling or popping while the tank heats, rusty water from the hot taps only, and dampness or rust around the base of the tank. Tank heaters wear out over time, and these symptoms usually build gradually rather than appearing overnight. Water coming from the tank body itself is the clearest sign that the unit needs attention soon.' },
+      { q: 'Should a water heater be repaired or replaced?', a: 'It depends on which part has failed. Thermostats, heating elements, gas controls, relief valves and anode rods are separate components that a plumber can usually test and replace, so a heater with one of those faults is often repairable. A tank that leaks from its own body cannot be sealed, and replacement is the normal answer. A plumber can inspect the unit and explain which situation applies before any work is agreed.' },
+      { q: 'What does replacing a tank water heater involve?', a: "The old tank is shut off, drained, disconnected and removed. The new one is set in place and connected to the water lines and to its gas or electric supply, and gas units are also connected to a vent. Water heaters in California are braced with seismic straps. Depending on the home's plumbing, the job can also include a drip pan, a drain line for the relief valve and an expansion tank. The heater is then filled and tested." },
+      { q: 'Is a permit needed to replace a water heater?', a: 'Local codes may require a permit and an inspection when a water heater is replaced; ask your plumber what applies at your address. Requirements are set by the city or county building department, so they can differ between South Bay cities. A permit inspection generally looks at safety items such as the venting, the earthquake strapping and the relief valve piping. A licensed plumber can tell you whether a permit applies and who arranges it.' },
+      { q: 'How should I get ready for a water heater appointment?', a: 'Clear a path to the heater and move stored items away from it so there is room to work. Note what the heater is doing and when, such as how quickly the hot water runs out or where water is showing up. If you can, find the label on the tank, which lists the fuel type and capacity. If the tank is actively leaking, turn off the cold water valve above it and call a plumber.' }
+    ]
+  },
+  'tankless-water-heaters': {
+    answer: "A tankless water heater heats water on demand, with no storage tank. Nassim's Plumbing LLC, a licensed Hawthorne, CA plumber, installs and services them.",
+    faq: [
+      { q: 'Is a tankless water heater right for my home?', a: 'A tankless unit suits homes that want continuous hot water and the floor space a tank takes up. It needs a gas line large enough for the burner, a proper vent route, and often scale protection where the water is hard. If the existing gas supply or venting cannot support it, a tank heater may be the better choice. A plumber can check those points before recommending one.' },
+      { q: 'Why does my tankless water heater run cold during showers?', a: "Common causes are a gas line too small for the unit's burner, scale buildup in the heat exchanger, a dirty inlet filter, or more hot water demand at once than the unit is sized for. Some units also shut down when flow is very low, which can happen at a single tap set to a trickle. A plumber can check gas pressure, flow and error codes to find the cause." },
+      { q: 'Does a tankless water heater need maintenance?', a: 'Yes. Minerals in the water build up as scale inside the heat exchanger, which reduces efficiency and can trigger error codes. Flushing the unit with a descaling solution on a regular schedule, cleaning the inlet water filter, and checking the venting and condensate drain keep it working properly. How often it needs flushing depends on the water hardness and how much hot water the home uses.' }
+    ]
+  },
+  'boiler-repair': {
+    answer: "Boiler repair and installation covers hydronic heating systems. Nassim's Plumbing LLC, a licensed Hawthorne, CA plumber, repairs and replaces boilers and their controls.",
+    faq: [
+      { q: 'Why is one zone of my boiler system cold?', a: 'When the boiler fires but one zone stays cold, the cause is usually in that zone rather than the boiler itself. A zone valve stuck closed, a failed circulator pump, air trapped in the loop, or a thermostat or control fault are the common culprits. Checking system pressure, bleeding air and testing the valve and pump in order usually finds it.' },
+      { q: 'What does it mean if the boiler pressure gauge is high or keeps dropping?', a: 'Pressure that climbs too high often points to a failed expansion tank or a fill valve letting in too much water, and it can make the relief valve discharge. Pressure that keeps dropping usually means water is escaping somewhere, through a leak in the piping, a radiator valve or the relief valve. Both are worth having a plumber look at before the system is run hard.' },
+      { q: 'Should an old boiler be repaired or replaced?', a: 'Many boiler problems are in parts that can be replaced on their own, such as pumps, valves, igniters, sensors and controls. Replacement becomes the better option when the heat exchanger leaks or is cracked, when parts are no longer available, or when repairs keep coming back. A plumber can test the boiler and the system around it and explain which situation applies.' }
+    ]
+  },
+  'gas-line-repair': {
+    answer: "Gas line repair covers fixing leaks in fuel gas piping and running new appliance lines. Nassim's Plumbing LLC, a licensed plumber in Hawthorne, CA, sizes, tests and repairs gas piping across the South Bay.",
+    faq: [
+      { q: 'What should I do if I smell gas?', a: 'Leave the building with everyone inside, and do not switch lights or appliances on or off, use a phone indoors, or light anything on the way out. From a safe distance outside, call the gas utility or the emergency number. Once the utility has made the site safe, a licensed plumber can find and repair the leak in the gas piping.' },
+      { q: 'Can a new gas appliance be added to my existing gas line?', a: 'Sometimes. Each gas line is sized for the total load of the appliances it feeds and the distance it runs. Adding a range, dryer, fire pit or tankless water heater can exceed what the existing pipe carries, which leads to weak flames or appliances that shut down. A plumber can add up the connected load and tell you whether the line needs upsizing.' },
+      { q: 'Does gas line work need a permit and inspection?', a: 'Gas piping work commonly requires a permit, and the new or repaired piping is usually pressure tested and inspected before it is put into service. Requirements are set by the local building department, so they vary between cities. A licensed plumber can tell you whether a permit applies to your job and who arranges the inspection.' }
+    ]
+  },
+  'backflow-prevention': {
+    answer: "Backflow prevention keeps used water out of the drinking water supply. Nassim's Plumbing LLC, a licensed Hawthorne, CA plumber, tests and repairs backflow assemblies.",
+    faq: [
+      { q: 'What is a backflow preventer and why is it required?', a: 'A backflow preventer is a valve assembly that lets water flow only from the public supply into the property, never the other way. It stops water from irrigation systems, boilers, fire lines or commercial equipment being drawn back into the drinking water if pressure in the main drops. Water suppliers require these assemblies where a cross-connection could contaminate the public supply.' },
+      { q: 'How often does a backflow assembly need testing?', a: 'Water suppliers set the testing schedule, and they commonly require testable assemblies to be checked annually and after any repair or relocation. The test is done by a certified backflow tester, who checks each check valve and relief valve with a test kit and files the report with the water supplier. Keep the notice and the report together so the next due date is easy to track.' },
+      { q: 'What happens if a backflow assembly fails its test?', a: 'A failed test means one of the internal check valves or the relief valve is not sealing as it should. Often the assembly can be rebuilt with a repair kit of new seals, springs and discs, then retested. If the body is damaged or the assembly is too old for parts, it is replaced. The passing test report is then filed with the water supplier.' }
+    ]
+  },
+  'toilet-repair': {
+    answer: "Toilet repair and installation fixes running, leaking or rocking toilets. Nassim's Plumbing LLC, a licensed Hawthorne, CA plumber, repairs and installs toilets.",
+    faq: [
+      { q: 'Why does my toilet keep running?', a: 'A toilet that refills on its own is usually losing water from the tank into the bowl. The most common cause is a worn or warped flapper that no longer seals, followed by a fill valve set too high so water spills into the overflow tube, or a chain that is too short. These parts are small and can be replaced without removing the toilet.' },
+      { q: 'Is a rocking toilet a problem?', a: 'Yes, it is worth fixing soon. When a toilet moves, it can break the wax seal between the toilet and the drain flange, and the leak then runs into the subfloor rather than onto the visible floor. Fixing it usually means lifting the toilet, checking the flange for damage, replacing the seal and resetting the toilet so it sits firm and level.' },
+      { q: 'When should a toilet be replaced instead of repaired?', a: 'Replacement makes sense when the bowl or tank is cracked, when the toilet keeps clogging because of its design, or when repeated repairs have not fixed a weak flush. Many owners also replace an older toilet to use less water per flush. Measuring the distance from the wall to the floor bolts helps when choosing a new model that fits the existing drain.' }
+    ]
+  },
+  'shower-installation': {
+    answer: "Shower installation is fitting the valve, supply lines, drain and trim for a shower. Nassim's Plumbing LLC, a licensed plumber in Hawthorne, CA, installs shower valves and full rough-ins across the South Bay.",
+    faq: [
+      { q: 'Why does my shower turn hot or cold when someone flushes a toilet?', a: 'That swing happens when the shower valve does not balance pressure. When a toilet or tap draws cold water, the cold supply to the shower drops and the mix suddenly gets hotter. Pressure-balance and thermostatic valves correct for this automatically. Replacing an older valve with one of these usually fixes the problem, and the work is done from the shower wall.' },
+      { q: 'What is the difference between a pressure-balance and a thermostatic shower valve?', a: 'A pressure-balance valve keeps the ratio of hot to cold water steady when supply pressure changes, which prevents sudden temperature swings. A thermostatic valve senses the water temperature itself and holds it at the set point, and it often allows separate control of flow and temperature. Thermostatic valves are a common choice for showers with several outlets, such as body sprays.' },
+      { q: 'Can a tub be converted to a walk-in shower?', a: 'Usually, yes. The conversion involves removing the tub, moving or resizing the drain for a shower pan or tiled base, installing a shower valve at the right height, and waterproofing the walls and floor. The drain and valve are tested before the walls are closed. Local codes may require a permit for this work; ask your plumber what applies at your address.' }
+    ]
+  },
+  'garbage-disposal': {
+    answer: "A garbage disposal grinds food waste under a kitchen sink. Nassim's Plumbing LLC, a licensed Hawthorne, CA plumber, installs, repairs and replaces them.",
+    faq: [
+      { q: 'Why does my garbage disposal hum but not turn?', a: 'A humming disposal that does not spin is usually jammed, with something hard caught between the grinding plate and the housing. With the power switched off at the switch and the breaker, the flywheel can often be freed using the hex key socket on the underside. If it still hums after that, or trips the reset button again and again, the motor may be failing.' },
+      { q: 'Can a leaking garbage disposal be repaired?', a: 'It depends on where the leak is. A leak at the sink flange or at the drain or dishwasher connection can often be fixed by resealing or tightening that joint. A leak from the body of the disposal usually means the housing has corroded through, and the unit needs replacing. Running a dry paper towel around each joint helps pinpoint the source.' },
+      { q: 'What is involved in replacing a garbage disposal?', a: 'The old unit is disconnected from the power, the drain and any dishwasher hose, then removed from its mounting ring. The new disposal is mounted, often with a new sink flange, and wired or plugged in. The drain arm and trap are checked and redone where the old arrangement was poor, and the unit is run with water to check for leaks.' }
+    ]
+  },
+  'bathroom-kitchen-remodeling': {
+    answer: "Bathroom and kitchen remodeling needs new pipes, drains and fixtures. Nassim's Plumbing LLC, a licensed Hawthorne, CA plumber, does that work from rough-in to trim.",
+    faq: [
+      { q: 'Can plumbing fixtures be moved during a bathroom or kitchen remodel?', a: 'Usually, yes, but drains are harder to move than supply lines. A drain needs enough slope to the main line and a proper vent, so moving a toilet or shower across a room may mean opening the floor. Supply lines are more flexible. A plumber can check the existing layout before the design is final and explain what each change involves.' },
+      { q: 'What is plumbing rough-in in a remodel?', a: 'Rough-in is the stage where new supply and drain lines are run inside the open walls and floors, with valves and drain fittings set at the right heights for the planned fixtures. It is usually inspected before the walls are closed. Trim-out comes later, after tile and cabinets, when the faucets, toilets and other fixtures are installed and tested.' },
+      { q: 'Does a kitchen remodel need a plumbing permit?', a: 'Local codes may require a permit when plumbing is added, moved or replaced, rather than simply swapping a faucet in the same place. Requirements are set by the city or county building department, so they vary. Inspections usually happen at rough-in and at the end. Ask your plumber or general contractor whether a permit applies to your remodel and who arranges it.' }
+    ]
+  },
+  'water-filtration': {
+    answer: "Water filtration treats the water at a tap or for a whole house to reduce taste, sediment or contaminants. Nassim's Plumbing LLC, a licensed plumber in Hawthorne, CA, installs filtration systems across the South Bay.",
+    faq: [
+      { q: 'Which water filtration system do I need?', a: "It depends on what is in the water. Carbon filters reduce chlorine taste and odor, sediment filters catch sand and rust, and reverse osmosis removes a broader set of dissolved contaminants for drinking water. Your water supplier's annual quality report and a test at the tap show what is present, so a system can be matched to it rather than chosen from a catalog." },
+      { q: 'What is the difference between an under-sink filter and a whole-house filter?', a: 'An under-sink system treats water at one tap, usually the kitchen, for drinking and cooking, and often uses reverse osmosis or carbon cartridges. A whole-house system sits on the main line and treats all the water entering the home, which helps with sediment or chlorine at every fixture. Some homes use both, with whole-house filtration for general use and an under-sink unit for drinking water.' },
+      { q: 'How often should filter cartridges be changed?', a: 'Cartridges are changed on the schedule the manufacturer sets for each stage, adjusted for how much water the household uses and what is in it. A drop in flow, a returning taste or odor, or a filter that looks dark with sediment are signs a change is due. Keeping a written record of change dates makes it easier to stay on schedule.' }
+    ]
+  },
+  'water-softeners': {
+    answer: "A water softener removes the minerals that make water hard and leave scale in pipes and heaters. Nassim's Plumbing LLC, a licensed plumber in Hawthorne, CA, sizes and installs softeners across the South Bay.",
+    faq: [
+      { q: 'How do I know if I have hard water?', a: "Hard water leaves white scale on faucets, shower glass and kettles, makes soap lather poorly, and can leave laundry feeling stiff. Over time, scale also builds up inside water heaters and valves. A hardness test at the tap measures the minerals present, and your water supplier's quality report lists the typical hardness of the supply." },
+      { q: 'What is the difference between a water softener and a salt-free conditioner?', a: 'A traditional water softener uses ion exchange, swapping hardness minerals for sodium or potassium as water passes through resin, and it regenerates using salt from a brine tank. A salt-free conditioner does not remove the minerals; it changes how they behave so they are less likely to form scale. Softeners reduce hardness itself, while conditioners mainly reduce scale buildup.' },
+      { q: 'Does a water softener need maintenance?', a: "Yes, though not much. The brine tank needs salt topped up regularly, and the salt level should be checked so it does not form a hard crust, called a salt bridge. The control settings should match the household's water use and hardness. Now and then the resin bed or valve needs service, which a plumber can check during a routine visit." }
+    ]
+  },
+  'commercial-plumbing': {
+    answer: "Commercial plumbing is plumbing for restaurants, shops and offices. Nassim's Plumbing LLC, a licensed Hawthorne, CA plumber, works around business hours.",
+    faq: [
+      { q: 'How is commercial plumbing different from residential plumbing?', a: 'Commercial systems usually serve more people and carry heavier loads, so pipes, water heaters and drains are larger and see more wear. Restaurants have grease waste lines and interceptors, multi-unit buildings have shared risers, and many properties need testable backflow assemblies. Work also has to be planned around business operations, tenants and inspection requirements.' },
+      { q: 'How can a restaurant keep its kitchen drains flowing?', a: 'Grease is the main enemy of restaurant drains. Scraping plates before washing, keeping fats and oils out of sinks, and having the grease interceptor pumped on a regular schedule all help. Lines that still slow down can be cleaned by hydro jetting, which removes grease from the pipe wall. Planned maintenance is easier to schedule than a blocked line during service.' },
+      { q: 'Does a tenant improvement need permitted plumbing work?', a: 'Often, yes. When a tenant improvement adds or moves sinks, restrooms, floor drains or kitchen equipment, local codes may require a permit and inspections at rough-in and completion. The building owner or property manager may also have requirements for contractors working on site. A licensed plumber can explain what applies to the space and coordinate the plumbing with the other trades.' }
+    ]
+  },
+  'service-agreements': {
+    answer: "A plumbing service agreement is a plan of scheduled maintenance visits. Nassim's Plumbing LLC, a licensed Hawthorne, CA plumber, offers them for homes and buildings.",
+    faq: [
+      { q: 'What does a plumbing maintenance plan usually include?', a: 'A typical plan covers a scheduled inspection of the water heater, with a flush and anode check, exercising shut-off and angle stop valves, checking supply lines and visible pipes for wear, testing water pressure, and inspecting drains that have caused trouble before. For commercial properties it often includes keeping backflow testing on schedule. A written report records what was checked and what needs attention.' },
+      { q: 'Who benefits most from a service agreement?', a: 'Agreements suit property managers and landlords who look after buildings they do not live in, businesses where unplanned downtime is disruptive, and owners of houses with ageing plumbing. They also help anyone who has compliance testing to track, such as backflow assemblies. The main benefit is finding worn parts during a planned visit instead of after they fail.' },
+      { q: 'Is preventive plumbing maintenance worth it for a home?', a: 'For many homes it is. Most plumbing parts wear gradually, and the signs, such as sediment in a water heater, a valve that will not close, or a supply hose starting to bulge, are visible to someone who looks for them. Catching those during a planned visit is usually simpler than dealing with the same failure as an emergency.' }
+    ]
+  }
+};
+SERVICES.forEach(s => { Object.assign(s, SERVICE_GEO[s.slug] || {}); });
+
 const BY_SLUG = Object.fromEntries(SERVICES.map(s => [s.slug, s]));
 
 /* ---------------------------------------------------------------- chrome */
@@ -472,6 +663,7 @@ function footer(depth){
     <div class="foot-bottom">
       <span>&copy; <span data-year>2026</span> ${BIZ.legal}. All rights reserved.</span>
       <span class="lic"><i></i> CA Lic. No ${BIZ.lic} &middot; Quality Work. Honest Service.</span>
+      ${lastUpdated()}
     </div>
   </div>
 </footer>`;
@@ -552,7 +744,7 @@ function head(o){
 ${SITE_URL ? `<meta property="og:url" content="${pageUrl(o.path)}">
 ` : ''}`;
   const jsonld = (o.jsonld || []).map(j => `<script type="application/ld+json">
-${JSON.stringify(j, null, 2)}
+${JSON.stringify(j, null, 2).replace(/</g, '\\u003c')}
 </script>
 `).join('');
   return `<!doctype html>
@@ -624,6 +816,40 @@ function serviceSchema(plain){
   };
 }
 
+/* FAQ: the visible section and the FAQPage JSON-LD are both built from the
+   entry's one `faq` array ({ q, a } in plain text), so they cannot diverge.
+   The section is the LAST band inside <main>: geo-audit reads an answer as
+   all the text up to the next question or <h2>, so nothing may follow it.
+   `band` is the band class that keeps the bands alternating on that page. */
+function faqSection(entry, heading, band){
+  if (!entry.faq || !entry.faq.length) return '';
+  return `
+<!-- ##### SECTION: MARKUP / FAQ ##### -->
+<div class="${band}">
+<section class="sec" id="faq">
+  <div class="wrap">
+    <div class="prose" data-rev>
+      <div class="eyebrow">Questions</div>
+      <h2>${heading}</h2>
+      ${entry.faq.map(x => `<h3>${esc(x.q)}</h3>\n      <p>${esc(x.a)}</p>`).join('\n      ')}
+    </div>
+  </div>
+</section>
+</div>`;
+}
+function faqSchema(entry){
+  if (!entry.faq || !entry.faq.length) return null;
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: entry.faq.map(x => ({
+      '@type': 'Question',
+      name: x.q,
+      acceptedAnswer: { '@type': 'Answer', text: x.a }
+    }))
+  };
+}
+
 /* One .idx grid card. The heading level depends on where the grid sits:
    h3 under a section h2 (home page), h2 where the grid follows the page h1
    (services index, areas index). Both levels share one CSS rule. */
@@ -650,7 +876,7 @@ function servicePage(svc){
       title: `${plain} | ${BIZ.name}`,
       desc: `${svc.short} - across the South Bay, Los Angeles County. CA Lic. No ${BIZ.lic}.`
     },
-    jsonld: [serviceSchema(plain)]
+    jsonld: [serviceSchema(plain), faqSchema(svc)].filter(Boolean)
   })}
 <main>
 <!-- ##### SECTION: MARKUP / SERVICE HERO ##### -->
@@ -664,7 +890,7 @@ function servicePage(svc){
           ${plain}
         </div>
         <h1>${svc.name}</h1>
-        <p class="lede">${svc.lede}</p>
+        <p class="lede">${svc.answer ? esc(svc.answer) : svc.lede}</p>
         <div class="cta">
           <button class="btn btn-solid" type="button" data-book="${plain.replace(/"/g,'')}">Schedule service</button>
           <a class="btn btn-ghost" href="tel:${BIZ.tel}">Call ${BIZ.phone}</a>
@@ -785,7 +1011,7 @@ function servicePage(svc){
     </div>
   </div>
 </section>
-</div>
+</div>${faqSection(svc, `${svc.name}: common questions`, 'band band-navy')}
 ${tail(1)}`;
 }
 
@@ -803,7 +1029,7 @@ function indexPage(){
     <div data-rev style="max-width:62ch">
       <div class="crumbs"><a href="../index.html">Home</a><span>/</span> Services</div>
       <h1>Everything we do,<br>in one place.</h1>
-      <p class="lede">Residential and light commercial plumbing across the South Bay &mdash; Torrance, Inglewood, El Segundo, Gardena, the beach cities and everywhere between. Pick the one that sounds like your problem, or call and describe it and we will work out which it is.</p>
+      <p class="lede">${BIZ.legal}, a licensed plumber in Hawthorne, CA (CA Lic. No ${BIZ.lic}), does residential and light commercial plumbing across the South Bay, from Torrance and Inglewood to El Segundo, Gardena and the beach cities. Pick the service that sounds like your problem, or call and describe it.</p>
       <div class="cta">
         <button class="btn btn-solid" type="button" data-book>Book a visit</button>
         <a class="btn btn-ghost" href="tel:${BIZ.tel}">Call ${BIZ.phone}</a>
@@ -1287,6 +1513,142 @@ CITIES.forEach(c => {
 });
 CITIES.sort((a, b) => a.i - b.i);
 
+/* GEO fields per city (geo-rewrite skill), keyed by city name. Same rules as
+   SERVICE_GEO, plus the city copy rules: the answer says only that the city
+   is in the service area; the FAQs explain plumbing in general terms and
+   state nothing about the place. */
+const CITY_GEO = {
+  'Torrance': {
+    answer: "Nassim's Plumbing LLC is a licensed plumber in Hawthorne, CA, and Torrance is part of its South Bay service area. This page explains plumbing emergencies.",
+    faq: [
+      { q: 'What should I keep on hand for a plumbing emergency?', a: "It helps to know where the main shut-off valve is and to keep a meter key or adjustable wrench near it, since some valves are stiff. A flashlight, towels, a bucket and a wet vacuum help contain water. Keep the plumber's phone number saved, and label the shut-off valves for the water heater and each fixture so anyone in the household can find them." },
+      { q: 'Should I call a plumber or the water supplier when water is leaking near the meter?', a: 'It depends on which side of the meter the leak is on. The water supplier is usually responsible for the meter and the pipe on the street side of it, while the property owner is responsible for the line from the meter to the building. If water is coming up in the meter box itself, contacting the water supplier first is sensible; a leak on the house side is a job for a plumber.' },
+      { q: 'Can an emergency plumbing repair be temporary?', a: 'Sometimes the right first step is a make-safe rather than the full repair. A burst length of pipe can be capped or clamped, a leaking fixture isolated, or a failed water heater shut off and drained so the rest of the house has water. The permanent repair is then planned once the cause is clear. A plumber should explain which parts of the work are temporary and what still needs doing.' }
+    ]
+  },
+  'Inglewood': {
+    answer: "Inglewood is in the South Bay area served by Nassim's Plumbing LLC, a licensed plumber with its shop in Hawthorne, CA. This page explains why drains clog.",
+    faq: [
+      { q: 'Why does my drain smell even when it is not clogged?', a: 'A smell from a drain that flows well often comes from a dry trap, where the water seal that blocks sewer gas has evaporated because the fixture is rarely used. Running water for a moment refills it. Other causes are buildup on the pipe wall, a blocked or damaged vent, or a loose seal at a toilet. If the smell persists, a plumber can trace the source.' },
+      { q: 'What is a cleanout, and why does a plumber need one?', a: 'A cleanout is a capped access fitting on a drain or sewer line, often found outside near the foundation or in a garage. It lets a plumber feed a cable or camera into the main line without pulling a toilet or working through a fixture. A property without an accessible cleanout can have one added, which makes future main line work simpler.' },
+      { q: 'Can tree roots block a drain line?', a: 'Yes. Roots are drawn to the moisture around small gaps at pipe joints, especially in clay and cast iron lines, and they grow into the pipe as fine hair that catches paper and waste. Cabling cuts them back, and hydro jetting can clear root film more thoroughly. Because roots return, a camera inspection helps decide whether the joint needs repair.' }
+    ]
+  },
+  'Gardena': {
+    answer: "Nassim's Plumbing LLC, a licensed plumber based in Hawthorne, CA, serves Gardena as part of the South Bay. This page explains hydro jetting.",
+    faq: [
+      { q: 'How can I tell if my kitchen line needs more than a standard drain cleaning?', a: 'A kitchen line that slows down again soon after each cabling, drains slowly at more than one sink, or gurgles when the dishwasher empties often has grease coated along its length rather than a single clog. A camera inspection shows how much of the pipe wall is lined with buildup. If it is widespread, a full-width cleaning such as hydro jetting usually lasts longer than another cable run.' },
+      { q: 'Does a building need to be empty during hydro jetting?', a: 'No. The work is done through a cleanout, usually outside, and only the drains on the line being cleaned need to stay unused while the jetter runs. Water and debris are flushed downstream into the sewer. Clearing a path to the cleanout and letting the plumber know about any fixtures that have backed up recently are the main ways to prepare.' },
+      { q: 'What keeps a drain line clear after it has been jetted?', a: 'Keeping grease, oil and food solids out of kitchen sinks is the biggest factor. Wipe pans before washing, use sink strainers, and avoid flushing wipes or paper towels. For lines with a history of roots or heavy grease, a camera check or cleaning on a regular schedule catches buildup before it blocks the line. A plumber can suggest a schedule based on what the camera showed.' }
+    ]
+  },
+  'El Segundo': {
+    answer: "El Segundo is one of the South Bay cities served by Nassim's Plumbing LLC, a licensed plumber from Hawthorne, CA. This page explains sewer line problems.",
+    faq: [
+      { q: 'Is a sewer inspection worth doing before buying a property?', a: 'It is a common step, because the sewer lateral is out of sight and a general home inspection usually does not include it. A camera run from a cleanout shows the pipe material, its condition, roots, cracks and any sags. Knowing that before closing gives a buyer information to plan for repairs or discuss them with the seller.' },
+      { q: 'Why does sewage come up in the shower when the washing machine drains?', a: 'When a large volume of water hits a main line that is partly blocked, it backs up to the lowest opening in the house, which is often a shower or tub drain. The washing machine is simply the trigger. This points to a problem in the shared main line rather than the shower itself. Stopping water use and having the main line cleared and inspected is the next step.' },
+      { q: 'What can be done to prevent sewer line backups?', a: 'Keep grease, wipes, paper towels and hygiene products out of drains and toilets, since they collect at joints and sags in the line. Where roots have been a problem, cleaning the line on a regular schedule keeps them from closing it. A backwater valve can stop sewage from the public main flowing back into a building. A plumber can say whether one suits your line.' }
+    ]
+  },
+  'Lawndale': {
+    answer: "Lawndale is one of the South Bay cities covered by Nassim's Plumbing LLC, a licensed plumber in Hawthorne, CA. This page explains how hidden leaks are found.",
+    faq: [
+      { q: 'Why is my water bill suddenly higher?', a: 'A sudden rise without a change in use often comes from a running toilet, a dripping fixture, an irrigation valve stuck open, or a hidden leak in a supply pipe. Check toilets first by adding food coloring to the tank and watching for color in the bowl. If that is fine, the meter check on this page shows whether water is still flowing with everything off.' },
+      { q: 'What should I do after a hidden leak is found?', a: 'Shut off the water to the affected line, or to the whole house if the leak is active, and dry the area so damage does not spread. Take photos and keep the written findings from the leak location, which are useful records. Then compare repair options for that pipe, such as a spot repair or rerouting the line, before the opening is closed up.' },
+      { q: 'Can an irrigation system leak without showing?', a: 'Yes. A cracked lateral pipe, a broken sprinkler head below ground, or a valve that does not fully close can let water soak into soil without pooling on the surface. Signs include soggy patches, unusually green areas, or a meter that keeps moving when indoor fixtures are off. Closing the irrigation shut-off and checking the meter again tells you whether the leak is on that system.' }
+    ]
+  },
+  'Hawthorne': {
+    answer: "Nassim's Plumbing LLC is a licensed plumber with its shop at 4249 W 138th St #B, Hawthorne, CA 90250. This page explains slab leaks.",
+    faq: [
+      { q: 'Can a slab leak damage the foundation?', a: 'Water escaping under a slab can soften or wash away the soil beneath it, and over time that can contribute to settling, cracks in flooring and damage to finishes. Flooring and walls near the leak are often affected first. Finding and stopping the leak early keeps the repair small and limits damage to the structure above it.' },
+      { q: 'Is a slab leak on the hot or the cold line?', a: 'Either is possible. A leak on a hot water line under the slab often shows as a warm spot on the floor and a water heater that runs more than usual. A leak on the cold line has no warm spot, so it is more often noticed through the water bill or the meter. Testing the hot and cold sides separately tells a plumber which line is leaking.' },
+      { q: "Where is the shop for Nassim's Plumbing LLC?", a: "The shop is at 4249 W 138th St #B, Hawthorne, CA 90250. Nassim's Plumbing LLC holds CA Lic. No 1155035 and works across the South Bay, Los Angeles County, in the cities listed on this site. To arrange a visit, use the Book a visit button or the call link on this page." }
+    ]
+  },
+  'Manhattan Beach': {
+    answer: "Manhattan Beach is part of the South Bay service area of Nassim's Plumbing LLC, a licensed plumber operating from Hawthorne, CA. This page explains repiping.",
+    faq: [
+      { q: 'Are walls opened during a whole-house repipe?', a: 'Some openings are needed, but they are kept small. The new piping is fed through walls, ceilings or the attic, and access holes are cut at fixtures and at points where the pipe changes direction. Openings are patched afterwards; painting to match is often a separate step. Moving furniture away from plumbing walls before work starts makes the access easier.' },
+      { q: 'Is a partial repipe ever enough?', a: 'Sometimes. If leaks and corrosion are limited to a single run, such as the line feeding a kitchen or a bathroom group, replacing that section can solve the problem. When the same kind of failure keeps appearing in different parts of the house, the rest of the piping is usually close to the same condition, and a whole-house repipe avoids repeated repairs.' },
+      { q: 'Do repipes need a permit and inspection?', a: 'Replacing the water supply piping in a building commonly requires a permit, and the new piping is inspected, often before walls are closed. Requirements are set by the local building department and can differ between cities. Ask your plumber whether a permit applies to the work and who will arrange the inspection.' }
+    ]
+  },
+  'Redondo Beach': {
+    answer: "Redondo Beach is among the South Bay cities where Nassim's Plumbing LLC, a licensed plumber in Hawthorne, CA, works. This page explains tank water heaters.",
+    faq: [
+      { q: 'Why does my hot water smell like rotten eggs?', a: 'That smell usually comes from bacteria in the tank reacting with the anode rod, a metal rod that protects the tank from corrosion. It is more common when a heater sits unused or is set to a low temperature. Flushing the tank and replacing the anode with a different type often solves it. If the smell is in both hot and cold water, the cause is elsewhere.' },
+      { q: 'Should I flush my water heater?', a: 'Flushing drains sediment that settles at the bottom of the tank, which can cause rumbling, slower heating and wear on the tank. Many manufacturers recommend it as routine maintenance. On a tank that has never been flushed, the drain valve may clog or leak when opened, so it is worth having a plumber look at an older unit first.' },
+      { q: 'Gas or electric: which tank water heater is better?', a: 'It mostly depends on what the home already has. A gas heater needs a gas supply and a vent, and it usually reheats water sooner. An electric heater needs a suitable circuit and no vent, which gives more choice of location. Switching fuel types means adding a gas line and vent, or a new electrical circuit, so most replacements stay with the existing fuel.' }
+    ]
+  },
+  'Hermosa Beach': {
+    answer: "Hermosa Beach is within the area Nassim's Plumbing LLC covers as a licensed plumber with a shop in Hawthorne, CA. This page explains tankless water heaters.",
+    faq: [
+      { q: 'What is the difference between a condensing and a non-condensing tankless heater?', a: 'A condensing unit has an extra heat exchanger that captures heat from the exhaust gases, so it uses fuel more efficiently and vents through plastic pipe. It produces acidic condensate that needs a drain and often a neutralizer. A non-condensing unit has a single heat exchanger, runs hotter exhaust, and needs stainless steel or similar venting. The vent route often decides which type fits.' },
+      { q: 'Can a tankless water heater be installed outdoors?', a: 'Many models are made for outdoor installation, mounted on an exterior wall with the venting built into the unit. That frees space indoors and simplifies the vent route. The water lines need protection, the unit needs a power supply, and the gas line still has to be sized for the burner. A plumber can say whether an outdoor model suits the spot you have in mind.' },
+      { q: 'Does a tankless water heater need a recirculation pump?', a: 'Not always. A recirculation system keeps hot water moving to the far fixtures so it arrives sooner, which helps where there are long pipe runs between the heater and the bathrooms. Some tankless units have a built-in recirculation option, and others work with a separate pump or a dedicated return line. Whether it is worth adding depends on the layout of the house.' }
+    ]
+  },
+  'Westchester': {
+    answer: "Nassim's Plumbing LLC is a licensed plumber based in Hawthorne, CA, and Westchester is one of the areas on its service list. This page explains boilers and hydronic heating.",
+    faq: [
+      { q: 'How does a hydronic heating system work?', a: 'A boiler heats water, and a circulator pump moves it through a closed loop of pipes to radiators, baseboard units or tubing in the floor. The heat passes into the rooms, and the cooler water returns to the boiler to be heated again. Zone valves or separate pumps let different parts of the house be controlled by their own thermostats.' },
+      { q: 'Why are my radiators or baseboards making banging or gurgling noises?', a: 'Gurgling usually means air is trapped in the loop, which also leaves parts of radiators cold; bleeding the air out often fixes it. Banging can come from pipes expanding and rubbing on framing, from water hammer, or from steam pockets forming in a boiler that is overheating or short of water flow. A plumber can check pressure, flow and controls to find the cause.' },
+      { q: 'Does a boiler need routine service?', a: "Routine service keeps a boiler running safely and efficiently. A typical visit checks the burner and combustion, the venting, the system pressure and expansion tank, the relief valve, the circulator and the controls, and looks for leaks around fittings. The manufacturer's instructions set the recommended service interval for each model." }
+    ]
+  },
+  'Playa del Rey': {
+    answer: "Playa del Rey is one of the areas served by Nassim's Plumbing LLC, a licensed plumber in Hawthorne, CA. This page explains gas line leaks and repairs.",
+    faq: [
+      { q: 'How is a gas line tested for leaks?', a: 'A plumber can test a gas system by closing it off and pressurizing it with air or gas, then watching a gauge to see whether the pressure holds over a set period. Individual joints are checked with a leak detection solution that bubbles where gas escapes, or with an electronic detector. New or repaired piping is commonly pressure tested before it is put into service.' },
+      { q: 'Should I have an automatic gas shut-off valve?', a: 'Seismic gas shut-off valves close the gas supply automatically during strong shaking, and excess flow valves close it if a line breaks and gas escapes. Some local codes require one of these when certain work is done, so the rules depend on your city or county. A plumber or the local building department can say whether one is required or recommended for your property.' },
+      { q: 'What are the signs of a corroded gas pipe?', a: 'Visible rust, flaking or pitting on exposed gas piping, especially where it runs outdoors, near the ground or through damp areas, is a warning sign. A faint gas smell near a meter or appliance, or bubbles in a leak solution at joints, suggests the corrosion has opened a leak. Badly corroded lengths of pipe are replaced rather than patched, and the system is pressure tested afterwards.' }
+    ]
+  },
+  'Carson': {
+    answer: "Nassim's Plumbing LLC is a licensed plumber in Hawthorne, CA whose South Bay service area includes Carson. This page explains backflow prevention.",
+    faq: [
+      { q: 'Which properties need a backflow prevention assembly?', a: 'Water suppliers commonly require assemblies on connections that could let non-drinking water enter the public supply, such as irrigation systems, fire sprinkler lines, boilers, and commercial or industrial equipment. Many commercial properties and some houses with irrigation fall into that group. The water supplier decides which connections need one, and it sends notices to properties on its testing list.' },
+      { q: 'What is the difference between a reduced pressure assembly and a double check valve?', a: 'Both use a pair of internal check valves. A reduced pressure assembly adds a relief valve between them that opens and discharges water if the checks fail, so it is used where the risk of contamination is higher. A double check valve assembly has no relief valve and is used for lower-risk connections. The water supplier specifies which type a connection needs.' },
+      { q: 'Why is water discharging from my backflow preventer?', a: 'On a reduced pressure assembly, water discharging from the relief valve usually means a check valve is not sealing, often because of debris or worn rubber parts, or that supply pressure is fluctuating. Brief discharge when pressure changes can be normal, but steady flow is not. The assembly should be tested and, if needed, rebuilt so it protects the supply as intended.' }
+    ]
+  },
+  'Lomita': {
+    answer: "Lomita falls within the South Bay service area of Nassim's Plumbing LLC, a licensed plumber in Hawthorne, CA. This page explains common toilet problems.",
+    faq: [
+      { q: 'What should I do if a toilet is about to overflow?', a: 'Lift the tank lid and push the flapper down to stop more water entering the bowl, or turn the shut-off valve behind the toilet clockwise to close it. Then wait for the level to drop before using a plunger. If several drains are backing up at the same time, stop using water in the house, since the main line may be blocked.' },
+      { q: 'Why does my toilet gurgle when another drain runs?', a: "Gurgling usually means air is being pulled through the toilet's trap because the drain line is partly blocked or the vent that supplies air to the system is restricted. It can be an early sign of a main line clog, especially if tubs or showers also drain slowly. A plumber can check the vent and run a cable or camera down the line." },
+      { q: 'Can a toilet leak without water on the floor?', a: 'Yes. A worn flapper can let water trickle from the tank into the bowl silently, and a failed wax seal can leak into the subfloor rather than onto the visible floor. Food coloring in the tank shows a flapper leak if color appears in the bowl without flushing. Soft or stained flooring near the base points to a seal leak.' }
+    ]
+  },
+  'Harbor City': {
+    answer: "Nassim's Plumbing LLC is a licensed plumber from Hawthorne, CA, and Harbor City is one of the South Bay areas it serves. This page explains shower valves.",
+    faq: [
+      { q: 'Why is the water pressure low at my shower head only?', a: 'If other fixtures have good pressure, the cause is usually at the shower: a shower head clogged with mineral scale, a flow restrictor inside the head, or a valve cartridge that is partly blocked or worn. Soaking or replacing the head is a simple first check. If pressure stays low, the valve cartridge or its inlet screens may need cleaning or replacement.' },
+      { q: 'Can I change my shower trim without replacing the valve?', a: 'Only if the new trim is made to fit the existing valve body, which usually means the same manufacturer and valve series. Trim from a different brand rarely fits an old valve. When the style you want needs a different valve, the valve body has to be replaced, which means opening the wall behind the shower or working from an access panel.' },
+      { q: 'What is an anti-scald shower valve?', a: 'An anti-scald valve limits sudden changes in water temperature and caps how hot the shower can get. Pressure-balance and thermostatic valves both provide this protection, and most also have an adjustable limit stop that sets the maximum hot water position. New and replaced shower valves are commonly required to have this feature, which protects children and older adults from burns.' }
+    ]
+  },
+  'Palos Verdes': {
+    answer: "Palos Verdes is included in the South Bay area that Nassim's Plumbing LLC, a licensed plumber in Hawthorne, CA, serves. This page explains garbage disposals.",
+    faq: [
+      { q: 'What should never go into a garbage disposal?', a: 'Grease, oil and fat set in the drain beyond the disposal. Fibrous scraps such as celery, corn husks and onion skins wrap around the grinding parts, and starchy foods such as pasta, rice and potato peels turn to paste. Bones, fruit pits, eggshells and coffee grounds add to buildup or jam the unit. Run cold water before, during and after grinding.' },
+      { q: 'Can a garbage disposal be used with a septic system?', a: "It can, but a disposal adds food solids to the tank, which means the septic system may need pumping more often. Some disposals are designed for septic use. Check with the septic system's servicer or the local health department before adding one, since requirements and the size of the tank both matter." },
+      { q: 'Why does my garbage disposal smell?', a: 'Food particles stuck under the splash guard and on the grinding chamber walls are the usual source. Grinding ice and a little dish soap with cold water helps clean the chamber, and the rubber splash guard can be removed or scrubbed. A smell that keeps coming back can also come from a slow drain line beyond the disposal, where food waste is collecting.' }
+    ]
+  },
+  'Marina del Rey': {
+    answer: "Nassim's Plumbing LLC, a licensed plumber with its shop in Hawthorne, CA, lists Marina del Rey among the areas it serves. This page explains remodel plumbing.",
+    faq: [
+      { q: 'When should a plumber be involved in a remodel?', a: 'Ideally during planning, before the layout is final. A plumber can check where drains, vents and supply lines run now, whether the planned fixtures can go where they are drawn, and what the water heater and pipe sizes can support. Early input avoids redesigns after demolition, and it lets the rough-in be scheduled around the other trades.' },
+      { q: 'What plumbing should be replaced while the walls are open?', a: 'A remodel is a good time to replace old supply lines, corroded galvanized pipe, worn shut-off valves and any drain sections in poor condition, since they are easy to reach. It is also the moment to add shut-off valves at each fixture, blocking for wall-hung items, and any lines for future appliances. Doing it now avoids opening finished walls later.' },
+      { q: 'Who buys the fixtures for a remodel, the homeowner or the plumber?', a: 'Either can work. Many homeowners choose and buy their own faucets, valves, sinks and toilets, while the plumber supplies the pipe and fittings behind the wall. If you buy fixtures yourself, give the plumber the model numbers early, because the rough-in depends on them, and have everything on site before trim-out so the schedule does not slip.' }
+    ]
+  }
+};
+CITIES.forEach(c => { Object.assign(c, CITY_GEO[c.name] || {}); });
+
 /* Build-time guard: the generator refuses to write city pages that break the
    structural rules. (The copy rules are checked by check-city-copy.cjs.) */
 (function validateCities(){
@@ -1339,13 +1701,14 @@ function cityBlocks(blocks){
 
 /* ---------------------------------------------------------------- areas */
 /* Head for both kinds of page under areas/. */
-function areaHead(file, title, desc){
+function areaHead(file, title, desc, jsonld){
   return head({
     depth: 1,
     path: `areas/${file}`,
     title: `${title} | ${BIZ.name}`,
     desc,
-    og: { title: `${title} | ${BIZ.name}`, desc }
+    og: { title: `${title} | ${BIZ.name}`, desc },
+    jsonld
   });
 }
 
@@ -1374,8 +1737,10 @@ function cityPage(c){
   const where = c.home
     ? `${c.name} is where our shop is: ${BIZ.addr1}, ${BIZ.addr2}.`
     : `${c.name} is one of the South Bay areas we cover from our shop in Hawthorne.`;
+  const lede = c.answer ? esc(c.answer)
+    : `${where} This page explains ${c.topic} in plain terms and lists the services we offer here.`;
 
-  return `${areaHead(`${c.slug}.html`, `Plumber in ${c.name}, CA`, c.desc)}
+  return `${areaHead(`${c.slug}.html`, `Plumber in ${c.name}, CA`, c.desc, [faqSchema(c)].filter(Boolean))}
 <main>
 <!-- ##### SECTION: MARKUP / AREA HERO ##### -->
 <section class="svc-hero">
@@ -1388,7 +1753,7 @@ function cityPage(c){
           ${c.name}
         </div>
         <h1>Plumber in ${c.name}, CA</h1>
-        <p class="lede">${where} This page explains ${c.topic} in plain terms and lists the services we offer here.</p>
+        <p class="lede">${lede}</p>
         <div class="cta">
           <button class="btn btn-solid" type="button" data-book>Book a visit</button>
           <a class="btn btn-ghost" href="tel:${BIZ.tel}">Call ${BIZ.phone}</a>
@@ -1450,7 +1815,7 @@ function cityPage(c){
 </section>
 </div>
 
-${areaCta(`Need a plumber in ${c.name}?`)}
+${areaCta(`Need a plumber in ${c.name}?`)}${faqSection(c, `Common questions about plumbing in ${c.name}`, 'band')}
 ${tail(1)}`;
 }
 
@@ -1548,7 +1913,11 @@ console.log('wrote robots.txt' + (SITE_URL ? ' and sitemap.xml' : ' (SITE_URL em
 
 /* index.html is hand-maintained; its URL-dependent head tags live in the
    seo:head / seo:plumber blocks, rewritten from SITE_URL and BIZ above. A
-   refusal fails the build. */
-require('child_process').execFileSync(process.execPath,
-  [path.join(ROOT, '.claude/skills/seo-apply-fixes/scripts/sync-index-head.cjs'), '--root', ROOT],
-  { stdio: 'inherit' });
+   refusal fails the build. Skipped only when the tables are read by
+   .claude/skills/geo-rewrite/scripts/lint-faq.cjs, which evaluates this file
+   in a sandbox that blocks child_process. */
+if (require.main === module) {
+  require('child_process').execFileSync(process.execPath,
+    [path.join(ROOT, '.claude/skills/seo-apply-fixes/scripts/sync-index-head.cjs'), '--root', ROOT],
+    { stdio: 'inherit' });
+}

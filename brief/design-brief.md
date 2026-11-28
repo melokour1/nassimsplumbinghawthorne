@@ -544,6 +544,10 @@ Fixed header height: top bar 42px + nav (18px padding + 56px chip + 18px) =
   `data-book`) and `Call (310) 617-9503` (`.btn-ghost`, `tel:`).
 - Areas index hero (`gen:1438-1451`): the services-index variant with those
   same two buttons.
+- Since 2026-11-28 the `p.lede` on service and city pages shows the entry's
+  two-sentence direct answer (`answer` in `SERVICE_GEO` / `CITY_GEO`) in
+  place of the old lede, so the hero gains no extra block above its buttons.
+  On service pages the old `lede` still feeds the meta description.
 
 ### 4.5 Service CTA strip
 
@@ -682,8 +686,26 @@ links reading `<Service> in <City>`, `gen:745-748`) and on every city page
 
 ### 4.15 FAQ / accordion
 
-None. No FAQ markup, no `details` element and no accordion style exists in
-either stylesheet, in `index.html` or in the generator.
+FAQ band (added 2026-11-28, geo-rewrite). No accordion: no `details`
+element, no toggle script and no new CSS. Built from existing classes only.
+
+- Classes: `div.band` (city pages) or `div.band.band-navy` (service pages)
+  › `section.sec#faq` › `.wrap` › `.prose[data-rev]` › `.eyebrow`
+  ("Questions"), one `h2`, then one `h3` (question) + one `p` (answer) per
+  item. Styles are the `.prose` rules in 4.14: `h3` 19px with 32px above,
+  `p` mist with 16px below.
+- Heading: `<Service>: common questions` on service pages, `Common questions
+  about plumbing in <City>` on city pages. The `h2` follows the page's other
+  `h2`s and the questions are `h3`, so heading levels do not skip.
+- Placement: always the last band inside `<main>`, after the CTA band
+  (4.16). The band class is the opposite of the CTA band's, so `.band` /
+  `.band-navy` keep alternating.
+- Where: all 20 service pages and all 16 city pages; not on `index.html`,
+  `services/index.html` or `areas/index.html`.
+- Source: `faqSection()` in the generator, from the entry's `faq` array
+  (`SERVICE_GEO` / `CITY_GEO`); the same array feeds the FAQPage JSON-LD
+  (`faqSchema()`), so the visible text and the schema text are identical.
+  Three questions per page (five on Water Heaters).
 
 ### 4.16 CTA band
 
@@ -708,7 +730,12 @@ online. Nassim's Plumbing LLC, CA Lic. No 1155035.` with the number as a
   - Column 3 "Contact us": `h3`, `address`, `h3` "Hours", `ul` › 2 × `li`,
     `.foot-social` › 3 × `a` (call, text, map).
   - Column 4 "Service area": `h3`, `.foot-map`, `h3` "Licensing", `.foot-kv`.
-  - `.foot-bottom`: copyright `span` + `span.lic` › `i` (aqua dot) + text.
+  - `.foot-bottom`: copyright `span` + `span.lic` › `i` (aqua dot) + text +
+    `span.updated` › `Last updated <time datetime="2026-11-28">November 28,
+    2026</time>` (added 2026-11-28). The date comes from the hand-set
+    `LAST_UPDATED` constant in the generator, never from the build time. No
+    rule targets `.updated`; it takes the `.foot-bottom` 12px steel text and
+    wraps with the row (`flex-wrap:wrap`, 18px gap).
 - Markup: `index.html:291-378`; `gen:394-469` (`footer(depth)`).
 - Style: site.css:341-378 and `.foot-bottom`, `.lic` at 223-229. Gradient
   `#081426` → `#050d1c`, `--line` top border. Columns `1.35fr 1.15fr 1fr
@@ -782,11 +809,12 @@ online. Nassim's Plumbing LLC, CA Lic. No 1155035.` with the number as a
 - City page, in order: hero; "Plumbing explained" (`h2` from the table, body
   and side columns); "Plumbing services in <City>" (eight `.rel` cards and
   the "See every service" arrow link); "More areas we cover" (four city links
-  and "All areas"); CTA band.
+  and "All areas"); CTA band; FAQ band (4.15).
 - Areas index, in order: hero; `.idx-grid` of 16 city cards (icon of the
   city's lead service, city name as `h2`, one line, "Open page"); CTA band.
 - Head: title `Plumber in <City>, CA | Nassim's Plumbing`, a hand-written
-  meta description per city, the three Open Graph tags, no JSON-LD.
+  meta description per city, the three Open Graph tags, and one FAQPage
+  JSON-LD block built from the same array as the visible FAQ (4.15).
 
 ---
 
@@ -930,7 +958,9 @@ Text: (310) 617-9503
 
 The business name is written with `&rsquo;` (a typographic apostrophe, U+2019)
 in the visible HTML and with a straight apostrophe in JSON-LD
-(`index.html:23`; `gen:592`). The address is split over two lines by a `<br>`
+(`index.html:23`; `gen:592`). Exception since 2026-11-28: the direct-answer
+ledes and FAQ text come from plain-text tables and use a straight apostrophe
+(`Nassim's`), so the visible FAQ matches its FAQPage JSON-LD exactly. The address is split over two lines by a `<br>`
 between `#B` and `Hawthorne`, with no comma in the source at that point.
 
 Below it, under the `h3` "Hours": `Scheduled work — by appointment` and
