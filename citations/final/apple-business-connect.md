@@ -31,7 +31,9 @@ Characters: 21 of 50 allowed — limit is unverified in directories.json; trust 
 
 ## 4. Website
 
-Leave blank — see "Not filled — needs owner" below.
+```
+https://www.nassimsplumbing.com
+```
 
 ## 5. Hours
 
@@ -116,7 +118,6 @@ Count: 20 items of 20 allowed; longest item 31 of 40 characters allowed — limi
 
 ## Not filled — needs owner
 
-- Website — see reports/needs-from-owner.md
 - Hours — see reports/needs-from-owner.md
 - Email — see reports/needs-from-owner.md
 

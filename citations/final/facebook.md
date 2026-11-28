@@ -31,7 +31,9 @@ Characters: 21 of 50 allowed — limit is unverified in directories.json; trust 
 
 ## 4. Website
 
-Leave blank — see "Not filled — needs owner" below.
+```
+https://www.nassimsplumbing.com
+```
 
 ## 5. Hours
 
@@ -125,7 +127,6 @@ CA Lic. No 1155035
 
 ## Not filled — needs owner
 
-- Website — see reports/needs-from-owner.md
 - Hours — see reports/needs-from-owner.md
 - Email — see reports/needs-from-owner.md
 

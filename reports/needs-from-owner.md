@@ -10,8 +10,8 @@ and what your answer unlocks. Nothing here blocked the run.
   was rebuilt: canonical tags, `sitemap.xml`, the sitemap line in
   `robots.txt`, `og:url`, absolute `og:image` and `url` in the Plumber schema
   are in place.
-- Still open: add the website to the ten directory listings in
-  `citations/final/` when pasting them.
+- The website field in the ten directory listings in `citations/final/` is
+  filled in with the same address.
 
 ## 2. Existing claims on the site that are not confirmed
 
@@ -31,8 +31,11 @@ tell us to remove it.
 | 2g | "pass inspection the first time and stay quiet for decades" | `index.html:108` | keep or reword |
 | 2h | "Slab leaks are common in this part of the South Bay because of the age of the copper and the soil" | `tools/build-services.cjs:112` | keep, or give a source |
 
-- Rule applied: treated as "existing site claims, unverified by owner"; never
-  stated in anything new.
+- CONFIRMED by the owner on 2026-11-28 as true and to stay as worded: 2b
+  ("24/7 response", "Emergency line — call anytime"), the "Insured" wording
+  in 2c, 2d ("No trip charge"), 2e ("Flat quote") and 2f ("same-week slot").
+- Still open: 2a (years in business), the removed "100%" counter in 2c, 2g
+  and 2h. Rule applied to these: never stated in anything new.
 
 ## 3. Cities served — confirm the list
 

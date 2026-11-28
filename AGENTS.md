@@ -164,6 +164,13 @@ line", `16` "South Bay cities covered" (count of the §2 city list). The former
 on 2026-11-28 (design-audit item 11) and are waiting on the owner
 (`reports/needs-from-owner.md` 2a, 2c).
 
+Owner confirmation, 2026-11-28: the owner confirmed as true, to stay as
+worded, "Insured" / "Licensed & Insured", "No trip charge for a quote in the
+service area", the "Flat quote" wording, the "same-week slot" sentence, and
+`24/7 response` / `Emergency line — call anytime`. These may stay on the site
+and may be used in listings in the same words. Years in business and the
+other rows remain unconfirmed.
+
 | Claim (exact) | Where | Conflicts with |
 | --- | --- | --- |
 | Counter `24` — "Hour emergency line" | `index.html:240` | hours rule (only wording listed in §2) |
@@ -238,8 +245,6 @@ on 2026-11-28 (design-audit item 11) and are waiting on the owner
   404 on a plain local server, which is expected.
 - `vercel.json`: `trailingSlash: false`, security headers, cache headers,
   `api/*.js` functions. No redirects or rewrites.
-- Known gaps: the website field in the ten `citations/final/` listings
-  was written before the live site URL was known.
 
 ## 6. Repo layout
 
@@ -342,7 +347,9 @@ exception: keeping `admin.html` and `operator.html` out of search indexes.
 - All work is on branch `agent-skills`. One pull request, opened at the very
   end. The pull request is the owner's approval step.
 - Never commit to or push the default branch (`main`): that deploys the live
-  site. Never touch the `owner` git remote.
+  site. The `owner` git remote
+  (`nassimsplumbing-gif/supreme-winner-nassimsplumbing`) is what the live site
+  deploys from; only the owner pushes or merges there.
 - Never deploy, never submit to a directory, never send a message, never
   change Vercel or Supabase settings.
 - Each phase ends with a commit and an updated `reports/PROGRESS.md`.
