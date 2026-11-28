@@ -5,6 +5,15 @@ const path = require('path');
 
 const ROOT = path.resolve(__dirname, '..');
 const OUT  = path.join(ROOT, 'services');
+/* The live site address: '' or 'https://host' (https, no trailing slash, no
+   path). Empty until the owner supplies it (reports/needs-from-owner.md,
+   item 1). While empty: no canonical, no og:url, relative og:image, no
+   sitemap.xml and no Sitemap: line. Filling it in and re-running this script
+   turns all of those on, and syncs the index.html head block. */
+const SITE_URL = '';
+/* Open Graph image, as a path from the repo root (also read by
+   .claude/skills/seo-apply-fixes/scripts/sync-index-head.cjs). */
+const OG_IMAGE = 'assets/logo.png';
 
 const BIZ = {
   name: "Nassim&rsquo;s Plumbing",
@@ -81,7 +90,7 @@ const SERVICES = [
     rel: ['drain-cleaning', 'sewer-line-repair', 'commercial-plumbing', 'service-agreements']
   },
   {
-    slug: 'sewer-line-repair', name: 'Sewer Line Repair &amp; Replacement', short: 'Mains and laterals',
+    slug: 'sewer-line-repair', name: 'Sewer Line Repair &amp; Replacement', title: 'Sewer Line Repair in the South Bay, CA', short: 'Mains and laterals',
     icon: I.sewer, tag: 'Main line / lateral',
     lede: 'When the trouble is past the cleanout, guessing gets expensive fast. We put a camera down the line and show you the footage before anybody digs.',
     intro: [
@@ -93,7 +102,7 @@ const SERVICES = [
     rel: ['hydro-jetting', 'drain-cleaning', 'repiping', 'emergency-plumbing']
   },
   {
-    slug: 'water-leak-detection', name: 'Water Leak Detection', short: 'Find it before you open it',
+    slug: 'water-leak-detection', name: 'Water Leak Detection', title: 'Water Leak Detection, South Bay, CA', short: 'Find it before you open it',
     icon: I.leak, tag: 'Non-invasive locating',
     lede: 'The stain on the ceiling is rarely above the leak. We locate the source properly so the repair is one small opening instead of four exploratory ones.',
     intro: [
@@ -141,7 +150,7 @@ const SERVICES = [
     rel: ['tankless-water-heaters', 'boiler-repair', 'gas-line-repair', 'emergency-plumbing']
   },
   {
-    slug: 'tankless-water-heaters', name: 'Tankless Water Heaters', short: 'On-demand hot water',
+    slug: 'tankless-water-heaters', name: 'Tankless Water Heaters', title: 'Tankless Water Heaters in Hawthorne, CA', short: 'On-demand hot water',
     icon: I.tankless, tag: 'On-demand units',
     lede: 'Endless hot water and a smaller footprint &mdash; when the gas line and venting can actually support it. We check that first, not after.',
     intro: [
@@ -153,7 +162,7 @@ const SERVICES = [
     rel: ['water-heaters', 'gas-line-repair', 'water-softeners', 'boiler-repair']
   },
   {
-    slug: 'boiler-repair', name: 'Boiler Repair &amp; Install', short: 'Hydronic systems',
+    slug: 'boiler-repair', name: 'Boiler Repair &amp; Install', title: 'Boiler Repair &amp; Install, South Bay, CA', short: 'Hydronic systems',
     icon: I.boiler, tag: 'Hydronic heat',
     lede: 'Hydronic heating and domestic hot water &mdash; circulators, zone valves, expansion and controls, diagnosed properly rather than swapped hopefully.',
     intro: [
@@ -189,7 +198,7 @@ const SERVICES = [
     rel: ['commercial-plumbing', 'water-filtration', 'service-agreements', 'water-leak-detection']
   },
   {
-    slug: 'toilet-repair', name: 'Toilet Repair &amp; Installation', short: 'Running, rocking, leaking',
+    slug: 'toilet-repair', name: 'Toilet Repair &amp; Installation', title: 'Toilet Repair in Hawthorne &amp; South Bay', short: 'Running, rocking, leaking',
     icon: I.toilet, tag: 'Fixture service',
     lede: 'Running fills, weak flushes, rocking bowls and wax seal leaks &mdash; plus clean replacement when the fixture is not worth saving.',
     intro: [
@@ -213,7 +222,7 @@ const SERVICES = [
     rel: ['bathroom-kitchen-remodeling', 'toilet-repair', 'repiping', 'water-leak-detection']
   },
   {
-    slug: 'garbage-disposal', name: 'Garbage Disposal Installation', short: 'Jams, leaks, replacements',
+    slug: 'garbage-disposal', name: 'Garbage Disposal Installation', title: 'Garbage Disposal Installation, South Bay', short: 'Jams, leaks, replacements',
     icon: I.disposal, tag: 'Sink waste unit',
     lede: 'Jammed, humming, leaking or simply done. Replaced properly with the drain arrangement corrected rather than reused as-is.',
     intro: [
@@ -225,7 +234,7 @@ const SERVICES = [
     rel: ['drain-cleaning', 'bathroom-kitchen-remodeling', 'toilet-repair', 'water-leak-detection']
   },
   {
-    slug: 'bathroom-kitchen-remodeling', name: 'Bathroom &amp; Kitchen Remodeling', short: 'Rough-in to trim',
+    slug: 'bathroom-kitchen-remodeling', name: 'Bathroom &amp; Kitchen Remodeling', title: 'Bathroom &amp; Kitchen Remodeling, South Bay', short: 'Rough-in to trim',
     icon: I.remodel, tag: 'Remodel plumbing',
     lede: 'The plumbing half of your remodel &mdash; rough-in, inspection and trim, sequenced so we are never the trade holding everyone else up.',
     intro: [
@@ -521,16 +530,27 @@ function plate(svc){
    open <body>. Anything that belongs in every head (canonical, og:url,
    og:image, ...) is added here, once.
      o.depth   0 for a root page, 1 for a page one folder down
+     o.path    the page's path from the repo root, as the site links to it
+               (for example 'services/drain-cleaning.html')
      o.title   the whole <title> text
      o.desc    meta description
-     o.og      optional { title, desc }: writes the three Open Graph tags
+     o.og      optional { title, desc } for og:title / og:description;
+               defaults to o.title / o.desc
      o.jsonld  optional array of plain objects, one JSON-LD script each */
+function pageUrl(p){
+  return SITE_URL + '/' + (p === 'index.html' ? '' : p);
+}
 function head(o){
   const up = o.depth ? '../' : '';
-  const og = o.og ? `<meta property="og:title" content="${o.og.title}">
-<meta property="og:description" content="${o.og.desc}">
-<meta property="og:type" content="website">
+  const ogt = o.og || { title: o.title, desc: o.desc };
+  const canonical = SITE_URL ? `<link rel="canonical" href="${pageUrl(o.path)}">
 ` : '';
+  const og = `<meta property="og:title" content="${ogt.title}">
+<meta property="og:description" content="${ogt.desc}">
+<meta property="og:type" content="website">
+<meta property="og:image" content="${SITE_URL}/${OG_IMAGE}">
+${SITE_URL ? `<meta property="og:url" content="${pageUrl(o.path)}">
+` : ''}`;
   const jsonld = (o.jsonld || []).map(j => `<script type="application/ld+json">
 ${JSON.stringify(j, null, 2)}
 </script>
@@ -543,7 +563,7 @@ ${JSON.stringify(j, null, 2)}
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>${o.title}</title>
 <meta name="description" content="${o.desc}">
-<meta name="theme-color" content="#050d1c">
+${canonical}<meta name="theme-color" content="#050d1c">
 <link rel="icon" href="${up}assets/mark.png">
 <link rel="apple-touch-icon" href="${up}assets/mark.png">
 ${og}<link rel="preconnect" href="https://fonts.googleapis.com">
@@ -590,7 +610,7 @@ function serviceSchema(plain){
     provider: {
       '@type': 'Plumber',
       name: BIZ.legal.replace(/&rsquo;/g, "'"),
-      telephone: '+1-310-617-9503',
+      telephone: BIZ.tel,
       address: {
         '@type': 'PostalAddress',
         streetAddress: BIZ.addr1,
@@ -623,7 +643,8 @@ function servicePage(svc){
 
   return `${head({
     depth: 1,
-    title: `${plain} in the South Bay, CA | ${BIZ.name}`,
+    path: `services/${svc.slug}.html`,
+    title: `${svc.title || plain + ' in the South Bay, CA'} | ${BIZ.name}`,
     desc: svc.lede.replace(/&mdash;/g,'-').replace(/&rsquo;/g,"'").replace(/"/g,'').slice(0,155),
     og: {
       title: `${plain} | ${BIZ.name}`,
@@ -772,6 +793,7 @@ ${tail(1)}`;
 function indexPage(){
   return `${head({
     depth: 1,
+    path: 'services/index.html',
     title: `Plumbing Services in the South Bay, CA | ${BIZ.name}`,
     desc: `Every plumbing service we offer across the South Bay - drains, sewers, water heaters, repipes, gas lines, leak detection and more. CA Lic. No ${BIZ.lic}.`
   })}
@@ -1317,9 +1339,10 @@ function cityBlocks(blocks){
 
 /* ---------------------------------------------------------------- areas */
 /* Head for both kinds of page under areas/. */
-function areaHead(title, desc){
+function areaHead(file, title, desc){
   return head({
     depth: 1,
+    path: `areas/${file}`,
     title: `${title} | ${BIZ.name}`,
     desc,
     og: { title: `${title} | ${BIZ.name}`, desc }
@@ -1352,7 +1375,7 @@ function cityPage(c){
     ? `${c.name} is where our shop is: ${BIZ.addr1}, ${BIZ.addr2}.`
     : `${c.name} is one of the South Bay areas we cover from our shop in Hawthorne.`;
 
-  return `${areaHead(`Plumber in ${c.name}, CA`, c.desc)}
+  return `${areaHead(`${c.slug}.html`, `Plumber in ${c.name}, CA`, c.desc)}
 <main>
 <!-- ##### SECTION: MARKUP / AREA HERO ##### -->
 <section class="svc-hero">
@@ -1432,7 +1455,7 @@ ${tail(1)}`;
 }
 
 function areasIndexPage(){
-  return `${areaHead('Areas We Cover in the South Bay, CA',
+  return `${areaHead('index.html', 'Areas We Cover in the South Bay, CA',
     `The South Bay areas ${BIZ.legal} covers from its shop in Hawthorne, CA. Pick your area. CA Lic. No ${BIZ.lic}.`)}
 <main>
 <!-- ##### SECTION: MARKUP / AREAS HERO ##### -->
@@ -1494,5 +1517,38 @@ const FEATURED = [
 fs.writeFileSync(path.join(__dirname, "services-grid-root.html"),
   FEATURED.map(sl => BY_SLUG[sl]).map(s => card(`services/${s.slug}.html`, s.icon, s.name, s.card, 'Read more', 'h3')).join('\n      '), 'utf8');
 
+/* robots.txt and sitemap.xml, from the same page list written above. The
+   Sitemap: line and sitemap.xml exist only while SITE_URL is set; a stale
+   sitemap.xml is deleted when it is empty. No lastmod (no recorded dates). */
+const PUBLIC_PAGES = ['index.html', 'services/index.html',
+  ...SERVICES.map(s => `services/${s.slug}.html`),
+  'areas/index.html', ...CITIES.map(c => `areas/${c.slug}.html`)];
+fs.writeFileSync(path.join(ROOT, 'robots.txt'), `User-agent: *
+Allow: /
+Disallow: /admin.html
+Disallow: /operator.html
+Disallow: /api/
+${SITE_URL ? `
+Sitemap: ${SITE_URL}/sitemap.xml
+` : ''}`, 'utf8');
+const SITEMAP = path.join(ROOT, 'sitemap.xml');
+if (SITE_URL) {
+  fs.writeFileSync(SITEMAP, `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${PUBLIC_PAGES.map(p => `  <url><loc>${pageUrl(p)}</loc></url>`).join('\n')}
+</urlset>
+`, 'utf8');
+} else if (fs.existsSync(SITEMAP)) {
+  fs.unlinkSync(SITEMAP);
+}
+
 console.log('wrote', SERVICES.length + 1, 'pages to', OUT);
 console.log('wrote', CITIES.length + 1, 'pages to', AREAS_OUT);
+console.log('wrote robots.txt' + (SITE_URL ? ' and sitemap.xml' : ' (SITE_URL empty: no Sitemap line, no sitemap.xml)'));
+
+/* index.html is hand-maintained; its URL-dependent head tags live in the
+   seo:head / seo:plumber blocks, rewritten from SITE_URL and BIZ above. A
+   refusal fails the build. */
+require('child_process').execFileSync(process.execPath,
+  [path.join(ROOT, '.claude/skills/seo-apply-fixes/scripts/sync-index-head.cjs'), '--root', ROOT],
+  { stdio: 'inherit' });

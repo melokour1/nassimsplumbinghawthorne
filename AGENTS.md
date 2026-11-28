@@ -73,8 +73,9 @@ water heater repair Hawthorne, licensed plumber South Bay.
 
 ### Cities served — list taken from the repo
 
-Source: the service-area section of the home page, `index.html:259-264`
-(heading "Cities we cover", `<ul class="area-list">`). The map in
+Source: the service-area section of the home page, `index.html:266-272`
+(heading "Cities we cover", `<ul class="area-list">`; each name now links to
+its `areas/<slug>.html` page). The map in
 `assets/site.js:73-153` is a drawn canvas with no place names, so the list
 beside it in `#area` is the site's city list. The fallback list in the run
 spec was NOT used. The same 16 names appear in `assets/booking.js:34-36` and
@@ -97,10 +98,20 @@ JSON-LD, no domain in `README.md`, `vercel.json`, `package.json` or `api/`.
 `.env.example:34` mentions `alerts@nassimsplumbing.com` only as an illustrative
 example in a comment; it is not a confirmed domain or address.
 
-Consequences (rule from the run spec): `SITE_URL` is one empty constant in
-`tools/build-services.cjs`; no canonical tags; no `sitemap.xml`; no `og:url`;
-no absolute URLs to this site anywhere; those audit items stay failing and are
-logged as open flags. First item in `reports/needs-from-owner.md`.
+Consequences (rule from the run spec): `SITE_URL` is one empty constant,
+`const SITE_URL = '';` at `tools/build-services.cjs:13`; no canonical tags; no
+`sitemap.xml`; no `og:url`; no `Sitemap:` line in `robots.txt`; `og:image` is
+relative; no absolute URLs to this site anywhere; those audit items (seo-audit
+6, 9, 10, 15) stay failing and are logged as open flags. First item in
+`reports/needs-from-owner.md`.
+
+When the owner supplies it, that one constant (`https://host`, no trailing
+slash, no path) is the only edit: `node tools/build-services.cjs` then writes
+the canonical tag, `og:url` and an absolute `og:image` on every generated page,
+`sitemap.xml`, and the `Sitemap:` line in `robots.txt`, and at the end runs
+`.claude/skills/seo-apply-fixes/scripts/sync-index-head.cjs`, which rewrites
+the `seo:head` block (canonical, `og:url`, `og:image`) and the `seo:plumber`
+block (adds `url`) in `index.html`.
 
 ### Email — NONE
 
@@ -111,13 +122,13 @@ citations). In citation drafts, log it as a field "unknown".
 
 | Wording (exact) | Where |
 | --- | --- |
-| `Scheduled work — by appointment` | footer "Hours", `index.html:345`, `tools/build-services.cjs:435`, every page |
-| `Emergency line — call anytime` | footer "Hours", `index.html:346`, `tools/build-services.cjs:436`, every page |
-| `24/7 response` | Emergency Plumbing `short`, `tools/build-services.cjs:48`; shown in `services/emergency-plumbing.html:13` (og:description) and on the related-work cards of 5 service pages |
-| `Same-day and after-hours response` | Emergency Plumbing, `tools/build-services.cjs:55`; card text `index.html:150`, `tools/build-services.cjs:292` |
-| `Hour emergency line` with the counter `24` | home page stats, `index.html:233` |
-| `Emergency service: (310) 617-9503` | top bar, `index.html:63`, `tools/build-services.cjs:326` |
-| `After-hours and overnight scheduling` | Commercial Plumbing, `tools/build-services.cjs:271` |
+| `Scheduled work — by appointment` | footer "Hours", `index.html:353`, `tools/build-services.cjs:446`, every page |
+| `Emergency line — call anytime` | footer "Hours", `index.html:354`, `tools/build-services.cjs:447`, every page |
+| `24/7 response` | Emergency Plumbing `short`, `tools/build-services.cjs:57`; shown in `services/emergency-plumbing.html:13` (og:description) and on the related-work cards of 5 service pages |
+| `Same-day and after-hours response` | Emergency Plumbing, `tools/build-services.cjs:64`; card text `index.html:157`, `tools/build-services.cjs:301` |
+| `Hour emergency line` with the counter `24` | home page stats, `index.html:240` |
+| `Emergency service: (310) 617-9503` | top bar, `index.html:69`, `tools/build-services.cjs:335` |
+| `After-hours and overnight scheduling` | Commercial Plumbing, `tools/build-services.cjs:280` |
 | "Scheduled work is by appointment, and the emergency line takes calls anytime." | chat assistant, `assets/chat.js:448`, `api/chat.js:59` |
 
 What this permits, and nothing beyond it:
@@ -151,64 +162,90 @@ repeat, extend or build on them in new copy, schema, citations or outreach.
 They stay as they are until an audit checklist item flags them; each is listed
 in `reports/needs-from-owner.md` for confirmation.
 
+Home page stats row today (`index.html:238-241`): `20` "Plumbing services"
+(count of the service pages), `1155035` "CA License No.", `24` "Hour emergency
+line", `16` "South Bay cities covered" (count of the §2 city list). The former
+`15` "Years on the tools" and `100%` "Licensed & insured" counters were removed
+on 2026-11-28 (design-audit item 11) and are waiting on the owner
+(`reports/needs-from-owner.md` 2a, 2c).
+
 | Claim (exact) | Where | Conflicts with |
 | --- | --- | --- |
-| Counter `15` — "Years on the tools" | `index.html:231` | never state years in business |
-| Counter `24` — "Hour emergency line" | `index.html:233` | hours rule (only wording listed in §2) |
-| Counter `100%` — "Licensed & insured" | `index.html:234` | invented figure; insurance not confirmed |
-| Counter `1155035` — "CA License No." | `index.html:232` | none (confirmed fact) |
-| "Insured" / "Licensed & Insured" / "Licensed with the California State License Board and insured" | `index.html:113,126,298,300,364`; footer in `tools/build-services.cjs:407,409,454`; `assets/chat.js:450` | insurance not in confirmed facts |
-| "No trip charge for a quote in the service area" | `index.html:278`; `tools/build-services.cjs:647,697`; `assets/chat.js:444` | prices |
-| "Flat quotes before we touch a wrench" / "Flat quote" / "a flat number before the wrench comes out" / "honest pricing, every single time" | `index.html:112-113,219-220,297`; `tools/build-services.cjs:406,666` | prices |
-| "a same-week slot is usually there for the asking — and an emergency gets moved to the front of the list" | `index.html:248` | response times |
+| Counter `24` — "Hour emergency line" | `index.html:240` | hours rule (only wording listed in §2) |
+| "Insured" / "Licensed & Insured" / "Licensed with the California State License Board and insured" | `index.html:120,133,305,307,372`; footer in `tools/build-services.cjs:417,419,465`; `assets/chat.js:450` | insurance not in confirmed facts |
+| "No trip charge for a quote in the service area" | `index.html:285`; `tools/build-services.cjs:726,780`; `assets/chat.js:444` | prices |
+| "Flat quotes before we touch a wrench" / "Flat quote" / "a flat number before the wrench comes out" / "honest pricing, every single time" | `index.html:119-120,226,304`; `tools/build-services.cjs:416,745` | prices |
+| "a same-week slot is usually there for the asking — and an emergency gets moved to the front of the list" | `index.html:255` | response times |
 | `24/7 response`, "Same-day and after-hours response" | see §2 | response times |
-| "pass inspection the first time and stay quiet for decades" | `index.html:108` | unverifiable |
-| "We do not do the thing where the price goes up because it is late." | `tools/build-services.cjs:53` | prices |
-| "Slab leaks are common in this part of the South Bay because of the age of the copper and the soil…" | `tools/build-services.cjs:112`; `assets/chat.js:426` | unsourced general claim |
+| "pass inspection the first time and stay quiet for decades" | `index.html:115` | unverifiable |
+| "We do not do the thing where the price goes up because it is late." | `tools/build-services.cjs:62` | prices |
+| "Slab leaks are common in this part of the South Bay because of the age of the copper and the soil…" | `tools/build-services.cjs:121`; `assets/chat.js:426` | unsourced general claim |
 
 ## 5. What already exists (do not break it)
 
-- No framework, no build step. Plain static files on Vercel. `index.html` plus
-  `services/`.
-- Public pages (22): `index.html`, `services/index.html`, and the 20
-  `services/<slug>.html` pages in §1.
+- No framework, no build step. Plain static files on Vercel: `index.html`,
+  `services/`, `areas/`, `robots.txt`.
+- Public pages (39): `index.html`, `services/index.html`, the 20
+  `services/<slug>.html` pages in §1, `areas/index.html` and the 16
+  `areas/<slug>.html` city pages (one per city in §2, slug = the name in lower
+  case with spaces as hyphens, e.g. `areas/palos-verdes.html`).
 - Non-public pages (2): `admin.html`, `operator.html`. Both already carry
   `<meta name="robots" content="noindex,nofollow">` (line 6 of each).
-- All 21 files under `services/` (the 20 service pages and
-  `services/index.html`) are GENERATED by `tools/build-services.cjs` from one
-  data table. Never hand-edit `services/*.html`.
-- `index.html` is the one page the generator does not own.
+- Every file under `services/` (21) and `areas/` (17), and `robots.txt`, are
+  GENERATED by `tools/build-services.cjs`. Never hand-edit them.
+- `index.html` is the one public page the generator does not own; two marked
+  blocks in its head are rewritten by
+  `.claude/skills/seo-apply-fixes/scripts/sync-index-head.cjs` (§7).
 - `index.html` has an inline Three.js r128 hero (CDN:
   `cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js`,
-  `index.html:377` onward to about line 1395) with two documented workarounds:
+  `index.html:385` onward to about line 1405) with two documented workarounds:
   `renderer.compile()` is deliberately not called; `CurvePath.getPoint()`
   ignores its target vector so the return value is used. Do not touch the hero
-  code. The hero markup holds the page's one `<h1>` (`index.html:102`) followed
-  by two `<h2>` "beats" (`index.html:107,112`) that the hero script switches.
-- Plumber JSON-LD is already in `index.html:19-37`: `@type` Plumber, `name`
-  "Nassim's Plumbing LLC", `slogan`, `image` "assets/logo.png" (relative),
-  `telephone` "+1-310-617-9503", `address` (PostalAddress: "4249 W 138th St
-  #B", Hawthorne, CA, 90250, US), `areaServed` "South Bay, Los Angeles County,
-  CA", `identifier` "CA Lic. No 1155035". It has no `url`, no hours, no `geo`,
-  no `sameAs`, no reviews.
-- Each service page has Service JSON-LD (`tools/build-services.cjs:541-561`):
-  `serviceType`, `provider` (Plumber: name, telephone, address), `areaServed`.
-  `services/index.html` has no JSON-LD and no Open Graph tags.
+  code. The hero markup holds the page's one `<h1>` (`index.html:109`) followed
+  by two `<h2>` "beats" (`index.html:114,119`) that the hero script switches.
+- The page loader (`index.html`, section `MARKUP / LOADER`) shows
+  `assets/mark.png` with `alt=""` and `aria-hidden="true"` (decorative).
+- Plumber JSON-LD is in `index.html:24-43`, inside the `seo:plumber` block:
+  `@type` Plumber, `name` "Nassim's Plumbing LLC", `slogan`, `image`
+  "assets/logo.png" (relative), `telephone` "+13106179503", `address`
+  (PostalAddress: "4249 W 138th St #B", Hawthorne, CA, 90250, US), `areaServed`
+  "South Bay, Los Angeles County, CA", `identifier` "CA Lic. No 1155035". It
+  has no `url` (added only when `SITE_URL` is set), no hours, no `geo`, no
+  `sameAs`, no reviews.
+- Each service page has Service JSON-LD (`serviceSchema()` in
+  `tools/build-services.cjs`): `serviceType`, `provider` (Plumber: name,
+  telephone `+13106179503` from `BIZ.tel`, address), `areaServed`.
+  `services/index.html` and the `areas/` pages have no JSON-LD.
 - Head tags today: every public page has a title, meta description, viewport
-  and theme-color. `index.html` has `og:title`, `og:description`, `og:image`
-  (relative), `og:type`; service pages have `og:title`, `og:description`,
-  `og:type`. No page has a canonical tag or `og:url`.
-- Every public page has: top bar with click-to-call, nav with the phone and a
-  "Book online" button (`data-book`), footer with the full NAP, a mobile sticky
-  bar (Call / Text / Book), and the `window.NP` config block followed by
-  `assets/site.js`, `assets/booking.js`, `assets/chat.js`.
+  and theme-color, and `og:title`, `og:description`, `og:type` and a
+  relative `og:image` (generated pages: `/assets/logo.png` from `head(o)`;
+  `index.html`: `assets/logo.png` in the `seo:head` block). No page has a
+  canonical tag or `og:url` (both wait on `SITE_URL`).
+- `index.html` title: "South Bay Plumber in Hawthorne, CA | Nassim's
+  Plumbing". Service-page titles are "<name> in the South Bay, CA | Nassim's
+  Plumbing", except the seven rows with a `title` field in `SERVICES`
+  (sewer-line-repair, water-leak-detection, tankless-water-heaters,
+  boiler-repair, toilet-repair, garbage-disposal, bathroom-kitchen-remodeling),
+  which use that field before " | Nassim's Plumbing". City pages: "Plumber in
+  <city>, CA | Nassim's Plumbing".
+- `robots.txt` (generated): `User-agent: *`, `Allow: /`, `Disallow:` for
+  `/admin.html`, `/operator.html` and `/api/`; no `Sitemap:` line while
+  `SITE_URL` is empty.
+- Every public page has: top bar with click-to-call, nav (Services, Areas,
+  Process, Service Area, Contact, the phone and a "Book online" button,
+  `data-book`), footer with the full NAP, a mobile sticky bar (Call / Text /
+  Book), and the `window.NP` config block followed by `assets/site.js`,
+  `assets/booking.js`, `assets/chat.js`.
+- Service pages link to all 16 city pages ("<service> in <city>"); city pages
+  link to eight service pages, four sibling city pages and `areas/index.html`.
 - Vercel Web Analytics and Speed Insights script tags are in every page head
   (`/_vercel/insights/script.js`, `/_vercel/speed-insights/script.js`); they
   404 on a plain local server, which is expected.
 - `vercel.json`: `trailingSlash: false`, security headers, cache headers,
   `api/*.js` functions. No redirects or rewrites.
-- Known gaps: no `robots.txt`, no `sitemap.xml`, no per-city service-area
-  pages, no canonical tags.
+- Known gaps: no `sitemap.xml`, no canonical tags, no `og:url`, no absolute
+  `og:image`, no `Sitemap:` line in `robots.txt` — all waiting on the live
+  site URL (§2).
 
 ## 6. Repo layout
 
@@ -216,6 +253,9 @@ in `reports/needs-from-owner.md` for confirmation.
 index.html               home (hand-maintained; generator does not own it)
 services/index.html      all 20 services (generated)
 services/<slug>.html     one page per service (generated)
+areas/index.html         all 16 service areas (generated)
+areas/<slug>.html        one page per city (generated)
+robots.txt               generated; sitemap.xml only once SITE_URL is set
 admin.html, operator.html  internal consoles, noindex (do not touch)
 assets/site.css          layout and type
 assets/ui.css            top bar, booking modal, chat widget, sticky bar
@@ -225,7 +265,8 @@ assets/chat.js           website assistant (do not touch)
 assets/logo.png, assets/mark.png   brand assets
 api/, supabase/          serverless backend and schema (do not touch)
 nassimsplumbinginfo/     owner-supplied source images (NAP card, logo JPG)
-tools/build-services.cjs generator: SERVICES, CARDS, FEATURED, I (icons), BIZ
+tools/build-services.cjs generator: SITE_URL, OG_IMAGE, BIZ, I (icons),
+                         SERVICES, CARDS, CITIES, CITY_ORDER, FEATURED
 tools/*-root.html        generated partials for index.html (gitignored)
 AGENTS.md, CLAUDE.md     this briefing; CLAUDE.md is the one line @AGENTS.md
 .claude/skills/<name>/   one folder per skill
@@ -245,31 +286,52 @@ fixtures/                good and bad test inputs for each check skill
 
 ### Generator ownership
 
-- `tools/build-services.cjs` owns everything under `services/` and the six
-  partials it writes next to itself: `footer-root.html`, `nav-root.html`,
+- `tools/build-services.cjs` owns everything under `services/` and `areas/`,
+  `robots.txt`, `sitemap.xml` (written only while `SITE_URL` is set, deleted
+  while it is empty) and the six partials it writes next to itself: `footer-root.html`, `nav-root.html`,
   `topbar-root.html`, `sticky-root.html`, `scripts-root.html`,
   `services-grid-root.html`.
-- Data lives in the script: `BIZ` (NAP), `SERVICES` (copy), `CARDS` (grid
-  one-liners), `FEATURED` (the six on the home page), `I` (icons).
+- Data lives in the script: `SITE_URL` (live address, empty today), `OG_IMAGE`
+  (`assets/logo.png`), `BIZ` (NAP), `SERVICES` (copy; optional `title` per
+  row), `CARDS` (grid one-liners), `CITIES` and `CITY_ORDER` (city pages, in
+  §2 site order), `FEATURED` (the six on the home page), `I` (icons).
+- Functions: `head(o)` is the one head every generated page uses (title,
+  description, Open Graph, canonical/`og:url` when `SITE_URL` is set, JSON-LD,
+  top bar, nav); `pageUrl()` builds absolute URLs from `SITE_URL`; `tail()`
+  closes the page (footer, sticky bar, scripts); `servicePage()`,
+  `indexPage()` (services index), `cityPage()`, `areasIndexPage()`,
+  `areaHead()`, `areaCta()`, `serviceSchema()`, `card()`, `plate()`, and the
+  chrome functions `topbar()`, `nav(depth)`, `footer(depth)`, `stickyBar()`,
+  `scripts(depth)`.
+- Its last step runs
+  `.claude/skills/seo-apply-fixes/scripts/sync-index-head.cjs --root .`, so one
+  command also brings the `index.html` head blocks in step with `SITE_URL`;
+  a refusal from that script fails the build.
 - Command: `node tools/build-services.cjs` (also `npm run build:services`).
 - The script is CommonJS (`.cjs`) because `package.json` sets
   `"type": "module"`.
 - The script's `ROOT` constant (`tools/build-services.cjs:6`) is
   script-relative (`path.resolve(__dirname, '..')`), so it always writes into
-  this repo. Its output matched the committed `services/` files on 2026-11-28.
+  this repo. Running it twice in a row changes nothing.
 - Scripts under `.claude/skills/*/scripts/` are also CommonJS (`.cjs`). The one
   dev dependency is `puppeteer-core`, launched against the installed Chrome or
   Edge (`CHROME_PATH` overrides the path).
-- Any new generated page type (per-city service-area pages) follows the same
-  script pattern: one data table, same chrome functions, never hand-edited.
+- Any new generated page type follows the same script pattern: one data
+  table, same chrome functions and `head(o)`, never hand-edited.
 - Pages one folder deep use `../` relative paths; root pages use none
   (`nav(depth)`, `footer(depth)`, `scripts(depth)`).
 
 ### Partial-paste rule for index.html
 
 - `index.html` carries pasted copies of the generator's root partials: top bar
-  (`index.html:62-68`), nav (`70-92`), featured services grid (`147-182`),
-  footer (`289-376`), sticky bar and scripts block (end of file).
+  (`index.html:68-74`), nav (`76-99`), featured services grid (`153-190`),
+  footer (`297-384`), sticky bar and scripts block (end of file).
+- `index.html` head has two generated blocks, never hand-edited:
+  `<!-- seo:head:start -->…<!-- seo:head:end -->` (`index.html:14-18`:
+  `og:image`, plus canonical and `og:url` once `SITE_URL` is set) and
+  `<!-- seo:plumber:start -->…<!-- seo:plumber:end -->` (`index.html:23-44`:
+  the Plumber JSON-LD). Both are rewritten from `SITE_URL` and `BIZ` by
+  `sync-index-head.cjs`. The title and the other head tags are hand-maintained.
 - After any change to the nav, footer, top bar, sticky bar, scripts block or
   `FEATURED`, the matching `tools/*-root.html` partial is pasted over that
   block in `index.html` by hand. Nothing else in `index.html` is replaced.
