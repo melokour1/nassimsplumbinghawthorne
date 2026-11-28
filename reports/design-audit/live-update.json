@@ -1,0 +1,5649 @@
+{
+  "label": "live-update",
+  "date": "2026-11-28",
+  "root": ".",
+  "brief": "brief/design-brief.md",
+  "widths": [
+    1440,
+    390
+  ],
+  "viewports": [
+    "1440 × 900",
+    "390 × 844"
+  ],
+  "screenshots": "reports/screenshots/live-update/",
+  "pages": [
+    {
+      "path": "index.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Fraunces is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Inter is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "1 text element(s) not measurable (over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 279,
+          "notMeasurable": 2
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\" (book)"
+            },
+            {
+              "widths": [
+                390
+              ],
+              "message": "primary call to action: \"BOOK\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day\" in page text (permitted-wording.json: footer-open-24-hours) is not counted as a figure"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"20+ Years in business\" in page text (permitted-wording.json: home-counter-20-plus-years) is not counted as a figure"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"24 Hour emergency line\" in page text (permitted-wording.json: home-counter-24-hour-emergency-line) is not counted as a figure"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day Scheduled work — by appointment Emergency line — call anytime\" in page text (permitted-wording.json: footer-hours-list) is not counted as a figure"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "areas/carson.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Fraunces is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Inter is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "2 text element(s) not measurable (over svg ×1, over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 255,
+          "notMeasurable": 4
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"BOOK A VISIT\" (book)"
+            },
+            {
+              "widths": [
+                390
+              ],
+              "message": "primary call to action: \"BOOK A VISIT\", \"BOOK\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day\" in page text (permitted-wording.json: footer-open-24-hours) is not counted as a figure"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day Scheduled work — by appointment Emergency line — call anytime\" in page text (permitted-wording.json: footer-hours-list) is not counted as a figure"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "areas/el-segundo.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Fraunces is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Inter is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "2 text element(s) not measurable (over svg ×1, over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 257,
+          "notMeasurable": 4
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"BOOK A VISIT\" (book)"
+            },
+            {
+              "widths": [
+                390
+              ],
+              "message": "primary call to action: \"BOOK A VISIT\", \"BOOK\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day\" in page text (permitted-wording.json: footer-open-24-hours) is not counted as a figure"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day Scheduled work — by appointment Emergency line — call anytime\" in page text (permitted-wording.json: footer-hours-list) is not counted as a figure"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "areas/gardena.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Fraunces is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Inter is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "2 text element(s) not measurable (over svg ×1, over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 255,
+          "notMeasurable": 4
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"BOOK A VISIT\" (book)"
+            },
+            {
+              "widths": [
+                390
+              ],
+              "message": "primary call to action: \"BOOK A VISIT\", \"BOOK\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day\" in page text (permitted-wording.json: footer-open-24-hours) is not counted as a figure"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day Scheduled work — by appointment Emergency line — call anytime\" in page text (permitted-wording.json: footer-hours-list) is not counted as a figure"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "areas/harbor-city.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Fraunces is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Inter is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "2 text element(s) not measurable (over svg ×1, over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 255,
+          "notMeasurable": 4
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"BOOK A VISIT\" (book)"
+            },
+            {
+              "widths": [
+                390
+              ],
+              "message": "primary call to action: \"BOOK A VISIT\", \"BOOK\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day\" in page text (permitted-wording.json: footer-open-24-hours) is not counted as a figure"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day Scheduled work — by appointment Emergency line — call anytime\" in page text (permitted-wording.json: footer-hours-list) is not counted as a figure"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "areas/hawthorne.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Fraunces is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Inter is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "2 text element(s) not measurable (over svg ×1, over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 255,
+          "notMeasurable": 4
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"BOOK A VISIT\" (book)"
+            },
+            {
+              "widths": [
+                390
+              ],
+              "message": "primary call to action: \"BOOK A VISIT\", \"BOOK\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day\" in page text (permitted-wording.json: footer-open-24-hours) is not counted as a figure"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day Scheduled work — by appointment Emergency line — call anytime\" in page text (permitted-wording.json: footer-hours-list) is not counted as a figure"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "areas/hermosa-beach.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Fraunces is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Inter is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "2 text element(s) not measurable (over svg ×1, over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 255,
+          "notMeasurable": 4
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"BOOK A VISIT\" (book)"
+            },
+            {
+              "widths": [
+                390
+              ],
+              "message": "primary call to action: \"BOOK A VISIT\", \"BOOK\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day\" in page text (permitted-wording.json: footer-open-24-hours) is not counted as a figure"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day Scheduled work — by appointment Emergency line — call anytime\" in page text (permitted-wording.json: footer-hours-list) is not counted as a figure"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "areas/index.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Fraunces is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Inter is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "1 text element(s) not measurable (over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 249,
+          "notMeasurable": 2
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"BOOK A VISIT\" (book)"
+            },
+            {
+              "widths": [
+                390
+              ],
+              "message": "primary call to action: \"BOOK A VISIT\", \"BOOK\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day\" in page text (permitted-wording.json: footer-open-24-hours) is not counted as a figure"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day Scheduled work — by appointment Emergency line — call anytime\" in page text (permitted-wording.json: footer-hours-list) is not counted as a figure"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "areas/inglewood.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Fraunces is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Inter is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "2 text element(s) not measurable (over svg ×1, over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 253,
+          "notMeasurable": 4
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"BOOK A VISIT\" (book)"
+            },
+            {
+              "widths": [
+                390
+              ],
+              "message": "primary call to action: \"BOOK A VISIT\", \"BOOK\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day\" in page text (permitted-wording.json: footer-open-24-hours) is not counted as a figure"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day Scheduled work — by appointment Emergency line — call anytime\" in page text (permitted-wording.json: footer-hours-list) is not counted as a figure"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "areas/lawndale.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Fraunces is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Inter is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "2 text element(s) not measurable (over svg ×1, over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 255,
+          "notMeasurable": 4
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"BOOK A VISIT\" (book)"
+            },
+            {
+              "widths": [
+                390
+              ],
+              "message": "primary call to action: \"BOOK A VISIT\", \"BOOK\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day\" in page text (permitted-wording.json: footer-open-24-hours) is not counted as a figure"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day Scheduled work — by appointment Emergency line — call anytime\" in page text (permitted-wording.json: footer-hours-list) is not counted as a figure"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "areas/lomita.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Fraunces is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Inter is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "2 text element(s) not measurable (over svg ×1, over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 257,
+          "notMeasurable": 4
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"BOOK A VISIT\" (book)"
+            },
+            {
+              "widths": [
+                390
+              ],
+              "message": "primary call to action: \"BOOK A VISIT\", \"BOOK\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day\" in page text (permitted-wording.json: footer-open-24-hours) is not counted as a figure"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day Scheduled work — by appointment Emergency line — call anytime\" in page text (permitted-wording.json: footer-hours-list) is not counted as a figure"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "areas/manhattan-beach.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Fraunces is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Inter is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "2 text element(s) not measurable (over svg ×1, over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 255,
+          "notMeasurable": 4
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"BOOK A VISIT\" (book)"
+            },
+            {
+              "widths": [
+                390
+              ],
+              "message": "primary call to action: \"BOOK A VISIT\", \"BOOK\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day\" in page text (permitted-wording.json: footer-open-24-hours) is not counted as a figure"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day Scheduled work — by appointment Emergency line — call anytime\" in page text (permitted-wording.json: footer-hours-list) is not counted as a figure"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "areas/marina-del-rey.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Fraunces is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Inter is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "2 text element(s) not measurable (over svg ×1, over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 257,
+          "notMeasurable": 4
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"BOOK A VISIT\" (book)"
+            },
+            {
+              "widths": [
+                390
+              ],
+              "message": "primary call to action: \"BOOK A VISIT\", \"BOOK\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day\" in page text (permitted-wording.json: footer-open-24-hours) is not counted as a figure"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day Scheduled work — by appointment Emergency line — call anytime\" in page text (permitted-wording.json: footer-hours-list) is not counted as a figure"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "areas/palos-verdes.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Fraunces is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Inter is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "2 text element(s) not measurable (over svg ×1, over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 255,
+          "notMeasurable": 4
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"BOOK A VISIT\" (book)"
+            },
+            {
+              "widths": [
+                390
+              ],
+              "message": "primary call to action: \"BOOK A VISIT\", \"BOOK\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day\" in page text (permitted-wording.json: footer-open-24-hours) is not counted as a figure"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day Scheduled work — by appointment Emergency line — call anytime\" in page text (permitted-wording.json: footer-hours-list) is not counted as a figure"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "areas/playa-del-rey.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Fraunces is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Inter is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "2 text element(s) not measurable (over svg ×1, over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 257,
+          "notMeasurable": 4
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"BOOK A VISIT\" (book)"
+            },
+            {
+              "widths": [
+                390
+              ],
+              "message": "primary call to action: \"BOOK A VISIT\", \"BOOK\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day\" in page text (permitted-wording.json: footer-open-24-hours) is not counted as a figure"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day Scheduled work — by appointment Emergency line — call anytime\" in page text (permitted-wording.json: footer-hours-list) is not counted as a figure"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "areas/redondo-beach.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Fraunces is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Inter is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "2 text element(s) not measurable (over svg ×1, over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 255,
+          "notMeasurable": 4
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"BOOK A VISIT\" (book)"
+            },
+            {
+              "widths": [
+                390
+              ],
+              "message": "primary call to action: \"BOOK A VISIT\", \"BOOK\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day\" in page text (permitted-wording.json: footer-open-24-hours) is not counted as a figure"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day Scheduled work — by appointment Emergency line — call anytime\" in page text (permitted-wording.json: footer-hours-list) is not counted as a figure"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "areas/torrance.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Fraunces is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Inter is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "2 text element(s) not measurable (over svg ×1, over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 257,
+          "notMeasurable": 4
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"BOOK A VISIT\" (book)"
+            },
+            {
+              "widths": [
+                390
+              ],
+              "message": "primary call to action: \"BOOK A VISIT\", \"BOOK\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day\" in page text (permitted-wording.json: footer-open-24-hours) is not counted as a figure"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day Scheduled work — by appointment Emergency line — call anytime\" in page text (permitted-wording.json: footer-hours-list) is not counted as a figure"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "areas/westchester.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Fraunces is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Inter is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "2 text element(s) not measurable (over svg ×1, over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 255,
+          "notMeasurable": 4
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"BOOK A VISIT\" (book)"
+            },
+            {
+              "widths": [
+                390
+              ],
+              "message": "primary call to action: \"BOOK A VISIT\", \"BOOK\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day\" in page text (permitted-wording.json: footer-open-24-hours) is not counted as a figure"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day Scheduled work — by appointment Emergency line — call anytime\" in page text (permitted-wording.json: footer-hours-list) is not counted as a figure"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "services/backflow-prevention.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Fraunces is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Inter is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "2 text element(s) not measurable (over svg ×1, over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 303,
+          "notMeasurable": 4
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"SCHEDULE SERVICE\", \"BOOK ONLINE\" (book)"
+            },
+            {
+              "widths": [
+                390
+              ],
+              "message": "primary call to action: \"SCHEDULE SERVICE\", \"BOOK\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day\" in page text (permitted-wording.json: footer-open-24-hours) is not counted as a figure"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day Scheduled work — by appointment Emergency line — call anytime\" in page text (permitted-wording.json: footer-hours-list) is not counted as a figure"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "services/bathroom-kitchen-remodeling.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Fraunces is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Inter is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "2 text element(s) not measurable (over svg ×1, over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 303,
+          "notMeasurable": 4
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"SCHEDULE SERVICE\", \"BOOK ONLINE\" (book)"
+            },
+            {
+              "widths": [
+                390
+              ],
+              "message": "primary call to action: \"SCHEDULE SERVICE\", \"BOOK\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day\" in page text (permitted-wording.json: footer-open-24-hours) is not counted as a figure"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day Scheduled work — by appointment Emergency line — call anytime\" in page text (permitted-wording.json: footer-hours-list) is not counted as a figure"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "services/boiler-repair.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Fraunces is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Inter is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "2 text element(s) not measurable (over svg ×1, over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 303,
+          "notMeasurable": 4
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"SCHEDULE SERVICE\", \"BOOK ONLINE\" (book)"
+            },
+            {
+              "widths": [
+                390
+              ],
+              "message": "primary call to action: \"SCHEDULE SERVICE\", \"BOOK\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day\" in page text (permitted-wording.json: footer-open-24-hours) is not counted as a figure"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day Scheduled work — by appointment Emergency line — call anytime\" in page text (permitted-wording.json: footer-hours-list) is not counted as a figure"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "services/commercial-plumbing.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Fraunces is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Inter is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "2 text element(s) not measurable (over svg ×1, over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 303,
+          "notMeasurable": 4
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"SCHEDULE SERVICE\", \"BOOK ONLINE\" (book)"
+            },
+            {
+              "widths": [
+                390
+              ],
+              "message": "primary call to action: \"SCHEDULE SERVICE\", \"BOOK\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day\" in page text (permitted-wording.json: footer-open-24-hours) is not counted as a figure"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day Scheduled work — by appointment Emergency line — call anytime\" in page text (permitted-wording.json: footer-hours-list) is not counted as a figure"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "services/drain-cleaning.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Fraunces is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Inter is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "2 text element(s) not measurable (over svg ×1, over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 303,
+          "notMeasurable": 4
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"SCHEDULE SERVICE\", \"BOOK ONLINE\" (book)"
+            },
+            {
+              "widths": [
+                390
+              ],
+              "message": "primary call to action: \"SCHEDULE SERVICE\", \"BOOK\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day\" in page text (permitted-wording.json: footer-open-24-hours) is not counted as a figure"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day Scheduled work — by appointment Emergency line — call anytime\" in page text (permitted-wording.json: footer-hours-list) is not counted as a figure"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "services/emergency-plumbing.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Fraunces is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Inter is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "2 text element(s) not measurable (over svg ×1, over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 303,
+          "notMeasurable": 4
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"SCHEDULE SERVICE\", \"BOOK ONLINE\" (book)"
+            },
+            {
+              "widths": [
+                390
+              ],
+              "message": "primary call to action: \"SCHEDULE SERVICE\", \"BOOK\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day\" in page text (permitted-wording.json: footer-open-24-hours) is not counted as a figure"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day Scheduled work — by appointment Emergency line — call anytime\" in page text (permitted-wording.json: footer-hours-list) is not counted as a figure"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"24/7 response\" in <meta og:description> (permitted-wording.json: emergency-og-24-7-response) is not counted as a figure"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "services/garbage-disposal.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Fraunces is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Inter is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "2 text element(s) not measurable (over svg ×1, over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 303,
+          "notMeasurable": 4
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"SCHEDULE SERVICE\", \"BOOK ONLINE\" (book)"
+            },
+            {
+              "widths": [
+                390
+              ],
+              "message": "primary call to action: \"SCHEDULE SERVICE\", \"BOOK\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day\" in page text (permitted-wording.json: footer-open-24-hours) is not counted as a figure"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day Scheduled work — by appointment Emergency line — call anytime\" in page text (permitted-wording.json: footer-hours-list) is not counted as a figure"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "services/gas-line-repair.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Fraunces is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Inter is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "2 text element(s) not measurable (over svg ×1, over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 303,
+          "notMeasurable": 4
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"SCHEDULE SERVICE\", \"BOOK ONLINE\" (book)"
+            },
+            {
+              "widths": [
+                390
+              ],
+              "message": "primary call to action: \"SCHEDULE SERVICE\", \"BOOK\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"24/7 response\" in page text (permitted-wording.json: emergency-card-24-7-response) is not counted as a figure"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day\" in page text (permitted-wording.json: footer-open-24-hours) is not counted as a figure"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day Scheduled work — by appointment Emergency line — call anytime\" in page text (permitted-wording.json: footer-hours-list) is not counted as a figure"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "services/hydro-jetting.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Fraunces is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Inter is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "2 text element(s) not measurable (over svg ×1, over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 303,
+          "notMeasurable": 4
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"SCHEDULE SERVICE\", \"BOOK ONLINE\" (book)"
+            },
+            {
+              "widths": [
+                390
+              ],
+              "message": "primary call to action: \"SCHEDULE SERVICE\", \"BOOK\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day\" in page text (permitted-wording.json: footer-open-24-hours) is not counted as a figure"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day Scheduled work — by appointment Emergency line — call anytime\" in page text (permitted-wording.json: footer-hours-list) is not counted as a figure"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "services/index.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Fraunces is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Inter is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "1 text element(s) not measurable (over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 273,
+          "notMeasurable": 2
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"BOOK A VISIT\" (book)"
+            },
+            {
+              "widths": [
+                390
+              ],
+              "message": "primary call to action: \"BOOK A VISIT\", \"BOOK\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day\" in page text (permitted-wording.json: footer-open-24-hours) is not counted as a figure"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day Scheduled work — by appointment Emergency line — call anytime\" in page text (permitted-wording.json: footer-hours-list) is not counted as a figure"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "services/repiping.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Fraunces is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Inter is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "2 text element(s) not measurable (over svg ×1, over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 303,
+          "notMeasurable": 4
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"SCHEDULE SERVICE\", \"BOOK ONLINE\" (book)"
+            },
+            {
+              "widths": [
+                390
+              ],
+              "message": "primary call to action: \"SCHEDULE SERVICE\", \"BOOK\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day\" in page text (permitted-wording.json: footer-open-24-hours) is not counted as a figure"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day Scheduled work — by appointment Emergency line — call anytime\" in page text (permitted-wording.json: footer-hours-list) is not counted as a figure"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "services/service-agreements.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Fraunces is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Inter is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "2 text element(s) not measurable (over svg ×1, over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 303,
+          "notMeasurable": 4
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"SCHEDULE SERVICE\", \"BOOK ONLINE\" (book)"
+            },
+            {
+              "widths": [
+                390
+              ],
+              "message": "primary call to action: \"SCHEDULE SERVICE\", \"BOOK\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day\" in page text (permitted-wording.json: footer-open-24-hours) is not counted as a figure"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day Scheduled work — by appointment Emergency line — call anytime\" in page text (permitted-wording.json: footer-hours-list) is not counted as a figure"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "services/sewer-line-repair.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Fraunces is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Inter is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "2 text element(s) not measurable (over svg ×1, over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 303,
+          "notMeasurable": 4
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"SCHEDULE SERVICE\", \"BOOK ONLINE\" (book)"
+            },
+            {
+              "widths": [
+                390
+              ],
+              "message": "primary call to action: \"SCHEDULE SERVICE\", \"BOOK\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"24/7 response\" in page text (permitted-wording.json: emergency-card-24-7-response) is not counted as a figure"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day\" in page text (permitted-wording.json: footer-open-24-hours) is not counted as a figure"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day Scheduled work — by appointment Emergency line — call anytime\" in page text (permitted-wording.json: footer-hours-list) is not counted as a figure"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "services/shower-installation.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Fraunces is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Inter is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "2 text element(s) not measurable (over svg ×1, over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 303,
+          "notMeasurable": 4
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"SCHEDULE SERVICE\", \"BOOK ONLINE\" (book)"
+            },
+            {
+              "widths": [
+                390
+              ],
+              "message": "primary call to action: \"SCHEDULE SERVICE\", \"BOOK\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day\" in page text (permitted-wording.json: footer-open-24-hours) is not counted as a figure"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day Scheduled work — by appointment Emergency line — call anytime\" in page text (permitted-wording.json: footer-hours-list) is not counted as a figure"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "services/slab-leak-repair.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Fraunces is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Inter is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "2 text element(s) not measurable (over svg ×1, over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 303,
+          "notMeasurable": 4
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"SCHEDULE SERVICE\", \"BOOK ONLINE\" (book)"
+            },
+            {
+              "widths": [
+                390
+              ],
+              "message": "primary call to action: \"SCHEDULE SERVICE\", \"BOOK\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"24/7 response\" in page text (permitted-wording.json: emergency-card-24-7-response) is not counted as a figure"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day\" in page text (permitted-wording.json: footer-open-24-hours) is not counted as a figure"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day Scheduled work — by appointment Emergency line — call anytime\" in page text (permitted-wording.json: footer-hours-list) is not counted as a figure"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "services/tankless-water-heaters.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Fraunces is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Inter is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "2 text element(s) not measurable (over svg ×1, over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 303,
+          "notMeasurable": 4
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"SCHEDULE SERVICE\", \"BOOK ONLINE\" (book)"
+            },
+            {
+              "widths": [
+                390
+              ],
+              "message": "primary call to action: \"SCHEDULE SERVICE\", \"BOOK\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day\" in page text (permitted-wording.json: footer-open-24-hours) is not counted as a figure"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day Scheduled work — by appointment Emergency line — call anytime\" in page text (permitted-wording.json: footer-hours-list) is not counted as a figure"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "services/toilet-repair.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Fraunces is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Inter is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "2 text element(s) not measurable (over svg ×1, over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 303,
+          "notMeasurable": 4
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"SCHEDULE SERVICE\", \"BOOK ONLINE\" (book)"
+            },
+            {
+              "widths": [
+                390
+              ],
+              "message": "primary call to action: \"SCHEDULE SERVICE\", \"BOOK\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day\" in page text (permitted-wording.json: footer-open-24-hours) is not counted as a figure"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day Scheduled work — by appointment Emergency line — call anytime\" in page text (permitted-wording.json: footer-hours-list) is not counted as a figure"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "services/water-filtration.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Fraunces is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Inter is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "2 text element(s) not measurable (over svg ×1, over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 303,
+          "notMeasurable": 4
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"SCHEDULE SERVICE\", \"BOOK ONLINE\" (book)"
+            },
+            {
+              "widths": [
+                390
+              ],
+              "message": "primary call to action: \"SCHEDULE SERVICE\", \"BOOK\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day\" in page text (permitted-wording.json: footer-open-24-hours) is not counted as a figure"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day Scheduled work — by appointment Emergency line — call anytime\" in page text (permitted-wording.json: footer-hours-list) is not counted as a figure"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "services/water-heaters.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Fraunces is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Inter is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "2 text element(s) not measurable (over svg ×1, over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 311,
+          "notMeasurable": 4
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"SCHEDULE SERVICE\", \"BOOK ONLINE\" (book)"
+            },
+            {
+              "widths": [
+                390
+              ],
+              "message": "primary call to action: \"SCHEDULE SERVICE\", \"BOOK\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"24/7 response\" in page text (permitted-wording.json: emergency-card-24-7-response) is not counted as a figure"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day\" in page text (permitted-wording.json: footer-open-24-hours) is not counted as a figure"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day Scheduled work — by appointment Emergency line — call anytime\" in page text (permitted-wording.json: footer-hours-list) is not counted as a figure"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "services/water-leak-detection.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Fraunces is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Inter is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "2 text element(s) not measurable (over svg ×1, over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 303,
+          "notMeasurable": 4
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"SCHEDULE SERVICE\", \"BOOK ONLINE\" (book)"
+            },
+            {
+              "widths": [
+                390
+              ],
+              "message": "primary call to action: \"SCHEDULE SERVICE\", \"BOOK\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"24/7 response\" in page text (permitted-wording.json: emergency-card-24-7-response) is not counted as a figure"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day\" in page text (permitted-wording.json: footer-open-24-hours) is not counted as a figure"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day Scheduled work — by appointment Emergency line — call anytime\" in page text (permitted-wording.json: footer-hours-list) is not counted as a figure"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "path": "services/water-softeners.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Fraunces is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "Inter is linked but did not load (offline?): item 2 was decided from the declared font-family stack, not the rendered font"
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "2 text element(s) not measurable (over svg ×1, over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 303,
+          "notMeasurable": 4
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"SCHEDULE SERVICE\", \"BOOK ONLINE\" (book)"
+            },
+            {
+              "widths": [
+                390
+              ],
+              "message": "primary call to action: \"SCHEDULE SERVICE\", \"BOOK\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day\" in page text (permitted-wording.json: footer-open-24-hours) is not counted as a figure"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"Open 24 hours, every day Scheduled work — by appointment Emergency line — call anytime\" in page text (permitted-wording.json: footer-hours-list) is not counted as a figure"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "itemsTotal": 11,
+    "itemsPassed": 11,
+    "score": "11/11",
+    "pagePassPercent": 100,
+    "perPage": [
+      {
+        "path": "index.html",
+        "itemsPassed": 11,
+        "percent": 100,
+        "failed": []
+      },
+      {
+        "path": "areas/carson.html",
+        "itemsPassed": 11,
+        "percent": 100,
+        "failed": []
+      },
+      {
+        "path": "areas/el-segundo.html",
+        "itemsPassed": 11,
+        "percent": 100,
+        "failed": []
+      },
+      {
+        "path": "areas/gardena.html",
+        "itemsPassed": 11,
+        "percent": 100,
+        "failed": []
+      },
+      {
+        "path": "areas/harbor-city.html",
+        "itemsPassed": 11,
+        "percent": 100,
+        "failed": []
+      },
+      {
+        "path": "areas/hawthorne.html",
+        "itemsPassed": 11,
+        "percent": 100,
+        "failed": []
+      },
+      {
+        "path": "areas/hermosa-beach.html",
+        "itemsPassed": 11,
+        "percent": 100,
+        "failed": []
+      },
+      {
+        "path": "areas/index.html",
+        "itemsPassed": 11,
+        "percent": 100,
+        "failed": []
+      },
+      {
+        "path": "areas/inglewood.html",
+        "itemsPassed": 11,
+        "percent": 100,
+        "failed": []
+      },
+      {
+        "path": "areas/lawndale.html",
+        "itemsPassed": 11,
+        "percent": 100,
+        "failed": []
+      },
+      {
+        "path": "areas/lomita.html",
+        "itemsPassed": 11,
+        "percent": 100,
+        "failed": []
+      },
+      {
+        "path": "areas/manhattan-beach.html",
+        "itemsPassed": 11,
+        "percent": 100,
+        "failed": []
+      },
+      {
+        "path": "areas/marina-del-rey.html",
+        "itemsPassed": 11,
+        "percent": 100,
+        "failed": []
+      },
+      {
+        "path": "areas/palos-verdes.html",
+        "itemsPassed": 11,
+        "percent": 100,
+        "failed": []
+      },
+      {
+        "path": "areas/playa-del-rey.html",
+        "itemsPassed": 11,
+        "percent": 100,
+        "failed": []
+      },
+      {
+        "path": "areas/redondo-beach.html",
+        "itemsPassed": 11,
+        "percent": 100,
+        "failed": []
+      },
+      {
+        "path": "areas/torrance.html",
+        "itemsPassed": 11,
+        "percent": 100,
+        "failed": []
+      },
+      {
+        "path": "areas/westchester.html",
+        "itemsPassed": 11,
+        "percent": 100,
+        "failed": []
+      },
+      {
+        "path": "services/backflow-prevention.html",
+        "itemsPassed": 11,
+        "percent": 100,
+        "failed": []
+      },
+      {
+        "path": "services/bathroom-kitchen-remodeling.html",
+        "itemsPassed": 11,
+        "percent": 100,
+        "failed": []
+      },
+      {
+        "path": "services/boiler-repair.html",
+        "itemsPassed": 11,
+        "percent": 100,
+        "failed": []
+      },
+      {
+        "path": "services/commercial-plumbing.html",
+        "itemsPassed": 11,
+        "percent": 100,
+        "failed": []
+      },
+      {
+        "path": "services/drain-cleaning.html",
+        "itemsPassed": 11,
+        "percent": 100,
+        "failed": []
+      },
+      {
+        "path": "services/emergency-plumbing.html",
+        "itemsPassed": 11,
+        "percent": 100,
+        "failed": []
+      },
+      {
+        "path": "services/garbage-disposal.html",
+        "itemsPassed": 11,
+        "percent": 100,
+        "failed": []
+      },
+      {
+        "path": "services/gas-line-repair.html",
+        "itemsPassed": 11,
+        "percent": 100,
+        "failed": []
+      },
+      {
+        "path": "services/hydro-jetting.html",
+        "itemsPassed": 11,
+        "percent": 100,
+        "failed": []
+      },
+      {
+        "path": "services/index.html",
+        "itemsPassed": 11,
+        "percent": 100,
+        "failed": []
+      },
+      {
+        "path": "services/repiping.html",
+        "itemsPassed": 11,
+        "percent": 100,
+        "failed": []
+      },
+      {
+        "path": "services/service-agreements.html",
+        "itemsPassed": 11,
+        "percent": 100,
+        "failed": []
+      },
+      {
+        "path": "services/sewer-line-repair.html",
+        "itemsPassed": 11,
+        "percent": 100,
+        "failed": []
+      },
+      {
+        "path": "services/shower-installation.html",
+        "itemsPassed": 11,
+        "percent": 100,
+        "failed": []
+      },
+      {
+        "path": "services/slab-leak-repair.html",
+        "itemsPassed": 11,
+        "percent": 100,
+        "failed": []
+      },
+      {
+        "path": "services/tankless-water-heaters.html",
+        "itemsPassed": 11,
+        "percent": 100,
+        "failed": []
+      },
+      {
+        "path": "services/toilet-repair.html",
+        "itemsPassed": 11,
+        "percent": 100,
+        "failed": []
+      },
+      {
+        "path": "services/water-filtration.html",
+        "itemsPassed": 11,
+        "percent": 100,
+        "failed": []
+      },
+      {
+        "path": "services/water-heaters.html",
+        "itemsPassed": 11,
+        "percent": 100,
+        "failed": []
+      },
+      {
+        "path": "services/water-leak-detection.html",
+        "itemsPassed": 11,
+        "percent": 100,
+        "failed": []
+      },
+      {
+        "path": "services/water-softeners.html",
+        "itemsPassed": 11,
+        "percent": 100,
+        "failed": []
+      }
+    ],
+    "items": [
+      {
+        "id": 1,
+        "name": "Colours match the brief tokens",
+        "status": "pass",
+        "pagesFailed": []
+      },
+      {
+        "id": 2,
+        "name": "Fraunces headings and Inter body, per the type scale",
+        "status": "pass",
+        "pagesFailed": []
+      },
+      {
+        "id": 3,
+        "name": "Contrast meets WCAG AA",
+        "status": "pass",
+        "pagesFailed": []
+      },
+      {
+        "id": 4,
+        "name": "No clipped or overflowing text",
+        "status": "pass",
+        "pagesFailed": []
+      },
+      {
+        "id": 5,
+        "name": "Logo per the brief",
+        "status": "pass",
+        "pagesFailed": []
+      },
+      {
+        "id": 6,
+        "name": "Consistent spacing",
+        "status": "pass",
+        "pagesFailed": []
+      },
+      {
+        "id": 7,
+        "name": "One clear call to action above the fold",
+        "status": "pass",
+        "pagesFailed": []
+      },
+      {
+        "id": 8,
+        "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+        "status": "pass",
+        "pagesFailed": []
+      },
+      {
+        "id": 9,
+        "name": "Licence number shown as CA Lic. No 1155035",
+        "status": "pass",
+        "pagesFailed": []
+      },
+      {
+        "id": 10,
+        "name": "No placeholder text",
+        "status": "pass",
+        "pagesFailed": []
+      },
+      {
+        "id": 11,
+        "name": "No invented figures",
+        "status": "pass",
+        "pagesFailed": []
+      }
+    ],
+    "seconds": 90
+  }
+}

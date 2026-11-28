@@ -39,7 +39,11 @@ https://www.nassimsplumbing.com
 
 On the form: Business hours (structured days and times)
 
-Leave blank — see "Not filled — needs owner" below.
+```text
+Open 24 hours, Monday to Sunday (all seven days)
+```
+
+If the form has a notes or free-text hours field, add: Scheduled work by appointment.
 
 ## 6. Primary category
 
@@ -122,10 +126,19 @@ On the form: Licence field where the profile offers one; also stated in the desc
 CA Lic. No 1155035
 ```
 
-## Not filled — needs owner
+## Email
 
-- Hours — see reports/needs-from-owner.md
-- Email — see reports/needs-from-owner.md
+```text
+nassimsplumbing@gmail.com
+```
+
+## Years in business
+
+Use only if the form asks. The founding year is not known, so leave any "year established" field blank.
+
+```text
+Over 20 years in business
+```
 
 ---
 

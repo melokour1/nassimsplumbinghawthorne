@@ -17,7 +17,7 @@
      <!-- seo:plumber:end -->
          the Plumber JSON-LD. name, telephone, address and identifier are set
          from BIZ in the generator; "url" exists only while SITE_URL is filled;
-         rating, review and opening-hours keys are removed; every other key
+         rating and review keys are removed; every other key
          already in the block is kept as it is.
 
    Safety: the script changes NOTHING and exits 1 when
@@ -57,7 +57,9 @@ const PL_END = '<!-- seo:plumber:end -->';
    confirmed facts in AGENTS.md section 1. */
 const DEFAULT_SLOGAN = 'Quality Work. Honest Service.';
 const DEFAULT_AREA = 'South Bay, Los Angeles County, CA';
-const FORBIDDEN_KEYS = ['aggregateRating', 'review', 'reviews', 'openingHours', 'openingHoursSpecification'];
+/* Opening hours were confirmed by the owner on 2026-11-28 (AGENTS.md section 2,
+   "Opening hours (schema)"), so the hours keys are kept. */
+const FORBIDDEN_KEYS = ['aggregateRating', 'review', 'reviews'];
 
 class Refusal extends Error {}
 function refuse(msg) { throw new Refusal(msg); }

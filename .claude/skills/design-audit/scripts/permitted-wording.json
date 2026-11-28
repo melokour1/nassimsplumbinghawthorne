@@ -11,22 +11,59 @@
       "string": "24/7 response",
       "in": "page text",
       "context": "Emergency Plumbing 24/7 response",
-      "pages": ["services/*.html"],
+      "pages": [
+        "services/*.html"
+      ],
       "source": "AGENTS.md section 2, 'Hours — exact wording already on the site': `24/7 response`, Emergency Plumbing `short` (tools/build-services.cjs), shown on the related-work cards of service pages. Permitted only in that phrase and only about the Emergency Plumbing service."
     },
     {
       "id": "emergency-og-24-7-response",
       "string": "24/7 response",
       "in": "og:description",
-      "pages": ["services/emergency-plumbing.html"],
+      "pages": [
+        "services/emergency-plumbing.html"
+      ],
       "source": "AGENTS.md section 2, 'Hours — exact wording already on the site': `24/7 response`, shown in services/emergency-plumbing.html og:description."
     },
     {
       "id": "home-counter-24-hour-emergency-line",
       "string": "24 Hour emergency line",
       "in": "page text",
-      "pages": ["index.html"],
+      "pages": [
+        "index.html"
+      ],
       "source": "AGENTS.md section 2, 'Hours — exact wording already on the site': `Hour emergency line` with the counter `24`, home page stats (index.html)."
+    },
+    {
+      "id": "home-counter-20-plus-years",
+      "string": "20+ Years in business",
+      "in": "page text",
+      "pages": [
+        "index.html"
+      ],
+      "source": "AGENTS.md section 2, 'Years in business — confirmed 2026-11-28': over 20 years, confirmed by the owner. Home page stats row (index.html)."
+    },
+    {
+      "id": "footer-open-24-hours",
+      "string": "Open 24 hours, every day",
+      "in": "page text",
+      "pages": [
+        "index.html",
+        "services/*.html",
+        "areas/*.html"
+      ],
+      "source": "AGENTS.md section 2, 'Opening hours — confirmed 2026-11-28': open 24 hours, every day, confirmed by the owner. Footer 'Hours' list on every page."
+    },
+    {
+      "id": "footer-hours-list",
+      "string": "Open 24 hours, every day Scheduled work — by appointment Emergency line — call anytime",
+      "in": "page text",
+      "pages": [
+        "index.html",
+        "services/*.html",
+        "areas/*.html"
+      ],
+      "source": "AGENTS.md section 2, 'Opening hours — confirmed 2026-11-28'. The footer 'Hours' list read as one block."
     }
   ]
 }

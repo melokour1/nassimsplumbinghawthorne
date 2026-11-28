@@ -41,7 +41,11 @@ https://www.nassimsplumbing.com
 
 On the form: Hours (structured days and times)
 
-Leave blank — see "Not filled — needs owner" below.
+```text
+Open 24 hours, Monday to Sunday (all seven days)
+```
+
+If the form has a notes or free-text hours field, add: Scheduled work by appointment.
 
 ## 6. Primary category
 
@@ -135,10 +139,19 @@ Nassim's Plumbing LLC is a plumber in Hawthorne, CA for drain cleaning, water he
 
 Characters: 207 of 250 allowed — limit is unverified in directories.json; trust the form's own counter
 
-## Not filled — needs owner
+## Email
 
-- Hours — see reports/needs-from-owner.md
-- Email — see reports/needs-from-owner.md
+```text
+nassimsplumbing@gmail.com
+```
+
+## Years in business
+
+Use only if the form asks. The founding year is not known, so leave any "year established" field blank.
+
+```text
+Over 20 years in business
+```
 
 ---
 

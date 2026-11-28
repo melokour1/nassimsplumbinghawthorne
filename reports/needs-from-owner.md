@@ -34,7 +34,10 @@ tell us to remove it.
 - CONFIRMED by the owner on 2026-11-28 as true and to stay as worded: 2b
   ("24/7 response", "Emergency line — call anytime"), the "Insured" wording
   in 2c, 2d ("No trip charge"), 2e ("Flat quote") and 2f ("same-week slot").
-- Still open: 2a (years in business), the removed "100%" counter in 2c, 2g
+- 2a RESOLVED 2026-11-28 (owner): over 20 years in business. The home page
+  counter now reads "20+ Years in business". The founding year is still not
+  known.
+- Still open: the removed "100%" counter in 2c, 2g
   and 2h. Rule applied to these: never stated in anything new.
 
 ## 3. Cities served — confirm the list
@@ -52,19 +55,14 @@ tell us to remove it.
 
 ## 4. Business hours
 
-- Missing: opening days and times. The site only says "Scheduled work — by
-  appointment" and "Emergency line — call anytime".
-- Rule applied: no hours in schema; listings use those two lines where free
-  text is allowed, otherwise hours are logged as unknown. "Open 24 hours" was
-  never selected.
-- Unlocks: `openingHoursSpecification` in the schema and the hours field in
-  every directory listing.
+- RESOLVED 2026-11-28 (owner): open 24 hours, every day; scheduled work by
+  appointment. In the footer of every page, in the Plumber schema and in the
+  ten listings.
 
 ## 5. Contact email
 
-- Missing: no email address is on the site.
-- Rule applied: email omitted everywhere; logged as unknown in listing drafts.
-- Unlocks: the email field in directory listings and schema.
+- RESOLVED 2026-11-28 (owner): `nassimsplumbing@gmail.com`. In the footer of
+  every page, in the Plumber schema and in the ten listings.
 
 ## 6. Google Business Profile and existing listings
 

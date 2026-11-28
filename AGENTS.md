@@ -108,10 +108,34 @@ at the end runs
 the `seo:head` block (canonical, `og:url`, `og:image`) and the `seo:plumber`
 block (`url`) in `index.html`.
 
-### Email — NONE
+### Email — confirmed 2026-11-28
 
-No contact email exists in the site. Omit email everywhere (pages, schema,
-citations). In citation drafts, log it as a field "unknown".
+`nassimsplumbing@gmail.com` (confirmed by the owner). It is `BIZ.email` in
+`tools/build-services.cjs`, shown in the footer "Contact us" block of every
+page as a `mailto:` link, set as `email` in the Plumber JSON-LD, and filled
+in the Email field of the ten directory listings.
+
+### Years in business — confirmed 2026-11-28
+
+Over 20 years (confirmed by the owner). Allowed wording: `20+ years in
+business`, `over 20 years in business`. The founding year is not known: no
+`foundingDate` in schema, no "since <year>", no other number of years. The
+home page stats row shows `20+` "Years in business".
+
+### Opening hours — confirmed 2026-11-28
+
+Open 24 hours, every day; scheduled work is by appointment (confirmed by the
+owner).
+
+- Opening hours (schema): Monday to Sunday, 00:00 to 23:59, as
+  `openingHoursSpecification` in the Plumber JSON-LD in `index.html`.
+- Footer "Hours" on every page: `Open 24 hours, every day`, `Scheduled work —
+  by appointment`, `Emergency line — call anytime`.
+- Directory listings: structured hours "Open 24 hours" for all seven days;
+  free-text hours "Open 24 hours, every day. Scheduled work by appointment."
+- This supersedes the older "never write open 24 hours" rule below and in the
+  skill checklists, for these exact wordings only. Arrival or response times
+  are still never stated.
 
 ### Hours — exact wording already on the site
 
@@ -142,7 +166,8 @@ What this permits, and nothing beyond it:
 
 ## 3. Never state (standing rules)
 
-- Years in business, awards, team size, response times, prices: never, anywhere.
+- Awards, team size, response times, prices: never, anywhere. Years in
+  business only as worded in §2.
 - Reviews and testimonials: never write, quote or imply any. No review or
   rating schema.
 - Google Business Profile and existing listings: unknown. Do not link to any.
@@ -157,8 +182,8 @@ repeat, extend or build on them in new copy, schema, citations or outreach.
 They stay as they are until an audit checklist item flags them; each is listed
 in `reports/needs-from-owner.md` for confirmation.
 
-Home page stats row today (`index.html:238-241`): `20` "Plumbing services"
-(count of the service pages), `1155035` "CA License No.", `24` "Hour emergency
+Home page stats row today: `20+` "Years in business" (owner-confirmed, §2),
+`1155035` "CA License No.", `24` "Hour emergency
 line", `16` "South Bay cities covered" (count of the §2 city list). The former
 `15` "Years on the tools" and `100%` "Licensed & insured" counters were removed
 on 2026-11-28 (design-audit item 11) and are waiting on the owner
@@ -267,6 +292,8 @@ nassimsplumbinginfo/     owner-supplied source images (NAP card, logo JPG)
 tools/build-services.cjs generator: SITE_URL, OG_IMAGE, BIZ, I (icons),
                          SERVICES, CARDS, CITIES, CITY_ORDER, FEATURED
 tools/*-root.html        generated partials for index.html (gitignored)
+favicon.ico, assets/favicon-32.png, assets/favicon-192.png,
+assets/apple-touch-icon.png   site icons made from assets/mark.png
 AGENTS.md, CLAUDE.md     this briefing; CLAUDE.md is the one line @AGENTS.md
 .claude/skills/<name>/   one folder per skill
 .claude/agents/          builder, auditor, citation-writer-a, citation-writer-b

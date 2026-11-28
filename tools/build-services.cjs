@@ -23,6 +23,7 @@ const BIZ = {
   addr1: "4249 W 138th St #B",
   addr2: "Hawthorne, CA 90250",
   lic: "1155035",
+  email: "nassimsplumbing@gmail.com",
   maps: "https://maps.google.com/?q=4249+W+138th+St+%23B,+Hawthorne,+CA+90250"
 };
 
@@ -630,10 +631,12 @@ function footer(depth){
           ${BIZ.legal}<br>
           <a href="${BIZ.maps}" target="_blank" rel="noopener">${BIZ.addr1}<br>${BIZ.addr2}</a><br>
           Phone: <a href="tel:${BIZ.tel}">${BIZ.phone}</a><br>
-          Text: <a href="sms:${BIZ.tel}">${BIZ.phone}</a>
+          Text: <a href="sms:${BIZ.tel}">${BIZ.phone}</a><br>
+          Email: <a href="mailto:${BIZ.email}">${BIZ.email}</a>
         </address>
         <h3>Hours</h3>
         <ul>
+          <li>Open 24 hours, every day</li>
           <li>Scheduled work &mdash; by appointment</li>
           <li>Emergency line &mdash; call anytime</li>
         </ul>
@@ -756,8 +759,10 @@ ${JSON.stringify(j, null, 2).replace(/</g, '\\u003c')}
 <title>${o.title}</title>
 <meta name="description" content="${o.desc}">
 ${canonical}<meta name="theme-color" content="#050d1c">
-<link rel="icon" href="${up}assets/mark.png">
-<link rel="apple-touch-icon" href="${up}assets/mark.png">
+<link rel="icon" href="${up}favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="${up}assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="${up}assets/favicon-192.png">
+<link rel="apple-touch-icon" href="${up}assets/apple-touch-icon.png">
 ${og}<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -1579,7 +1584,7 @@ const CITY_GEO = {
     faq: [
       { q: 'Why does my hot water smell like rotten eggs?', a: 'That smell usually comes from bacteria in the tank reacting with the anode rod, a metal rod that protects the tank from corrosion. It is more common when a heater sits unused or is set to a low temperature. Flushing the tank and replacing the anode with a different type often solves it. If the smell is in both hot and cold water, the cause is elsewhere.' },
       { q: 'Should I flush my water heater?', a: 'Flushing drains sediment that settles at the bottom of the tank, which can cause rumbling, slower heating and wear on the tank. Many manufacturers recommend it as routine maintenance. On a tank that has never been flushed, the drain valve may clog or leak when opened, so it is worth having a plumber look at an older unit first.' },
-      { q: 'Gas or electric: which tank water heater is better?', a: 'It mostly depends on what the home already has. A gas heater needs a gas supply and a vent, and it usually reheats water sooner. An electric heater needs a suitable circuit and no vent, which gives more choice of location. Switching fuel types means adding a gas line and vent, or a new electrical circuit, so most replacements stay with the existing fuel.' }
+      { q: 'Should I choose a gas or an electric tank water heater?', a: 'It mostly depends on what the home already has. A gas heater needs a gas supply and a vent, and it usually reheats water sooner. An electric heater needs a suitable circuit and no vent, which gives more choice of location. Switching fuel types means adding a gas line and vent, or a new electrical circuit, so most replacements stay with the existing fuel.' }
     ]
   },
   'Hermosa Beach': {
