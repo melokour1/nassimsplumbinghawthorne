@@ -254,11 +254,12 @@ fixtures/                good and bad test inputs for each check skill
 - Command: `node tools/build-services.cjs` (also `npm run build:services`).
 - The script is CommonJS (`.cjs`) because `package.json` sets
   `"type": "module"`.
-- As of 2026-11-28 the script's `ROOT` constant (`tools/build-services.cjs:6`)
-  is hard-coded to `C:/Users/moham/OneDrive/Desktop/Nassimsplumbing`, a folder
-  that does not exist on this machine; run unchanged it writes the service
-  pages outside the repo. With `ROOT` pointed at the repo, its output is
-  byte-identical to the committed `services/` files (checked 2026-11-28).
+- The script's `ROOT` constant (`tools/build-services.cjs:6`) is
+  script-relative (`path.resolve(__dirname, '..')`), so it always writes into
+  this repo. Its output matched the committed `services/` files on 2026-11-28.
+- Scripts under `.claude/skills/*/scripts/` are also CommonJS (`.cjs`). The one
+  dev dependency is `puppeteer-core`, launched against the installed Chrome or
+  Edge (`CHROME_PATH` overrides the path).
 - Any new generated page type (per-city service-area pages) follows the same
   script pattern: one data table, same chrome functions, never hand-edited.
 - Pages one folder deep use `../` relative paths; root pages use none
