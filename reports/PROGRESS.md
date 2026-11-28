@@ -1,11 +1,11 @@
 # Progress
 
-Branch: `agent-skills`. Last updated: 2026-11-28, end of phase 1.
+Branch: `agent-skills`. Last updated: 2026-11-28, end of phase 2.
 
 | # | Phase | Status | Notes |
 | --- | --- | --- | --- |
 | 1 | Setup: read repo, resolve unconfirmed facts, AGENTS.md, CLAUDE.md, folders, four subagents | done | See "Phase 1 result" below |
-| 2 | Write `brief/design-brief.md` | not started | |
+| 2 | Write `brief/design-brief.md` | done | See "Phase 2 result" below |
 | 3 | Build all nine skills | not started | |
 | 4 | Test every skill (3 prompts each; good/bad fixtures) | not started | |
 | 5 | Design: design-audit, site-update, re-audit | not started | |
@@ -18,8 +18,7 @@ Branch: `agent-skills`. Last updated: 2026-11-28, end of phase 1.
 
 ## Next
 
-Phase 2: write `brief/design-brief.md` from `assets/site.css` and
-`assets/ui.css` (the site as it is).
+Phase 3: build all nine skills in `.claude/skills/`, one subagent per skill.
 
 ## Phase 1 result
 
@@ -33,14 +32,30 @@ Phase 2: write `brief/design-brief.md` from `assets/site.css` and
 - Tooling: Node v24.19.0, npm 12.0.2, Chrome and Edge installed, no
   `node_modules/` yet.
 
+## Phase 2 result
+
+- Generator: `ROOT` in `tools/build-services.cjs:6` is now
+  `path.resolve(__dirname, '..')` (commit 40e476f). `node
+  tools/build-services.cjs` writes 21 pages into the repo's `services/`; the
+  output is identical to the committed files (`git status` clean after the
+  run). The sentence in `AGENTS.md` §7 that says `ROOT` is hard-coded is now
+  out of date.
+- `brief/design-brief.md` written from `assets/site.css` and `assets/ui.css`:
+  colour tokens and literals with contrast ratios, type scale, spacing,
+  breakpoints, components, logo usage, fixed elements, a JSON block under
+  `## Tokens (machine-readable)` for audit scripts, and 32 as-built
+  inconsistencies (observations, no fixes).
+- Screenshot widths: 390 (mobile) and 1440 (desktop). CSS breakpoints are
+  1080, 860, 720, 600, 560 (all `max-width`).
+- Contrast under AA as built: `.foot-bottom` (holds the licence line) 4.22:1;
+  `.chat-foot` 3.76:1; `.crumbs span` separators 2.40:1.
+- For screenshot scripts: `[data-rev]` content is `opacity:0` until scrolled
+  into view (class `in`); the home page has a `#loader` overlay that clears on
+  `load` or after 2600ms.
+
 ## Notes for later phases
 
-- `tools/build-services.cjs:6` hard-codes `ROOT` to
-  `C:/Users/moham/OneDrive/Desktop/Nassimsplumbing`, which does not exist here.
-  Run unchanged, the generator writes `services/` outside the repo. The first
-  phase that touches the generator must make `ROOT` relative to the script
-  (the repo root is the script's parent folder). With `ROOT` corrected, the
-  output is byte-identical to the committed `services/` files.
+- `ROOT` in the generator was fixed in phase 2 (script-relative).
 - `tools/build-services.cjs:648-651` opens a `<button class="btn" data-book>`
   labelled "Call (310) 617-9503" and closes it with `</a>` (every service
   page, "Not sure which one it is?" callout).
