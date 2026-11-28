@@ -136,7 +136,7 @@ Output of `node .claude/skills/seo-audit/scripts/compare.cjs reports/seo-audit/b
 ## SEO audit — before / after
 
 - Before: `before` (2026-11-28), 22 pages
-- After: `round-1` (2026-11-28), 39 pages
+- After: `regression-1` (2026-11-28), 39 pages
 
 | # | Item | Before | After | Change |
 | --- | --- | --- | --- | --- |
@@ -157,4 +157,4 @@ Output of `node .claude/skills/seo-audit/scripts/compare.cjs reports/seo-audit/b
 | 15 | Open Graph tags | FAIL (22 of 22 pages) | FAIL (39 of 39 pages) | no change |
 | 16 | Page weight within budget | PASS | PASS | no change |
 | | **Score (items passing)** | **7/16** | **12/16** | +5 |
-| | Average page pass rate | 59% | 83% | |
+| | Average page pass rate | 59% | 84% | |

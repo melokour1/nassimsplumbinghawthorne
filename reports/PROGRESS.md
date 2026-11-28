@@ -11,14 +11,16 @@ Branch: `agent-skills`. Last updated: 2026-11-28, end of phases 4 and 7.
 | 5 | Design: design-audit, site-update, re-audit | done | before 7/11 → round 1 11/11 (39 pages); commit 34e252f |
 | 6 | SEO: seo-audit, seo-apply-fixes, re-audit | done | before 7/16 → round 1 12/16 (reports/seo-audit/before-after.md); open items 6, 9, 10, 15 wait only on the live SITE_URL; commit 86a2661 |
 | 7 | Citations: citations-write, citations-check, finals | done (run early; independent of the site) | 20 drafts, all 10/10 in round 1; finals in citations/final/ |
-| 8 | GEO: geo-audit, geo-rewrite, re-audit | not started | |
-| 9 | Regression: re-run design-audit and seo-audit | not started | |
+| 8 | GEO: geo-audit, geo-rewrite, re-audit | done | before 1/7 (29%) → round 1 7/7 (100%) on 39 pages; reports/geo-audit/before-after.md; commit 18642c4 |
+| 9 | Regression: re-run design-audit and seo-audit | done | design 11/11, SEO 12/16 — no regression; reports/*/regression-1.* (copied to after.*) |
 | 10 | Outreach assets from before/after scores | not started | |
 | 11 | `reports/FINAL.md` and the pull request | not started | |
 
 ## Next
 
-Phase 8: geo-audit round-0 on the current 39 pages, geo-rewrite, re-audit, max 4 rounds. Then 9, 10, 11.
+Phase 10: outreach-assets from reports/*/before.json and after.json (before-ref origin/main). Then 11 (FINAL.md; the owner publishes the branch and opens the PR — see Blocked).
+
+Open flag from phase 8: direct-answer intros leave out the licence number (geo-rewrite build checklist asks for it) to keep the booking button above the 390px fold; the licence stays in every footer.
 
 Baselines (reports/*/before.json): design 7/11, SEO 7/16, GEO 1/7 (avg page 29%).
 

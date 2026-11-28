@@ -1,5 +1,5 @@
 {
-  "label": "round-1",
+  "label": "regression-1",
   "date": "2026-11-28",
   "root": ".",
   "siteUrl": null,
@@ -7,10 +7,10 @@
   "pages": [
     {
       "path": "areas/carson.html",
-      "passPct": 82,
-      "passed": 9,
-      "applicable": 11,
-      "htmlBytes": 19355,
+      "passPct": 83,
+      "passed": 10,
+      "applicable": 12,
+      "htmlBytes": 23013,
       "assetBytes": 476847,
       "items": [
         {
@@ -54,7 +54,7 @@
         {
           "id": 7,
           "name": "Plumber schema valid and matching the NAP",
-          "status": "na",
+          "status": "pass",
           "flags": []
         },
         {
@@ -99,10 +99,10 @@
     },
     {
       "path": "areas/el-segundo.html",
-      "passPct": 82,
-      "passed": 9,
-      "applicable": 11,
-      "htmlBytes": 19261,
+      "passPct": 83,
+      "passed": 10,
+      "applicable": 12,
+      "htmlBytes": 22722,
       "assetBytes": 476847,
       "items": [
         {
@@ -146,7 +146,7 @@
         {
           "id": 7,
           "name": "Plumber schema valid and matching the NAP",
-          "status": "na",
+          "status": "pass",
           "flags": []
         },
         {
@@ -191,10 +191,10 @@
     },
     {
       "path": "areas/gardena.html",
-      "passPct": 82,
-      "passed": 9,
-      "applicable": 11,
-      "htmlBytes": 19072,
+      "passPct": 83,
+      "passed": 10,
+      "applicable": 12,
+      "htmlBytes": 22656,
       "assetBytes": 476847,
       "items": [
         {
@@ -238,7 +238,7 @@
         {
           "id": 7,
           "name": "Plumber schema valid and matching the NAP",
-          "status": "na",
+          "status": "pass",
           "flags": []
         },
         {
@@ -283,10 +283,10 @@
     },
     {
       "path": "areas/harbor-city.html",
-      "passPct": 82,
-      "passed": 9,
-      "applicable": 11,
-      "htmlBytes": 19423,
+      "passPct": 83,
+      "passed": 10,
+      "applicable": 12,
+      "htmlBytes": 22864,
       "assetBytes": 476847,
       "items": [
         {
@@ -330,7 +330,7 @@
         {
           "id": 7,
           "name": "Plumber schema valid and matching the NAP",
-          "status": "na",
+          "status": "pass",
           "flags": []
         },
         {
@@ -375,10 +375,10 @@
     },
     {
       "path": "areas/hawthorne.html",
-      "passPct": 82,
-      "passed": 9,
-      "applicable": 11,
-      "htmlBytes": 19033,
+      "passPct": 83,
+      "passed": 10,
+      "applicable": 12,
+      "htmlBytes": 22138,
       "assetBytes": 476847,
       "items": [
         {
@@ -422,7 +422,7 @@
         {
           "id": 7,
           "name": "Plumber schema valid and matching the NAP",
-          "status": "na",
+          "status": "pass",
           "flags": []
         },
         {
@@ -467,10 +467,10 @@
     },
     {
       "path": "areas/hermosa-beach.html",
-      "passPct": 82,
-      "passed": 9,
-      "applicable": 11,
-      "htmlBytes": 19321,
+      "passPct": 83,
+      "passed": 10,
+      "applicable": 12,
+      "htmlBytes": 22940,
       "assetBytes": 476847,
       "items": [
         {
@@ -514,7 +514,7 @@
         {
           "id": 7,
           "name": "Plumber schema valid and matching the NAP",
-          "status": "na",
+          "status": "pass",
           "flags": []
         },
         {
@@ -562,7 +562,7 @@
       "passPct": 80,
       "passed": 8,
       "applicable": 10,
-      "htmlBytes": 17686,
+      "htmlBytes": 17787,
       "assetBytes": 476847,
       "items": [
         {
@@ -651,10 +651,10 @@
     },
     {
       "path": "areas/inglewood.html",
-      "passPct": 82,
-      "passed": 9,
-      "applicable": 11,
-      "htmlBytes": 19010,
+      "passPct": 83,
+      "passed": 10,
+      "applicable": 12,
+      "htmlBytes": 22375,
       "assetBytes": 476847,
       "items": [
         {
@@ -698,7 +698,7 @@
         {
           "id": 7,
           "name": "Plumber schema valid and matching the NAP",
-          "status": "na",
+          "status": "pass",
           "flags": []
         },
         {
@@ -743,10 +743,10 @@
     },
     {
       "path": "areas/lawndale.html",
-      "passPct": 82,
-      "passed": 9,
-      "applicable": 11,
-      "htmlBytes": 19263,
+      "passPct": 83,
+      "passed": 10,
+      "applicable": 12,
+      "htmlBytes": 22691,
       "assetBytes": 476847,
       "items": [
         {
@@ -790,7 +790,7 @@
         {
           "id": 7,
           "name": "Plumber schema valid and matching the NAP",
-          "status": "na",
+          "status": "pass",
           "flags": []
         },
         {
@@ -835,10 +835,10 @@
     },
     {
       "path": "areas/lomita.html",
-      "passPct": 82,
-      "passed": 9,
-      "applicable": 11,
-      "htmlBytes": 19199,
+      "passPct": 83,
+      "passed": 10,
+      "applicable": 12,
+      "htmlBytes": 22449,
       "assetBytes": 476847,
       "items": [
         {
@@ -882,7 +882,7 @@
         {
           "id": 7,
           "name": "Plumber schema valid and matching the NAP",
-          "status": "na",
+          "status": "pass",
           "flags": []
         },
         {
@@ -927,10 +927,10 @@
     },
     {
       "path": "areas/manhattan-beach.html",
-      "passPct": 82,
-      "passed": 9,
-      "applicable": 11,
-      "htmlBytes": 19341,
+      "passPct": 83,
+      "passed": 10,
+      "applicable": 12,
+      "htmlBytes": 22643,
       "assetBytes": 476847,
       "items": [
         {
@@ -974,7 +974,7 @@
         {
           "id": 7,
           "name": "Plumber schema valid and matching the NAP",
-          "status": "na",
+          "status": "pass",
           "flags": []
         },
         {
@@ -1019,10 +1019,10 @@
     },
     {
       "path": "areas/marina-del-rey.html",
-      "passPct": 82,
-      "passed": 9,
-      "applicable": 11,
-      "htmlBytes": 19374,
+      "passPct": 83,
+      "passed": 10,
+      "applicable": 12,
+      "htmlBytes": 22776,
       "assetBytes": 476847,
       "items": [
         {
@@ -1066,7 +1066,7 @@
         {
           "id": 7,
           "name": "Plumber schema valid and matching the NAP",
-          "status": "na",
+          "status": "pass",
           "flags": []
         },
         {
@@ -1111,10 +1111,10 @@
     },
     {
       "path": "areas/palos-verdes.html",
-      "passPct": 82,
-      "passed": 9,
-      "applicable": 11,
-      "htmlBytes": 19344,
+      "passPct": 83,
+      "passed": 10,
+      "applicable": 12,
+      "htmlBytes": 22625,
       "assetBytes": 476847,
       "items": [
         {
@@ -1158,7 +1158,7 @@
         {
           "id": 7,
           "name": "Plumber schema valid and matching the NAP",
-          "status": "na",
+          "status": "pass",
           "flags": []
         },
         {
@@ -1203,10 +1203,10 @@
     },
     {
       "path": "areas/playa-del-rey.html",
-      "passPct": 82,
-      "passed": 9,
-      "applicable": 11,
-      "htmlBytes": 19181,
+      "passPct": 83,
+      "passed": 10,
+      "applicable": 12,
+      "htmlBytes": 22672,
       "assetBytes": 476847,
       "items": [
         {
@@ -1250,7 +1250,7 @@
         {
           "id": 7,
           "name": "Plumber schema valid and matching the NAP",
-          "status": "na",
+          "status": "pass",
           "flags": []
         },
         {
@@ -1295,10 +1295,10 @@
     },
     {
       "path": "areas/redondo-beach.html",
-      "passPct": 82,
-      "passed": 9,
-      "applicable": 11,
-      "htmlBytes": 19337,
+      "passPct": 83,
+      "passed": 10,
+      "applicable": 12,
+      "htmlBytes": 22681,
       "assetBytes": 476847,
       "items": [
         {
@@ -1342,7 +1342,7 @@
         {
           "id": 7,
           "name": "Plumber schema valid and matching the NAP",
-          "status": "na",
+          "status": "pass",
           "flags": []
         },
         {
@@ -1387,10 +1387,10 @@
     },
     {
       "path": "areas/torrance.html",
-      "passPct": 82,
-      "passed": 9,
-      "applicable": 11,
-      "htmlBytes": 19280,
+      "passPct": 83,
+      "passed": 10,
+      "applicable": 12,
+      "htmlBytes": 22875,
       "assetBytes": 476847,
       "items": [
         {
@@ -1434,7 +1434,7 @@
         {
           "id": 7,
           "name": "Plumber schema valid and matching the NAP",
-          "status": "na",
+          "status": "pass",
           "flags": []
         },
         {
@@ -1479,10 +1479,10 @@
     },
     {
       "path": "areas/westchester.html",
-      "passPct": 82,
-      "passed": 9,
-      "applicable": 11,
-      "htmlBytes": 19316,
+      "passPct": 83,
+      "passed": 10,
+      "applicable": 12,
+      "htmlBytes": 22696,
       "assetBytes": 476847,
       "items": [
         {
@@ -1526,7 +1526,7 @@
         {
           "id": 7,
           "name": "Plumber schema valid and matching the NAP",
-          "status": "na",
+          "status": "pass",
           "flags": []
         },
         {
@@ -1574,7 +1574,7 @@
       "passPct": 82,
       "passed": 9,
       "applicable": 11,
-      "htmlBytes": 61127,
+      "htmlBytes": 61367,
       "assetBytes": 476847,
       "items": [
         {
@@ -1666,7 +1666,7 @@
       "passPct": 85,
       "passed": 11,
       "applicable": 13,
-      "htmlBytes": 21838,
+      "htmlBytes": 25418,
       "assetBytes": 476847,
       "items": [
         {
@@ -1758,7 +1758,7 @@
       "passPct": 85,
       "passed": 11,
       "applicable": 13,
-      "htmlBytes": 22083,
+      "htmlBytes": 25554,
       "assetBytes": 476847,
       "items": [
         {
@@ -1850,7 +1850,7 @@
       "passPct": 85,
       "passed": 11,
       "applicable": 13,
-      "htmlBytes": 21901,
+      "htmlBytes": 25432,
       "assetBytes": 476847,
       "items": [
         {
@@ -1942,7 +1942,7 @@
       "passPct": 85,
       "passed": 11,
       "applicable": 13,
-      "htmlBytes": 21709,
+      "htmlBytes": 25368,
       "assetBytes": 476847,
       "items": [
         {
@@ -2034,7 +2034,7 @@
       "passPct": 85,
       "passed": 11,
       "applicable": 13,
-      "htmlBytes": 21575,
+      "htmlBytes": 25207,
       "assetBytes": 476847,
       "items": [
         {
@@ -2126,7 +2126,7 @@
       "passPct": 85,
       "passed": 11,
       "applicable": 13,
-      "htmlBytes": 21703,
+      "htmlBytes": 25282,
       "assetBytes": 476847,
       "items": [
         {
@@ -2218,7 +2218,7 @@
       "passPct": 85,
       "passed": 11,
       "applicable": 13,
-      "htmlBytes": 21965,
+      "htmlBytes": 25377,
       "assetBytes": 476847,
       "items": [
         {
@@ -2310,7 +2310,7 @@
       "passPct": 85,
       "passed": 11,
       "applicable": 13,
-      "htmlBytes": 21630,
+      "htmlBytes": 25022,
       "assetBytes": 476847,
       "items": [
         {
@@ -2402,7 +2402,7 @@
       "passPct": 85,
       "passed": 11,
       "applicable": 13,
-      "htmlBytes": 21731,
+      "htmlBytes": 25244,
       "assetBytes": 476847,
       "items": [
         {
@@ -2494,7 +2494,7 @@
       "passPct": 80,
       "passed": 8,
       "applicable": 10,
-      "htmlBytes": 20078,
+      "htmlBytes": 20225,
       "assetBytes": 476847,
       "items": [
         {
@@ -2586,7 +2586,7 @@
       "passPct": 85,
       "passed": 11,
       "applicable": 13,
-      "htmlBytes": 21448,
+      "htmlBytes": 25003,
       "assetBytes": 476847,
       "items": [
         {
@@ -2678,7 +2678,7 @@
       "passPct": 85,
       "passed": 11,
       "applicable": 13,
-      "htmlBytes": 21666,
+      "htmlBytes": 25237,
       "assetBytes": 476847,
       "items": [
         {
@@ -2770,7 +2770,7 @@
       "passPct": 85,
       "passed": 11,
       "applicable": 13,
-      "htmlBytes": 22245,
+      "htmlBytes": 25720,
       "assetBytes": 476847,
       "items": [
         {
@@ -2862,7 +2862,7 @@
       "passPct": 85,
       "passed": 11,
       "applicable": 13,
-      "htmlBytes": 21812,
+      "htmlBytes": 25509,
       "assetBytes": 476847,
       "items": [
         {
@@ -2954,7 +2954,7 @@
       "passPct": 85,
       "passed": 11,
       "applicable": 13,
-      "htmlBytes": 21749,
+      "htmlBytes": 25185,
       "assetBytes": 476847,
       "items": [
         {
@@ -3046,7 +3046,7 @@
       "passPct": 85,
       "passed": 11,
       "applicable": 13,
-      "htmlBytes": 21955,
+      "htmlBytes": 25538,
       "assetBytes": 476847,
       "items": [
         {
@@ -3138,7 +3138,7 @@
       "passPct": 85,
       "passed": 11,
       "applicable": 13,
-      "htmlBytes": 21983,
+      "htmlBytes": 25341,
       "assetBytes": 476847,
       "items": [
         {
@@ -3230,7 +3230,7 @@
       "passPct": 85,
       "passed": 11,
       "applicable": 13,
-      "htmlBytes": 21585,
+      "htmlBytes": 25220,
       "assetBytes": 476847,
       "items": [
         {
@@ -3322,7 +3322,7 @@
       "passPct": 85,
       "passed": 11,
       "applicable": 13,
-      "htmlBytes": 21683,
+      "htmlBytes": 27735,
       "assetBytes": 476847,
       "items": [
         {
@@ -3414,7 +3414,7 @@
       "passPct": 85,
       "passed": 11,
       "applicable": 13,
-      "htmlBytes": 21778,
+      "htmlBytes": 25253,
       "assetBytes": 476847,
       "items": [
         {
@@ -3506,7 +3506,7 @@
       "passPct": 85,
       "passed": 11,
       "applicable": 13,
-      "htmlBytes": 21679,
+      "htmlBytes": 25186,
       "assetBytes": 476847,
       "items": [
         {
@@ -3724,7 +3724,7 @@
       "id": 7,
       "name": "Plumber schema valid and matching the NAP",
       "status": "pass",
-      "pagesApplicable": 21,
+      "pagesApplicable": 37,
       "pagesFailed": 0,
       "failedPages": [],
       "siteLevelFail": false
@@ -3856,7 +3856,7 @@
     "itemsPassed": 12,
     "score": "12/16",
     "pagesAudited": 39,
-    "averagePagePassPct": 83,
+    "averagePagePassPct": 84,
     "budget": {
       "htmlBytes": 102400,
       "assetBytes": 1572864
@@ -3872,15 +3872,15 @@
       },
       {
         "file": "index.html",
-        "bytes": 61127
+        "bytes": 61367
+      },
+      {
+        "file": "services/water-heaters.html",
+        "bytes": 27735
       },
       {
         "file": "assets/chat.js",
         "bytes": 27049
-      },
-      {
-        "file": "services/sewer-line-repair.html",
-        "bytes": 22245
       }
     ]
   }

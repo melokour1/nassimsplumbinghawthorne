@@ -1,11 +1,11 @@
-# SEO audit — round-1
+# SEO audit — regression-1
 
 - Date: 2026-11-28
 - Root: `.`
 - SITE_URL: unknown (tools/build-services.cjs)
 - Public pages audited: 39
 - **Score: 12/16 items pass** (an item passes only if it passes on every page it applies to)
-- Average page pass rate: 83%
+- Average page pass rate: 84%
 
 ## Checklist
 
@@ -17,7 +17,7 @@
 | 4 | H2–H6 in order | PASS | 0 of 39 |
 | 5 | Alt text on every image | PASS | 0 of 39 |
 | 6 | Canonical tag | FAIL | 39 of 39 |
-| 7 | Plumber schema valid and matching the NAP | PASS | 0 of 21 |
+| 7 | Plumber schema valid and matching the NAP | PASS | 0 of 37 |
 | 8 | Service schema on each service page | PASS | 0 of 20 |
 | 9 | robots.txt correct | FAIL | site-level |
 | 10 | sitemap.xml lists every public page | FAIL | site-level |
@@ -42,45 +42,45 @@
 
 | Page | Pass rate | Failed items | HTML | Local assets |
 | --- | --- | --- | --- | --- |
-| `areas/carson.html` | 82% (9/11) | 6, 15 | 18.9 KB | 465.7 KB |
-| `areas/el-segundo.html` | 82% (9/11) | 6, 15 | 18.8 KB | 465.7 KB |
-| `areas/gardena.html` | 82% (9/11) | 6, 15 | 18.6 KB | 465.7 KB |
-| `areas/harbor-city.html` | 82% (9/11) | 6, 15 | 19.0 KB | 465.7 KB |
-| `areas/hawthorne.html` | 82% (9/11) | 6, 15 | 18.6 KB | 465.7 KB |
-| `areas/hermosa-beach.html` | 82% (9/11) | 6, 15 | 18.9 KB | 465.7 KB |
-| `areas/index.html` | 80% (8/10) | 6, 15 | 17.3 KB | 465.7 KB |
-| `areas/inglewood.html` | 82% (9/11) | 6, 15 | 18.6 KB | 465.7 KB |
-| `areas/lawndale.html` | 82% (9/11) | 6, 15 | 18.8 KB | 465.7 KB |
-| `areas/lomita.html` | 82% (9/11) | 6, 15 | 18.7 KB | 465.7 KB |
-| `areas/manhattan-beach.html` | 82% (9/11) | 6, 15 | 18.9 KB | 465.7 KB |
-| `areas/marina-del-rey.html` | 82% (9/11) | 6, 15 | 18.9 KB | 465.7 KB |
-| `areas/palos-verdes.html` | 82% (9/11) | 6, 15 | 18.9 KB | 465.7 KB |
-| `areas/playa-del-rey.html` | 82% (9/11) | 6, 15 | 18.7 KB | 465.7 KB |
-| `areas/redondo-beach.html` | 82% (9/11) | 6, 15 | 18.9 KB | 465.7 KB |
-| `areas/torrance.html` | 82% (9/11) | 6, 15 | 18.8 KB | 465.7 KB |
-| `areas/westchester.html` | 82% (9/11) | 6, 15 | 18.9 KB | 465.7 KB |
-| `index.html` | 82% (9/11) | 6, 15 | 59.7 KB | 465.7 KB |
-| `services/backflow-prevention.html` | 85% (11/13) | 6, 15 | 21.3 KB | 465.7 KB |
-| `services/bathroom-kitchen-remodeling.html` | 85% (11/13) | 6, 15 | 21.6 KB | 465.7 KB |
-| `services/boiler-repair.html` | 85% (11/13) | 6, 15 | 21.4 KB | 465.7 KB |
-| `services/commercial-plumbing.html` | 85% (11/13) | 6, 15 | 21.2 KB | 465.7 KB |
-| `services/drain-cleaning.html` | 85% (11/13) | 6, 15 | 21.1 KB | 465.7 KB |
-| `services/emergency-plumbing.html` | 85% (11/13) | 6, 15 | 21.2 KB | 465.7 KB |
-| `services/garbage-disposal.html` | 85% (11/13) | 6, 15 | 21.5 KB | 465.7 KB |
-| `services/gas-line-repair.html` | 85% (11/13) | 6, 15 | 21.1 KB | 465.7 KB |
-| `services/hydro-jetting.html` | 85% (11/13) | 6, 15 | 21.2 KB | 465.7 KB |
-| `services/index.html` | 80% (8/10) | 6, 15 | 19.6 KB | 465.7 KB |
-| `services/repiping.html` | 85% (11/13) | 6, 15 | 20.9 KB | 465.7 KB |
-| `services/service-agreements.html` | 85% (11/13) | 6, 15 | 21.2 KB | 465.7 KB |
-| `services/sewer-line-repair.html` | 85% (11/13) | 6, 15 | 21.7 KB | 465.7 KB |
-| `services/shower-installation.html` | 85% (11/13) | 6, 15 | 21.3 KB | 465.7 KB |
-| `services/slab-leak-repair.html` | 85% (11/13) | 6, 15 | 21.2 KB | 465.7 KB |
-| `services/tankless-water-heaters.html` | 85% (11/13) | 6, 15 | 21.4 KB | 465.7 KB |
-| `services/toilet-repair.html` | 85% (11/13) | 6, 15 | 21.5 KB | 465.7 KB |
-| `services/water-filtration.html` | 85% (11/13) | 6, 15 | 21.1 KB | 465.7 KB |
-| `services/water-heaters.html` | 85% (11/13) | 6, 15 | 21.2 KB | 465.7 KB |
-| `services/water-leak-detection.html` | 85% (11/13) | 6, 15 | 21.3 KB | 465.7 KB |
-| `services/water-softeners.html` | 85% (11/13) | 6, 15 | 21.2 KB | 465.7 KB |
+| `areas/carson.html` | 83% (10/12) | 6, 15 | 22.5 KB | 465.7 KB |
+| `areas/el-segundo.html` | 83% (10/12) | 6, 15 | 22.2 KB | 465.7 KB |
+| `areas/gardena.html` | 83% (10/12) | 6, 15 | 22.1 KB | 465.7 KB |
+| `areas/harbor-city.html` | 83% (10/12) | 6, 15 | 22.3 KB | 465.7 KB |
+| `areas/hawthorne.html` | 83% (10/12) | 6, 15 | 21.6 KB | 465.7 KB |
+| `areas/hermosa-beach.html` | 83% (10/12) | 6, 15 | 22.4 KB | 465.7 KB |
+| `areas/index.html` | 80% (8/10) | 6, 15 | 17.4 KB | 465.7 KB |
+| `areas/inglewood.html` | 83% (10/12) | 6, 15 | 21.9 KB | 465.7 KB |
+| `areas/lawndale.html` | 83% (10/12) | 6, 15 | 22.2 KB | 465.7 KB |
+| `areas/lomita.html` | 83% (10/12) | 6, 15 | 21.9 KB | 465.7 KB |
+| `areas/manhattan-beach.html` | 83% (10/12) | 6, 15 | 22.1 KB | 465.7 KB |
+| `areas/marina-del-rey.html` | 83% (10/12) | 6, 15 | 22.2 KB | 465.7 KB |
+| `areas/palos-verdes.html` | 83% (10/12) | 6, 15 | 22.1 KB | 465.7 KB |
+| `areas/playa-del-rey.html` | 83% (10/12) | 6, 15 | 22.1 KB | 465.7 KB |
+| `areas/redondo-beach.html` | 83% (10/12) | 6, 15 | 22.1 KB | 465.7 KB |
+| `areas/torrance.html` | 83% (10/12) | 6, 15 | 22.3 KB | 465.7 KB |
+| `areas/westchester.html` | 83% (10/12) | 6, 15 | 22.2 KB | 465.7 KB |
+| `index.html` | 82% (9/11) | 6, 15 | 59.9 KB | 465.7 KB |
+| `services/backflow-prevention.html` | 85% (11/13) | 6, 15 | 24.8 KB | 465.7 KB |
+| `services/bathroom-kitchen-remodeling.html` | 85% (11/13) | 6, 15 | 25.0 KB | 465.7 KB |
+| `services/boiler-repair.html` | 85% (11/13) | 6, 15 | 24.8 KB | 465.7 KB |
+| `services/commercial-plumbing.html` | 85% (11/13) | 6, 15 | 24.8 KB | 465.7 KB |
+| `services/drain-cleaning.html` | 85% (11/13) | 6, 15 | 24.6 KB | 465.7 KB |
+| `services/emergency-plumbing.html` | 85% (11/13) | 6, 15 | 24.7 KB | 465.7 KB |
+| `services/garbage-disposal.html` | 85% (11/13) | 6, 15 | 24.8 KB | 465.7 KB |
+| `services/gas-line-repair.html` | 85% (11/13) | 6, 15 | 24.4 KB | 465.7 KB |
+| `services/hydro-jetting.html` | 85% (11/13) | 6, 15 | 24.7 KB | 465.7 KB |
+| `services/index.html` | 80% (8/10) | 6, 15 | 19.8 KB | 465.7 KB |
+| `services/repiping.html` | 85% (11/13) | 6, 15 | 24.4 KB | 465.7 KB |
+| `services/service-agreements.html` | 85% (11/13) | 6, 15 | 24.6 KB | 465.7 KB |
+| `services/sewer-line-repair.html` | 85% (11/13) | 6, 15 | 25.1 KB | 465.7 KB |
+| `services/shower-installation.html` | 85% (11/13) | 6, 15 | 24.9 KB | 465.7 KB |
+| `services/slab-leak-repair.html` | 85% (11/13) | 6, 15 | 24.6 KB | 465.7 KB |
+| `services/tankless-water-heaters.html` | 85% (11/13) | 6, 15 | 24.9 KB | 465.7 KB |
+| `services/toilet-repair.html` | 85% (11/13) | 6, 15 | 24.7 KB | 465.7 KB |
+| `services/water-filtration.html` | 85% (11/13) | 6, 15 | 24.6 KB | 465.7 KB |
+| `services/water-heaters.html` | 85% (11/13) | 6, 15 | 27.1 KB | 465.7 KB |
+| `services/water-leak-detection.html` | 85% (11/13) | 6, 15 | 24.7 KB | 465.7 KB |
+| `services/water-softeners.html` | 85% (11/13) | 6, 15 | 24.6 KB | 465.7 KB |
 
 ## Flags by page
 
@@ -287,6 +287,6 @@ Budget: HTML ≤ 100.0 KB per page; local assets referenced by a page ≤ 1536.0
 | --- | --- |
 | `assets/logo.png` | 306.3 KB |
 | `assets/mark.png` | 81.7 KB |
-| `index.html` | 59.7 KB |
+| `index.html` | 59.9 KB |
+| `services/water-heaters.html` | 27.1 KB |
 | `assets/chat.js` | 26.4 KB |
-| `services/sewer-line-repair.html` | 21.7 KB |
