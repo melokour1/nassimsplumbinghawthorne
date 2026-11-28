@@ -8,7 +8,7 @@ Branch: `agent-skills`. Last updated: 2026-11-28, end of phases 4 and 7.
 | 2 | Write `brief/design-brief.md` | done | See "Phase 2 result" below |
 | 3 | Build all nine skills | done | commit 536346f |
 | 4 | Test every skill (3 prompts each; good/bad fixtures) | done | All nine pass; see reports/skill-tests/ |
-| 5 | Design: design-audit, site-update, re-audit | not started | |
+| 5 | Design: design-audit, site-update, re-audit | done | before 7/11 → round 1 11/11 (39 pages); commit 34e252f |
 | 6 | SEO: seo-audit, seo-apply-fixes, re-audit | not started | |
 | 7 | Citations: citations-write, citations-check, finals | done (run early; independent of the site) | 20 drafts, all 10/10 in round 1; finals in citations/final/ |
 | 8 | GEO: geo-audit, geo-rewrite, re-audit | not started | |
@@ -18,9 +18,9 @@ Branch: `agent-skills`. Last updated: 2026-11-28, end of phases 4 and 7.
 
 ## Next
 
-Phase 5: design-audit on the current site (label `before`), site-update, re-audit, max 4 rounds. Then 6, 8, 9, 10, 11 (7 is done).
+Phase 6: seo-audit (before.json exists), seo-apply-fixes, re-audit, max 4 rounds. Then 8, 9, 10, 11.
 
-Baselines seen in skill trials (not yet saved as reports): design 7/11, SEO 7/16, GEO 1/7.
+Baselines (reports/*/before.json): design 7/11, SEO 7/16, GEO 1/7 (avg page 29%).
 
 ## Phase 1 result
 
