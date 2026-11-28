@@ -1,0 +1,2500 @@
+{
+  "label": "round-1",
+  "date": "2026-11-28",
+  "root": ".",
+  "pages": [
+    {
+      "path": "areas/carson.html",
+      "type": "city",
+      "score": 100,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "pass",
+          "flags": [],
+          "borderline": "3 question(s) pass on customer phrasing without a topic word"
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "pass",
+          "flags": [],
+          "detail": "\"Last updated November 28, 2026\" (2026-11-28), in a <time datetime> element"
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Nassim's Plumbing LLC is a licensed plumber in Hawthorne, CA whose South Bay service area includes Carson.",
+          "This page explains backflow prevention."
+        ],
+        "firstTwoSentencesWords": 22,
+        "faqQuestions": [
+          "Which properties need a backflow prevention assembly?",
+          "What is the difference between a reduced pressure assembly and a double check valve?",
+          "Why is water discharging from my backflow preventer?"
+        ]
+      }
+    },
+    {
+      "path": "areas/el-segundo.html",
+      "type": "city",
+      "score": 100,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "pass",
+          "flags": [],
+          "borderline": "3 question(s) pass on customer phrasing without a topic word"
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "pass",
+          "flags": [],
+          "detail": "\"Last updated November 28, 2026\" (2026-11-28), in a <time datetime> element"
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "El Segundo is one of the South Bay cities served by Nassim's Plumbing LLC, a licensed plumber from Hawthorne, CA.",
+          "This page explains sewer line problems."
+        ],
+        "firstTwoSentencesWords": 26,
+        "faqQuestions": [
+          "Is a sewer inspection worth doing before buying a property?",
+          "Why does sewage come up in the shower when the washing machine drains?",
+          "What can be done to prevent sewer line backups?"
+        ]
+      }
+    },
+    {
+      "path": "areas/gardena.html",
+      "type": "city",
+      "score": 100,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "pass",
+          "flags": [],
+          "borderline": "3 question(s) pass on customer phrasing without a topic word"
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "pass",
+          "flags": [],
+          "detail": "\"Last updated November 28, 2026\" (2026-11-28), in a <time datetime> element"
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Nassim's Plumbing LLC, a licensed plumber based in Hawthorne, CA, serves Gardena as part of the South Bay.",
+          "This page explains hydro jetting."
+        ],
+        "firstTwoSentencesWords": 23,
+        "faqQuestions": [
+          "How can I tell if my kitchen line needs more than a standard drain cleaning?",
+          "Does a building need to be empty during hydro jetting?",
+          "What keeps a drain line clear after it has been jetted?"
+        ]
+      }
+    },
+    {
+      "path": "areas/harbor-city.html",
+      "type": "city",
+      "score": 100,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "pass",
+          "flags": [],
+          "borderline": "3 question(s) pass on customer phrasing without a topic word"
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "pass",
+          "flags": [],
+          "detail": "\"Last updated November 28, 2026\" (2026-11-28), in a <time datetime> element"
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Nassim's Plumbing LLC is a licensed plumber from Hawthorne, CA, and Harbor City is one of the South Bay areas it serves.",
+          "This page explains shower valves."
+        ],
+        "firstTwoSentencesWords": 27,
+        "faqQuestions": [
+          "Why is the water pressure low at my shower head only?",
+          "Can I change my shower trim without replacing the valve?",
+          "What is an anti-scald shower valve?"
+        ]
+      }
+    },
+    {
+      "path": "areas/hawthorne.html",
+      "type": "city",
+      "score": 100,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "pass",
+          "flags": [],
+          "borderline": "2 question(s) pass on customer phrasing without a topic word"
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "pass",
+          "flags": [],
+          "detail": "\"Last updated November 28, 2026\" (2026-11-28), in a <time datetime> element"
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Nassim's Plumbing LLC is a licensed plumber with its shop at 4249 W 138th St #B, Hawthorne, CA 90250.",
+          "This page explains slab leaks."
+        ],
+        "firstTwoSentencesWords": 24,
+        "faqQuestions": [
+          "Can a slab leak damage the foundation?",
+          "Is a slab leak on the hot or the cold line?",
+          "Where is the shop for Nassim's Plumbing LLC?"
+        ]
+      }
+    },
+    {
+      "path": "areas/hermosa-beach.html",
+      "type": "city",
+      "score": 100,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "pass",
+          "flags": [],
+          "borderline": "3 question(s) pass on customer phrasing without a topic word"
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "pass",
+          "flags": [],
+          "detail": "\"Last updated November 28, 2026\" (2026-11-28), in a <time datetime> element"
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Hermosa Beach is within the area Nassim's Plumbing LLC covers as a licensed plumber with a shop in Hawthorne, CA.",
+          "This page explains tankless water heaters."
+        ],
+        "firstTwoSentencesWords": 26,
+        "faqQuestions": [
+          "What is the difference between a condensing and a non-condensing tankless heater?",
+          "Can a tankless water heater be installed outdoors?",
+          "Does a tankless water heater need a recirculation pump?"
+        ]
+      }
+    },
+    {
+      "path": "areas/index.html",
+      "type": "areas-index",
+      "score": 100,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "n/a",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "n/a",
+          "flags": []
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "pass",
+          "flags": [],
+          "detail": "\"Last updated November 28, 2026\" (2026-11-28), in a <time datetime> element"
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Nassim’s Plumbing LLC works across the South Bay, Los Angeles County, from a shop at 4249 W 138th St #B, Hawthorne, CA 90250.",
+          "Pick your area below."
+        ],
+        "firstTwoSentencesWords": 27,
+        "faqQuestions": []
+      }
+    },
+    {
+      "path": "areas/inglewood.html",
+      "type": "city",
+      "score": 100,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "pass",
+          "flags": [],
+          "borderline": "2 question(s) pass on customer phrasing without a topic word"
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "pass",
+          "flags": [],
+          "detail": "\"Last updated November 28, 2026\" (2026-11-28), in a <time datetime> element"
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Inglewood is in the South Bay area served by Nassim's Plumbing LLC, a licensed plumber with its shop in Hawthorne, CA.",
+          "This page explains why drains clog."
+        ],
+        "firstTwoSentencesWords": 27,
+        "faqQuestions": [
+          "Why does my drain smell even when it is not clogged?",
+          "What is a cleanout, and why does a plumber need one?",
+          "Can tree roots block a drain line?"
+        ]
+      }
+    },
+    {
+      "path": "areas/lawndale.html",
+      "type": "city",
+      "score": 100,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "pass",
+          "flags": [],
+          "borderline": "3 question(s) pass on customer phrasing without a topic word"
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "pass",
+          "flags": [],
+          "detail": "\"Last updated November 28, 2026\" (2026-11-28), in a <time datetime> element"
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Lawndale is one of the South Bay cities covered by Nassim's Plumbing LLC, a licensed plumber in Hawthorne, CA.",
+          "This page explains how hidden leaks are found."
+        ],
+        "firstTwoSentencesWords": 27,
+        "faqQuestions": [
+          "Why is my water bill suddenly higher?",
+          "What should I do after a hidden leak is found?",
+          "Can an irrigation system leak without showing?"
+        ]
+      }
+    },
+    {
+      "path": "areas/lomita.html",
+      "type": "city",
+      "score": 100,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "pass",
+          "flags": [],
+          "borderline": "3 question(s) pass on customer phrasing without a topic word"
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "pass",
+          "flags": [],
+          "detail": "\"Last updated November 28, 2026\" (2026-11-28), in a <time datetime> element"
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Lomita falls within the South Bay service area of Nassim's Plumbing LLC, a licensed plumber in Hawthorne, CA.",
+          "This page explains common toilet problems."
+        ],
+        "firstTwoSentencesWords": 24,
+        "faqQuestions": [
+          "What should I do if a toilet is about to overflow?",
+          "Why does my toilet gurgle when another drain runs?",
+          "Can a toilet leak without water on the floor?"
+        ]
+      }
+    },
+    {
+      "path": "areas/manhattan-beach.html",
+      "type": "city",
+      "score": 100,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "pass",
+          "flags": [],
+          "borderline": "3 question(s) pass on customer phrasing without a topic word"
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "pass",
+          "flags": [],
+          "detail": "\"Last updated November 28, 2026\" (2026-11-28), in a <time datetime> element"
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Manhattan Beach is part of the South Bay service area of Nassim's Plumbing LLC, a licensed plumber operating from Hawthorne, CA.",
+          "This page explains repiping."
+        ],
+        "firstTwoSentencesWords": 25,
+        "faqQuestions": [
+          "Are walls opened during a whole-house repipe?",
+          "Is a partial repipe ever enough?",
+          "Do repipes need a permit and inspection?"
+        ]
+      }
+    },
+    {
+      "path": "areas/marina-del-rey.html",
+      "type": "city",
+      "score": 100,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "pass",
+          "flags": [],
+          "detail": "\"Last updated November 28, 2026\" (2026-11-28), in a <time datetime> element"
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Nassim's Plumbing LLC, a licensed plumber with its shop in Hawthorne, CA, lists Marina del Rey among the areas it serves.",
+          "This page explains remodel plumbing."
+        ],
+        "firstTwoSentencesWords": 26,
+        "faqQuestions": [
+          "When should a plumber be involved in a remodel?",
+          "What plumbing should be replaced while the walls are open?",
+          "Who buys the fixtures for a remodel, the homeowner or the plumber?"
+        ]
+      }
+    },
+    {
+      "path": "areas/palos-verdes.html",
+      "type": "city",
+      "score": 100,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "pass",
+          "flags": [],
+          "borderline": "3 question(s) pass on customer phrasing without a topic word"
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "pass",
+          "flags": [],
+          "detail": "\"Last updated November 28, 2026\" (2026-11-28), in a <time datetime> element"
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Palos Verdes is included in the South Bay area that Nassim's Plumbing LLC, a licensed plumber in Hawthorne, CA, serves.",
+          "This page explains garbage disposals."
+        ],
+        "firstTwoSentencesWords": 25,
+        "faqQuestions": [
+          "What should never go into a garbage disposal?",
+          "Can a garbage disposal be used with a septic system?",
+          "Why does my garbage disposal smell?"
+        ]
+      }
+    },
+    {
+      "path": "areas/playa-del-rey.html",
+      "type": "city",
+      "score": 100,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "pass",
+          "flags": [],
+          "borderline": "3 question(s) pass on customer phrasing without a topic word"
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "pass",
+          "flags": [],
+          "detail": "\"Last updated November 28, 2026\" (2026-11-28), in a <time datetime> element"
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Playa del Rey is one of the areas served by Nassim's Plumbing LLC, a licensed plumber in Hawthorne, CA.",
+          "This page explains gas line leaks and repairs."
+        ],
+        "firstTwoSentencesWords": 27,
+        "faqQuestions": [
+          "How is a gas line tested for leaks?",
+          "Should I have an automatic gas shut-off valve?",
+          "What are the signs of a corroded gas pipe?"
+        ]
+      }
+    },
+    {
+      "path": "areas/redondo-beach.html",
+      "type": "city",
+      "score": 100,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "pass",
+          "flags": [
+            "Neither mentions the page's topic nor reads as a customer's question: \"Gas or electric: which tank water heater is better?\""
+          ],
+          "borderline": "has 3 or more pairs and fails on question wording only",
+          "overturned": {
+            "scriptStatus": "fail",
+            "by": "auditor",
+            "reason": "\"Gas or electric: which tank water heater is better?\" is a real customer question about the page's topic (tank water heaters, stated in its first two sentences); it was rejected only because it opens with \"Gas or electric:\" instead of a question word. The other two questions already pass."
+          }
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "pass",
+          "flags": [],
+          "detail": "\"Last updated November 28, 2026\" (2026-11-28), in a <time datetime> element"
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Redondo Beach is among the South Bay cities where Nassim's Plumbing LLC, a licensed plumber in Hawthorne, CA, works.",
+          "This page explains tank water heaters."
+        ],
+        "firstTwoSentencesWords": 25,
+        "faqQuestions": [
+          "Why does my hot water smell like rotten eggs?",
+          "Should I flush my water heater?",
+          "Gas or electric: which tank water heater is better?"
+        ]
+      }
+    },
+    {
+      "path": "areas/torrance.html",
+      "type": "city",
+      "score": 100,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "pass",
+          "flags": [],
+          "detail": "\"Last updated November 28, 2026\" (2026-11-28), in a <time datetime> element"
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Nassim's Plumbing LLC is a licensed plumber in Hawthorne, CA, and Torrance is part of its South Bay service area.",
+          "This page explains plumbing emergencies."
+        ],
+        "firstTwoSentencesWords": 25,
+        "faqQuestions": [
+          "What should I keep on hand for a plumbing emergency?",
+          "Should I call a plumber or the water supplier when water is leaking near the meter?",
+          "Can an emergency plumbing repair be temporary?"
+        ]
+      }
+    },
+    {
+      "path": "areas/westchester.html",
+      "type": "city",
+      "score": 100,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "pass",
+          "flags": [],
+          "borderline": "3 question(s) pass on customer phrasing without a topic word"
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "pass",
+          "flags": [],
+          "detail": "\"Last updated November 28, 2026\" (2026-11-28), in a <time datetime> element"
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Nassim's Plumbing LLC is a licensed plumber based in Hawthorne, CA, and Westchester is one of the areas on its service list.",
+          "This page explains boilers and hydronic heating."
+        ],
+        "firstTwoSentencesWords": 29,
+        "faqQuestions": [
+          "How does a hydronic heating system work?",
+          "Why are my radiators or baseboards making banging or gurgling noises?",
+          "Does a boiler need routine service?"
+        ]
+      }
+    },
+    {
+      "path": "index.html",
+      "type": "home",
+      "score": 100,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "n/a",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "n/a",
+          "flags": []
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": [],
+          "detail": "permitted wording not counted (design-audit/scripts/permitted-wording.json): \"24 Hour emergency line\" (home-counter-24-hour-emergency-line)"
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "pass",
+          "flags": [],
+          "detail": "\"Last updated November 28, 2026\" (2026-11-28), in a <time datetime> element"
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Nassim’s Plumbing LLC is a licensed plumber in Hawthorne, CA, repairing leaks, drains, water heaters and pipes across the South Bay.",
+          "Every job starts at the source — the main, the meter, the pressure that everything downstream depends on."
+        ],
+        "firstTwoSentencesWords": 38,
+        "faqQuestions": []
+      }
+    },
+    {
+      "path": "services/backflow-prevention.html",
+      "type": "service",
+      "score": 100,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "pass",
+          "flags": [],
+          "detail": "\"Last updated November 28, 2026\" (2026-11-28), in a <time datetime> element"
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Backflow prevention keeps used water out of the drinking water supply.",
+          "Nassim's Plumbing LLC, a licensed Hawthorne, CA plumber, tests and repairs backflow assemblies."
+        ],
+        "firstTwoSentencesWords": 24,
+        "faqQuestions": [
+          "What is a backflow preventer and why is it required?",
+          "How often does a backflow assembly need testing?",
+          "What happens if a backflow assembly fails its test?"
+        ]
+      }
+    },
+    {
+      "path": "services/bathroom-kitchen-remodeling.html",
+      "type": "service",
+      "score": 100,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "pass",
+          "flags": [],
+          "detail": "\"Last updated November 28, 2026\" (2026-11-28), in a <time datetime> element"
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Bathroom and kitchen remodeling needs new pipes, drains and fixtures.",
+          "Nassim's Plumbing LLC, a licensed Hawthorne, CA plumber, does that work from rough-in to trim."
+        ],
+        "firstTwoSentencesWords": 25,
+        "faqQuestions": [
+          "Can plumbing fixtures be moved during a bathroom or kitchen remodel?",
+          "What is plumbing rough-in in a remodel?",
+          "Does a kitchen remodel need a plumbing permit?"
+        ]
+      }
+    },
+    {
+      "path": "services/boiler-repair.html",
+      "type": "service",
+      "score": 100,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "pass",
+          "flags": [],
+          "detail": "\"Last updated November 28, 2026\" (2026-11-28), in a <time datetime> element"
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Boiler repair and installation covers hydronic heating systems.",
+          "Nassim's Plumbing LLC, a licensed Hawthorne, CA plumber, repairs and replaces boilers and their controls."
+        ],
+        "firstTwoSentencesWords": 23,
+        "faqQuestions": [
+          "Why is one zone of my boiler system cold?",
+          "What does it mean if the boiler pressure gauge is high or keeps dropping?",
+          "Should an old boiler be repaired or replaced?"
+        ]
+      }
+    },
+    {
+      "path": "services/commercial-plumbing.html",
+      "type": "service",
+      "score": 100,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "pass",
+          "flags": [],
+          "detail": "\"Last updated November 28, 2026\" (2026-11-28), in a <time datetime> element"
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Commercial plumbing is plumbing for restaurants, shops and offices.",
+          "Nassim's Plumbing LLC, a licensed Hawthorne, CA plumber, works around business hours."
+        ],
+        "firstTwoSentencesWords": 21,
+        "faqQuestions": [
+          "How is commercial plumbing different from residential plumbing?",
+          "How can a restaurant keep its kitchen drains flowing?",
+          "Does a tenant improvement need permitted plumbing work?"
+        ]
+      }
+    },
+    {
+      "path": "services/drain-cleaning.html",
+      "type": "service",
+      "score": 100,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "pass",
+          "flags": [],
+          "detail": "\"Last updated November 28, 2026\" (2026-11-28), in a <time datetime> element"
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Drain cleaning removes clogs and buildup from kitchen, bath, laundry and main drain lines.",
+          "Nassim's Plumbing LLC, a licensed plumber in Hawthorne, CA, clears blocked drains across the South Bay."
+        ],
+        "firstTwoSentencesWords": 30,
+        "faqQuestions": [
+          "Why does my drain keep clogging after it has been cleared?",
+          "What should not go down a kitchen drain?",
+          "What happens during a professional drain cleaning?"
+        ]
+      }
+    },
+    {
+      "path": "services/emergency-plumbing.html",
+      "type": "service",
+      "score": 100,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "pass",
+          "flags": [],
+          "borderline": "1 question(s) pass on customer phrasing without a topic word"
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "pass",
+          "flags": [],
+          "detail": "\"Last updated November 28, 2026\" (2026-11-28), in a <time datetime> element"
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Emergency plumbing is urgent repair of a fault that keeps doing damage, like a burst pipe.",
+          "Nassim's Plumbing LLC, a licensed plumber in Hawthorne, CA, stops and fixes them across the South Bay."
+        ],
+        "firstTwoSentencesWords": 33,
+        "faqQuestions": [
+          "What counts as a plumbing emergency?",
+          "Where is the main water shut-off valve, and how do I close it?",
+          "What should I do while waiting for an emergency plumber?"
+        ]
+      }
+    },
+    {
+      "path": "services/garbage-disposal.html",
+      "type": "service",
+      "score": 100,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "pass",
+          "flags": [],
+          "detail": "\"Last updated November 28, 2026\" (2026-11-28), in a <time datetime> element"
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "A garbage disposal grinds food waste under a kitchen sink.",
+          "Nassim's Plumbing LLC, a licensed Hawthorne, CA plumber, installs, repairs and replaces them."
+        ],
+        "firstTwoSentencesWords": 23,
+        "faqQuestions": [
+          "Why does my garbage disposal hum but not turn?",
+          "Can a leaking garbage disposal be repaired?",
+          "What is involved in replacing a garbage disposal?"
+        ]
+      }
+    },
+    {
+      "path": "services/gas-line-repair.html",
+      "type": "service",
+      "score": 100,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": [],
+          "detail": "permitted wording not counted (design-audit/scripts/permitted-wording.json): \"24/7 response\" (emergency-card-24-7-response)"
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "pass",
+          "flags": [],
+          "detail": "\"Last updated November 28, 2026\" (2026-11-28), in a <time datetime> element"
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Gas line repair covers fixing leaks in fuel gas piping and running new appliance lines.",
+          "Nassim's Plumbing LLC, a licensed plumber in Hawthorne, CA, sizes, tests and repairs gas piping across the South Bay."
+        ],
+        "firstTwoSentencesWords": 34,
+        "faqQuestions": [
+          "What should I do if I smell gas?",
+          "Can a new gas appliance be added to my existing gas line?",
+          "Does gas line work need a permit and inspection?"
+        ]
+      }
+    },
+    {
+      "path": "services/hydro-jetting.html",
+      "type": "service",
+      "score": 100,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "pass",
+          "flags": [],
+          "detail": "\"Last updated November 28, 2026\" (2026-11-28), in a <time datetime> element"
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Hydro jetting cleans drain and sewer lines with high-pressure water that scours the pipe wall.",
+          "Nassim's Plumbing LLC, a licensed plumber in Hawthorne, CA, jets kitchen lines and mains across the South Bay."
+        ],
+        "firstTwoSentencesWords": 33,
+        "faqQuestions": [
+          "How is hydro jetting different from cabling a drain?",
+          "When is hydro jetting worth it?",
+          "Is hydro jetting safe for older pipes?"
+        ]
+      }
+    },
+    {
+      "path": "services/index.html",
+      "type": "services-index",
+      "score": 100,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "n/a",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "n/a",
+          "flags": []
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "pass",
+          "flags": [],
+          "detail": "\"Last updated November 28, 2026\" (2026-11-28), in a <time datetime> element"
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Nassim’s Plumbing LLC, a licensed plumber in Hawthorne, CA (CA Lic. No 1155035), does residential and light commercial plumbing across the South Bay, from Torrance and Inglewood to El Segundo, Gardena and the beach cities.",
+          "Pick the service that sounds like your problem, or call and describe it."
+        ],
+        "firstTwoSentencesWords": 48,
+        "faqQuestions": []
+      }
+    },
+    {
+      "path": "services/repiping.html",
+      "type": "service",
+      "score": 100,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "pass",
+          "flags": [],
+          "detail": "\"Last updated November 28, 2026\" (2026-11-28), in a <time datetime> element"
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Repiping replaces old or failing water supply pipes with new copper or PEX.",
+          "Nassim's Plumbing LLC, a licensed plumber in Hawthorne, CA, plans whole-house and partial repipes across the South Bay."
+        ],
+        "firstTwoSentencesWords": 31,
+        "faqQuestions": [
+          "How do I know if my house needs repiping?",
+          "Should I choose copper or PEX for a repipe?",
+          "Can I stay in my home during repiping?"
+        ]
+      }
+    },
+    {
+      "path": "services/service-agreements.html",
+      "type": "service",
+      "score": 100,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "pass",
+          "flags": [],
+          "detail": "\"Last updated November 28, 2026\" (2026-11-28), in a <time datetime> element"
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "A plumbing service agreement is a plan of scheduled maintenance visits.",
+          "Nassim's Plumbing LLC, a licensed Hawthorne, CA plumber, offers them for homes and buildings."
+        ],
+        "firstTwoSentencesWords": 25,
+        "faqQuestions": [
+          "What does a plumbing maintenance plan usually include?",
+          "Who benefits most from a service agreement?",
+          "Is preventive plumbing maintenance worth it for a home?"
+        ]
+      }
+    },
+    {
+      "path": "services/sewer-line-repair.html",
+      "type": "service",
+      "score": 100,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": [],
+          "detail": "permitted wording not counted (design-audit/scripts/permitted-wording.json): \"24/7 response\" (emergency-card-24-7-response)"
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "pass",
+          "flags": [],
+          "detail": "\"Last updated November 28, 2026\" (2026-11-28), in a <time datetime> element"
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Sewer line repair fixes the pipe that carries waste to the public sewer.",
+          "Nassim's Plumbing LLC, a licensed Hawthorne, CA plumber, inspects and repairs sewer laterals."
+        ],
+        "firstTwoSentencesWords": 26,
+        "faqQuestions": [
+          "What are the signs of a damaged sewer line?",
+          "Can a sewer line be replaced without digging up the whole yard?",
+          "Should a sewer line be repaired or fully replaced?"
+        ]
+      }
+    },
+    {
+      "path": "services/shower-installation.html",
+      "type": "service",
+      "score": 100,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "pass",
+          "flags": [],
+          "detail": "\"Last updated November 28, 2026\" (2026-11-28), in a <time datetime> element"
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Shower installation is fitting the valve, supply lines, drain and trim for a shower.",
+          "Nassim's Plumbing LLC, a licensed plumber in Hawthorne, CA, installs shower valves and full rough-ins across the South Bay."
+        ],
+        "firstTwoSentencesWords": 33,
+        "faqQuestions": [
+          "Why does my shower turn hot or cold when someone flushes a toilet?",
+          "What is the difference between a pressure-balance and a thermostatic shower valve?",
+          "Can a tub be converted to a walk-in shower?"
+        ]
+      }
+    },
+    {
+      "path": "services/slab-leak-repair.html",
+      "type": "service",
+      "score": 100,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": [],
+          "detail": "permitted wording not counted (design-audit/scripts/permitted-wording.json): \"24/7 response\" (emergency-card-24-7-response)"
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "pass",
+          "flags": [],
+          "detail": "\"Last updated November 28, 2026\" (2026-11-28), in a <time datetime> element"
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Slab leak repair fixes a water pipe that has failed under a concrete foundation.",
+          "Nassim's Plumbing LLC, a licensed plumber in Hawthorne, CA, repairs or re-routes these lines across the South Bay."
+        ],
+        "firstTwoSentencesWords": 32,
+        "faqQuestions": [
+          "What are the signs of a slab leak?",
+          "Should a slab leak be repaired through the floor or re-routed?",
+          "Why do slab leaks happen?"
+        ]
+      }
+    },
+    {
+      "path": "services/tankless-water-heaters.html",
+      "type": "service",
+      "score": 100,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "pass",
+          "flags": [],
+          "detail": "\"Last updated November 28, 2026\" (2026-11-28), in a <time datetime> element"
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "A tankless water heater heats water on demand, with no storage tank.",
+          "Nassim's Plumbing LLC, a licensed Hawthorne, CA plumber, installs and services them."
+        ],
+        "firstTwoSentencesWords": 24,
+        "faqQuestions": [
+          "Is a tankless water heater right for my home?",
+          "Why does my tankless water heater run cold during showers?",
+          "Does a tankless water heater need maintenance?"
+        ]
+      }
+    },
+    {
+      "path": "services/toilet-repair.html",
+      "type": "service",
+      "score": 100,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "pass",
+          "flags": [],
+          "detail": "\"Last updated November 28, 2026\" (2026-11-28), in a <time datetime> element"
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Toilet repair and installation fixes running, leaking or rocking toilets.",
+          "Nassim's Plumbing LLC, a licensed Hawthorne, CA plumber, repairs and installs toilets."
+        ],
+        "firstTwoSentencesWords": 22,
+        "faqQuestions": [
+          "Why does my toilet keep running?",
+          "Is a rocking toilet a problem?",
+          "When should a toilet be replaced instead of repaired?"
+        ]
+      }
+    },
+    {
+      "path": "services/water-filtration.html",
+      "type": "service",
+      "score": 100,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "pass",
+          "flags": [],
+          "detail": "\"Last updated November 28, 2026\" (2026-11-28), in a <time datetime> element"
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Water filtration treats the water at a tap or for a whole house to reduce taste, sediment or contaminants.",
+          "Nassim's Plumbing LLC, a licensed plumber in Hawthorne, CA, installs filtration systems across the South Bay."
+        ],
+        "firstTwoSentencesWords": 35,
+        "faqQuestions": [
+          "Which water filtration system do I need?",
+          "What is the difference between an under-sink filter and a whole-house filter?",
+          "How often should filter cartridges be changed?"
+        ]
+      }
+    },
+    {
+      "path": "services/water-heaters.html",
+      "type": "service",
+      "score": 100,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": [],
+          "detail": "permitted wording not counted (design-audit/scripts/permitted-wording.json): \"24/7 response\" (emergency-card-24-7-response)"
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "pass",
+          "flags": [],
+          "detail": "\"Last updated November 28, 2026\" (2026-11-28), in a <time datetime> element"
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Water heater service is the repair and replacement of the tank that heats a home's water.",
+          "Nassim's Plumbing LLC, a licensed plumber in Hawthorne, CA, services gas and electric tanks across the South Bay."
+        ],
+        "firstTwoSentencesWords": 34,
+        "faqQuestions": [
+          "What are the signs a tank water heater is failing?",
+          "Should a water heater be repaired or replaced?",
+          "What does replacing a tank water heater involve?",
+          "Is a permit needed to replace a water heater?",
+          "How should I get ready for a water heater appointment?"
+        ]
+      }
+    },
+    {
+      "path": "services/water-leak-detection.html",
+      "type": "service",
+      "score": 100,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": [],
+          "detail": "permitted wording not counted (design-audit/scripts/permitted-wording.json): \"24/7 response\" (emergency-card-24-7-response)"
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "pass",
+          "flags": [],
+          "detail": "\"Last updated November 28, 2026\" (2026-11-28), in a <time datetime> element"
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Water leak detection finds hidden leaks in supply pipes, walls and floors before anything is opened.",
+          "Nassim's Plumbing LLC, a licensed plumber in Hawthorne, CA, locates leaks across the South Bay."
+        ],
+        "firstTwoSentencesWords": 31,
+        "faqQuestions": [
+          "How can I tell if I have a hidden water leak?",
+          "How do plumbers find a leak without opening walls?",
+          "Is a slow hidden leak worth finding if the damage looks small?"
+        ]
+      }
+    },
+    {
+      "path": "services/water-softeners.html",
+      "type": "service",
+      "score": 100,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "pass",
+          "flags": [],
+          "detail": "\"Last updated November 28, 2026\" (2026-11-28), in a <time datetime> element"
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "A water softener removes the minerals that make water hard and leave scale in pipes and heaters.",
+          "Nassim's Plumbing LLC, a licensed plumber in Hawthorne, CA, sizes and installs softeners across the South Bay."
+        ],
+        "firstTwoSentencesWords": 34,
+        "faqQuestions": [
+          "How do I know if I have hard water?",
+          "What is the difference between a water softener and a salt-free conditioner?",
+          "Does a water softener need maintenance?"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "itemsTotal": 7,
+    "itemsPassed": 7,
+    "score": 100,
+    "averagePageScore": 100,
+    "items": [
+      {
+        "id": 1,
+        "name": "Direct answer in the first two sentences",
+        "status": "pass",
+        "applies": 39,
+        "failing": []
+      },
+      {
+        "id": 2,
+        "name": "Business, service and city named plainly",
+        "status": "pass",
+        "applies": 39,
+        "failing": []
+      },
+      {
+        "id": 3,
+        "name": "FAQ section with real customer questions",
+        "status": "pass",
+        "applies": 36,
+        "failing": []
+      },
+      {
+        "id": 4,
+        "name": "FAQ schema matches the visible FAQ",
+        "status": "pass",
+        "applies": 36,
+        "failing": []
+      },
+      {
+        "id": 5,
+        "name": "No unsourced statistic",
+        "status": "pass",
+        "applies": 39,
+        "failing": []
+      },
+      {
+        "id": 6,
+        "name": "Visible last-updated date",
+        "status": "pass",
+        "applies": 39,
+        "failing": []
+      },
+      {
+        "id": 7,
+        "name": "No vague filler",
+        "status": "pass",
+        "applies": 39,
+        "failing": []
+      }
+    ]
+  }
+}

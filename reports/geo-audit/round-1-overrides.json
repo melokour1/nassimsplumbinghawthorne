@@ -1,0 +1,4 @@
+[
+  { "path": "areas/redondo-beach.html", "id": 3, "status": "pass",
+    "reason": "\"Gas or electric: which tank water heater is better?\" is a real customer question about the page's topic (tank water heaters, stated in its first two sentences); it was rejected only because it opens with \"Gas or electric:\" instead of a question word. The other two questions already pass." }
+]

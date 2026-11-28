@@ -1,0 +1,349 @@
+/* REFERENCE for step 8 of SKILL.md (Part B) -- the code that goes INTO tools/build-services.cjs.
+   Not a script: it uses BIZ, SERVICES, BY_SLUG, I, topbar(), nav(), footer(),
+   stickyBar(), scripts() and plate() from the generator, so it only runs there.
+   Each block is headed by "//// BLOCK <id> :: <where it goes>".
+   The two CITIES entries are complete examples of good output; what the
+   Lawndale one renders to is in city-example.md.
+   Tested end to end against a temp copy of the generator on 2026-11-28.
+   Every place the phone number is printed in a template is a tel: link
+   (design-audit item 8 fails a page that shows the number as plain text). */
+
+//// BLOCK A :: insert directly after the line `const BY_SLUG = Object.fromEntries(SERVICES.map(s => [s.slug, s]));`
+
+/* ---------------------------------------------------------------- cities */
+/* One entry per city in AGENTS.md section 2, in site order. Copy rules:
+   .claude/skills/site-update/SKILL.md, "City copy rules". Every sentence here
+   explains plumbing in general terms. Nothing here is a fact about the city.
+   Block types for body / side: {p}, {h}, {ticks:[...]}, {qa:[[q,a],...]}. */
+const CITIES = [
+  {
+    name: 'Lawndale',
+    lead: 'water-leak-detection',
+    topic: 'hidden water leaks',
+    desc: 'Plumber for Lawndale, CA. How a hidden water leak is confirmed at the meter and narrowed to one spot, plus every service from Nassim&rsquo;s Plumbing LLC.',
+    h2: 'How a hidden water leak gets found',
+    body: [
+      { p: 'A hidden leak is one you can measure before you can see it. Water escaping from a pressurised pipe has to go somewhere, and it usually travels along framing or under flooring before it leaves a mark. That is why the stain and the break are often in different places.' },
+      { h: 'Check the meter first' },
+      { ticks: [
+        'Turn off every tap, appliance and irrigation valve in the building.',
+        'Find the water meter and look at the small flow indicator on its face.',
+        'If the indicator is still turning, water is leaving the system somewhere.',
+        'Close the main shut-off to the house and look again. If the indicator stops, the leak is inside the building. If it keeps turning, the leak is between the meter and the house.'
+      ] },
+      { p: 'That check does not tell you where the leak is. It tells you whether there is one and which side of the shut-off it is on, and that is the most useful thing to know before you call.' }
+    ],
+    side: [
+      { h: 'How the spot is narrowed down' },
+      { p: 'Locating works by elimination. The hot and cold sides are isolated and pressure tested separately, so half the piping is ruled out early. Listening equipment then picks up the sound water makes as it leaves a pipe under pressure, which is loudest directly over the break.' },
+      { qa: [
+        ['Does a leak always show as a wet patch?', 'No. A slow leak inside a wall or under a floor can run for a long time with nothing visible. A change in the water bill or a meter that moves with everything off is often the first sign.'],
+        ['Is the repair part of the locating visit?', 'They are separate steps. Locating answers where the leak is and what kind of pipe it is on. The right repair depends on that answer, so it is worked out once the spot is known.']
+      ] }
+    ]
+  },
+  {
+    name: 'Hawthorne',
+    home: true,                       /* the shop address is in Hawthorne (confirmed NAP) */
+    lead: 'slab-leak-repair',
+    topic: 'slab leaks',
+    desc: 'Plumber in Hawthorne, CA, where Nassim&rsquo;s Plumbing LLC has its shop. What a slab leak is and the three ways one is repaired. CA Lic. No 1155035.',
+    h2: 'What a slab leak is, and the ways it gets fixed',
+    body: [
+      { p: 'A slab leak is a leak in a water line that runs beneath a concrete floor. In a house built on a slab, the supply pipes are often laid in or under the concrete, so a failed section cannot be seen or reached from above. The water has nowhere obvious to go, and it shows up as warmth, damp or sound instead.' },
+      { h: 'What people tend to notice' },
+      { ticks: [
+        'A patch of floor that feels warm underfoot, when the leak is on the hot side.',
+        'The sound of water moving when every tap is closed.',
+        'Damp flooring or baseboards with no fixture close by to explain it.',
+        'A water meter that keeps registering flow with the whole house shut off.'
+      ] },
+      { p: 'None of these proves a slab leak on its own. Each one is a reason to have the line pressure tested, which is what settles the question.' }
+    ],
+    side: [
+      { h: 'Three ways it is repaired' },
+      { p: 'A spot repair opens the concrete over the break and replaces that section of pipe. It suits a line that is otherwise sound.' },
+      { p: 'A re-route abandons the pipe under the floor and runs a new line through the walls or ceiling instead. Nothing is cut out of the slab, and the new pipe stays reachable afterwards.' },
+      { p: 'A repipe replaces the supply piping for the whole house. It is the answer when the same line has failed in more than one place and further breaks are likely.' },
+      { qa: [
+        ['Which repair is right?', 'It depends on the condition of the rest of the pipe, not only on the break. That is why the line is located and tested before a method is chosen.']
+      ] }
+    ]
+  }
+  /* ...one entry for each of the other 14 cities, in site order... */
+];
+
+/* Site order from AGENTS.md section 2. Fixes each city's index, which drives
+   the featured-service fill and the sibling links. Never reorder. */
+const CITY_ORDER = ['Torrance', 'Inglewood', 'Gardena', 'El Segundo', 'Lawndale', 'Hawthorne',
+  'Manhattan Beach', 'Redondo Beach', 'Hermosa Beach', 'Westchester', 'Playa del Rey', 'Carson',
+  'Lomita', 'Harbor City', 'Palos Verdes', 'Marina del Rey'];
+
+CITIES.forEach(c => {
+  c.slug = c.name.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+  c.i = CITY_ORDER.indexOf(c.name);
+});
+CITIES.sort((a, b) => a.i - b.i);
+
+/* Build-time guard: the generator refuses to write city pages that break the
+   structural rules. (The copy rules are checked by check-city-copy.cjs.) */
+(function validateCities(){
+  const leads = new Set();
+  CITIES.forEach(c => {
+    const bad = m => { throw new Error('CITIES: ' + c.name + ': ' + m); };
+    if (c.i < 0) bad('not in CITY_ORDER (AGENTS.md city list)');
+    if (!BY_SLUG[c.lead]) bad('lead "' + c.lead + '" is not a service slug');
+    if (leads.has(c.lead)) bad('lead "' + c.lead + '" is already used by another city');
+    leads.add(c.lead);
+    if (!c.topic || !c.h2 || !c.desc) bad('topic, h2 and desc are required');
+    if (c.desc.replace(/&rsquo;/g, "'").length > 155) bad('desc is over 155 characters');
+    if (!Array.isArray(c.body) || c.body.length < 3) bad('body needs 3 or more blocks');
+    if (!Array.isArray(c.side) || c.side.length < 2) bad('side needs 2 or more blocks');
+    if (!!c.home !== (c.name === 'Hawthorne')) bad('home:true belongs to Hawthorne only');
+  });
+})();
+
+/* Eight services per city, deterministic: the lead, the lead's four `rel`
+   services, then three of the four services that are never a lead
+   (SERVICES[16..19]), starting at the city's index modulo four. Two full rows
+   of the four-column .rel-grid. */
+function cityFeatured(c){
+  const out = [c.lead, ...BY_SLUG[c.lead].rel];
+  for (let k = 0; out.length < 8 && k < SERVICES.length; k++) {
+    const s = SERVICES[(16 + (c.i % 4) + k) % SERVICES.length].slug;
+    if (!out.includes(s)) out.push(s);
+  }
+  return out.map(sl => BY_SLUG[sl]).filter(Boolean);
+}
+
+/* Four sibling links: the two cities before and the two after in site order,
+   wrapping round. List order only -- this is not a statement about distance. */
+function citySiblings(c){
+  const n = CITY_ORDER.length;
+  return [-2, -1, 1, 2].map(d => CITY_ORDER[(c.i + d + n) % n])
+    .map(name => CITIES.find(x => x.name === name)).filter(Boolean);
+}
+
+function cityBlocks(blocks){
+  return blocks.map(b => {
+    if (b.p) return `<p>${b.p}</p>`;
+    if (b.h) return `<h3>${b.h}</h3>`;
+    if (b.ticks) return `<ul class="ticks">\n          ${b.ticks.map(x => `<li>${x}</li>`).join('\n          ')}\n        </ul>`;
+    if (b.qa) return b.qa.map(([q, a]) => `<h3>${q}</h3>\n        <p>${a}</p>`).join('\n        ');
+    throw new Error('CITIES: unknown block type ' + JSON.stringify(Object.keys(b)));
+  }).join('\n        ');
+}
+
+//// BLOCK B :: in nav(), add this line directly after the `<a href="${up}services/index.html">Services</a>` line
+
+    <a href="${up}areas/index.html">Areas</a>
+
+//// BLOCK C :: in footer(), add this line directly after the `<a href="${up}services/index.html">All services</a>` line (inside .foot-mini)
+
+          <a href="${up}areas/index.html">Areas</a>
+
+//// BLOCK D :: in servicePage(), inside the "MARKUP / RELATED" section: insert directly after the "See every service" <div>...</div>, i.e. before the `  </div>` / `</section>` / `</div>` lines that precede `<!-- ##### SECTION: MARKUP / CTA ##### -->`
+
+    <div class="eyebrow" data-rev style="margin-top:clamp(38px,5vw,64px)">Areas we cover</div>
+    <ul class="area-list" data-rev style="margin-top:26px">
+      ${CITIES.map(c => `<li><a href="../areas/${c.slug}.html">${svc.name} in ${c.name}</a></li>`).join('\n      ')}
+    </ul>
+
+//// BLOCK E :: insert directly before the line `/* ---------------------------------------------------------------- write */`
+
+/* ---------------------------------------------------------------- areas */
+function areaHead(title, desc){
+  return `<!doctype html>
+<html lang="en">
+<head>
+<!-- ##### SECTION: HEAD / SEO ##### -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>${title} | ${BIZ.name}</title>
+<meta name="description" content="${desc}">
+<meta name="theme-color" content="#050d1c">
+<link rel="icon" href="../assets/mark.png">
+<link rel="apple-touch-icon" href="../assets/mark.png">
+<meta property="og:title" content="${title} | ${BIZ.name}">
+<meta property="og:description" content="${desc}">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/ui.css">
+<!-- ##### SECTION: ANALYTICS #####
+     Vercel Web Analytics and Speed Insights. Served from this domain so
+     blocklists that catch cdn.vercel-insights.com do not skew the numbers.
+     Cookieless: no cross-site identifier, nothing to consent to. -->
+<script defer src="/_vercel/insights/script.js"></script>
+<script>window.si=window.si||function(){(window.siq=window.siq||[]).push(arguments)};</script>
+<script defer src="/_vercel/speed-insights/script.js"></script>
+</head>
+<body>
+
+${topbar()}
+
+${nav(1)}
+`;
+}
+
+function areaCta(heading){
+  return `<!-- ##### SECTION: MARKUP / CTA ##### -->
+<div class="band">
+<section class="cta-band">
+  <div class="wrap" data-rev>
+    <div class="eyebrow" style="justify-content:center">Ready when you are</div>
+    <h2>${heading}</h2>
+    <p>Call <a href="tel:${BIZ.tel}">${BIZ.phone}</a> or book a visit online. ${BIZ.legal}, CA Lic. No ${BIZ.lic}.</p>
+    <div class="cta-row">
+      <button class="btn btn-solid" type="button" data-book>Book a visit</button>
+      <a class="btn btn-ghost" href="tel:${BIZ.tel}">Call ${BIZ.phone}</a>
+      <a class="btn btn-ghost" href="sms:${BIZ.tel}">Text us</a>
+    </div>
+  </div>
+</section>
+</div>
+</main>
+
+${footer(1)}
+
+${stickyBar()}
+
+${scripts(1)}
+</body>
+</html>
+`;
+}
+
+function cityPage(c){
+  const lead = BY_SLUG[c.lead];
+  const where = c.home
+    ? `${c.name} is where our shop is: ${BIZ.addr1}, ${BIZ.addr2}.`
+    : `${c.name} is one of the South Bay areas we cover from our shop in Hawthorne.`;
+
+  return `${areaHead(`Plumber in ${c.name}, CA`, c.desc)}
+<main>
+<!-- ##### SECTION: MARKUP / AREA HERO ##### -->
+<section class="svc-hero">
+  <div class="wrap">
+    <div class="svc-hero-grid">
+      <div data-rev>
+        <div class="crumbs">
+          <a href="../index.html">Home</a><span>/</span>
+          <a href="index.html">Areas</a><span>/</span>
+          ${c.name}
+        </div>
+        <h1>Plumber in ${c.name}, CA</h1>
+        <p class="lede">${where} This page explains ${c.topic} in plain terms and lists the services we offer here.</p>
+        <div class="cta">
+          <button class="btn btn-solid" type="button" data-book>Book a visit</button>
+          <a class="btn btn-ghost" href="tel:${BIZ.tel}">Call ${BIZ.phone}</a>
+        </div>
+      </div>
+      ${plate(lead)}
+    </div>
+  </div>
+</section>
+
+<!-- ##### SECTION: MARKUP / AREA EXPLAINER ##### -->
+<div class="band">
+<section class="sec">
+  <div class="wrap">
+    <div class="two-col">
+      <div class="prose" data-rev>
+        <div class="eyebrow">Plumbing explained</div>
+        <h2>${c.h2}</h2>
+        ${cityBlocks(c.body)}
+      </div>
+      <div class="prose" data-rev>
+        ${cityBlocks(c.side)}
+      </div>
+    </div>
+  </div>
+</section>
+</div>
+
+<!-- ##### SECTION: MARKUP / AREA SERVICES ##### -->
+<div class="band band-navy">
+<section class="sec">
+  <div class="wrap">
+    <div class="eyebrow" data-rev>Services</div>
+    <h2 data-rev style="font-size:clamp(26px,3.1vw,40px);margin-top:18px">Plumbing services in ${c.name}</h2>
+    <div class="rel-grid" data-rev style="margin-top:30px">
+      ${cityFeatured(c).map(s => `<a class="rel" href="../services/${s.slug}.html"><b>${s.name}</b><span>${s.tag}</span></a>`).join('\n      ')}
+    </div>
+    <div style="margin-top:34px" data-rev>
+      <a class="btn" href="../services/index.html">
+        <span class="dot"><svg viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+        See every service
+      </a>
+    </div>
+  </div>
+</section>
+</div>
+
+<!-- ##### SECTION: MARKUP / MORE AREAS ##### -->
+<div class="band">
+<section class="sec">
+  <div class="wrap">
+    <div class="eyebrow" data-rev>Service area</div>
+    <h2 data-rev style="font-size:clamp(26px,3.1vw,40px);margin-top:18px">More areas we cover</h2>
+    <ul class="area-list" data-rev style="margin-top:26px;max-width:640px">
+      ${citySiblings(c).map(x => `<li><a href="${x.slug}.html">${x.name}</a></li>`).join('\n      ')}
+      <li><a href="index.html">All areas</a></li>
+    </ul>
+  </div>
+</section>
+</div>
+
+${areaCta(`Need a plumber in ${c.name}?`)}`;
+}
+
+function areasIndexPage(){
+  return `${areaHead('Areas We Cover in the South Bay, CA',
+    `The South Bay areas ${BIZ.legal} covers from its shop in Hawthorne, CA. Pick your area. CA Lic. No ${BIZ.lic}.`)}
+<main>
+<!-- ##### SECTION: MARKUP / AREAS HERO ##### -->
+<section class="svc-hero">
+  <div class="wrap">
+    <div data-rev style="max-width:62ch">
+      <div class="crumbs"><a href="../index.html">Home</a><span>/</span> Areas</div>
+      <h1>Areas we cover</h1>
+      <p class="lede">${BIZ.legal} works across the South Bay, Los Angeles County, from a shop at ${BIZ.addr1}, ${BIZ.addr2}. Pick your area below.</p>
+      <div class="cta">
+        <button class="btn btn-solid" type="button" data-book>Book a visit</button>
+        <a class="btn btn-ghost" href="tel:${BIZ.tel}">Call ${BIZ.phone}</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ##### SECTION: MARKUP / AREAS GRID ##### -->
+<div class="band">
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <div class="idx-grid" data-rev>
+      ${CITIES.map(c => `<a class="idx" href="${c.slug}.html">
+        <svg class="ico" viewBox="0 0 48 48">${BY_SLUG[c.lead].icon}</svg>
+        <h3>${c.name}</h3>
+        <p>Explained on this page: ${c.topic}.</p>
+        <span class="go">Open page</span>
+      </a>`).join('\n      ')}
+    </div>
+  </div>
+</section>
+</div>
+
+${areaCta('Not sure we cover your street?')}`;
+}
+
+//// BLOCK F :: insert directly after the line `fs.writeFileSync(path.join(OUT, 'index.html'), indexPage(), 'utf8');`
+
+const AREAS_OUT = path.join(ROOT, 'areas');
+fs.mkdirSync(AREAS_OUT, { recursive: true });
+CITIES.forEach(c => {
+  fs.writeFileSync(path.join(AREAS_OUT, c.slug + '.html'), cityPage(c), 'utf8');
+});
+fs.writeFileSync(path.join(AREAS_OUT, 'index.html'), areasIndexPage(), 'utf8');
+console.log('wrote', CITIES.length + 1, 'pages to', AREAS_OUT);

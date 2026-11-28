@@ -1,0 +1,65 @@
+{
+  "directory": "nextdoor",
+  "writer": "b",
+  "round": 1,
+  "score": 10,
+  "pass": true,
+  "items": [
+    {
+      "id": 1,
+      "name": "NAP matches AGENTS.md character for character",
+      "status": "pass",
+      "flags": []
+    },
+    {
+      "id": 2,
+      "name": "Within the directory's character limits",
+      "status": "pass",
+      "flags": []
+    },
+    {
+      "id": 3,
+      "name": "Correct categories",
+      "status": "pass",
+      "flags": []
+    },
+    {
+      "id": 4,
+      "name": "Natural keywords",
+      "status": "pass",
+      "flags": []
+    },
+    {
+      "id": 5,
+      "name": "Unique description per directory",
+      "status": "pass",
+      "flags": []
+    },
+    {
+      "id": 6,
+      "name": "No unverifiable claims",
+      "status": "pass",
+      "flags": []
+    },
+    {
+      "id": 7,
+      "name": "No missing required field except those logged as unknown",
+      "status": "pass",
+      "flags": []
+    }
+  ],
+  "draft": "citations/drafts/nextdoor/b-r1.md",
+  "gatesFailed": [],
+  "comparedWith": [
+    "angi/b-r1",
+    "apple-business-connect/b-r1",
+    "bbb/b-r1",
+    "bing-places/b-r1",
+    "facebook/b-r1",
+    "google-business-profile/b-r1",
+    "thumbtack/b-r1",
+    "yellow-pages/b-r1",
+    "yelp/b-r1"
+  ],
+  "readAloudJudgment": "pass"
+}

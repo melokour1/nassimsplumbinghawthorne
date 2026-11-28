@@ -1,0 +1,122 @@
+{
+  "exported": "2026-11-28",
+  "files": [
+    {
+      "file": "pitch-one-pager.html",
+      "kind": "page",
+      "cssSize": "816x1056",
+      "onePage": true,
+      "png": "png/pitch-one-pager.png",
+      "pdf": "pdf/pitch-one-pager.pdf",
+      "fontsReady": true,
+      "fraunces": true,
+      "inter": true,
+      "brokenImages": [],
+      "overflow": []
+    },
+    {
+      "file": "seo-audit-summary.html",
+      "kind": "page",
+      "cssSize": "816x1056",
+      "onePage": true,
+      "png": "png/seo-audit-summary.png",
+      "pdf": "pdf/seo-audit-summary.pdf",
+      "fontsReady": true,
+      "fraunces": true,
+      "inter": true,
+      "brokenImages": [],
+      "overflow": []
+    },
+    {
+      "file": "serp-before-after.html",
+      "kind": "page",
+      "cssSize": "816x1056",
+      "onePage": false,
+      "png": "png/serp-before-after.png",
+      "pdf": "pdf/serp-before-after.pdf",
+      "fontsReady": true,
+      "fraunces": true,
+      "inter": true,
+      "brokenImages": [],
+      "overflow": []
+    },
+    {
+      "file": "social-1080x1080-drain-cleaning.html",
+      "kind": "social",
+      "cssSize": "1080x1080",
+      "onePage": false,
+      "png": "png/social-1080x1080-drain-cleaning.png",
+      "pdf": "pdf/social-1080x1080-drain-cleaning.pdf",
+      "fontsReady": true,
+      "fraunces": true,
+      "inter": true,
+      "brokenImages": [],
+      "overflow": []
+    },
+    {
+      "file": "social-1080x1080-water-heaters.html",
+      "kind": "social",
+      "cssSize": "1080x1080",
+      "onePage": false,
+      "png": "png/social-1080x1080-water-heaters.png",
+      "pdf": "pdf/social-1080x1080-water-heaters.pdf",
+      "fontsReady": true,
+      "fraunces": true,
+      "inter": true,
+      "brokenImages": [],
+      "overflow": []
+    },
+    {
+      "file": "social-1080x1080-water-leak-detection.html",
+      "kind": "social",
+      "cssSize": "1080x1080",
+      "onePage": false,
+      "png": "png/social-1080x1080-water-leak-detection.png",
+      "pdf": "pdf/social-1080x1080-water-leak-detection.pdf",
+      "fontsReady": true,
+      "fraunces": true,
+      "inter": true,
+      "brokenImages": [],
+      "overflow": []
+    },
+    {
+      "file": "social-1200x630-drain-cleaning.html",
+      "kind": "social",
+      "cssSize": "1200x630",
+      "onePage": false,
+      "png": "png/social-1200x630-drain-cleaning.png",
+      "pdf": "pdf/social-1200x630-drain-cleaning.pdf",
+      "fontsReady": true,
+      "fraunces": true,
+      "inter": true,
+      "brokenImages": [],
+      "overflow": []
+    },
+    {
+      "file": "social-1200x630-water-heaters.html",
+      "kind": "social",
+      "cssSize": "1200x630",
+      "onePage": false,
+      "png": "png/social-1200x630-water-heaters.png",
+      "pdf": "pdf/social-1200x630-water-heaters.pdf",
+      "fontsReady": true,
+      "fraunces": true,
+      "inter": true,
+      "brokenImages": [],
+      "overflow": []
+    },
+    {
+      "file": "social-1200x630-water-leak-detection.html",
+      "kind": "social",
+      "cssSize": "1200x630",
+      "onePage": false,
+      "png": "png/social-1200x630-water-leak-detection.png",
+      "pdf": "pdf/social-1200x630-water-leak-detection.pdf",
+      "fontsReady": true,
+      "fraunces": true,
+      "inter": true,
+      "brokenImages": [],
+      "overflow": []
+    }
+  ]
+}

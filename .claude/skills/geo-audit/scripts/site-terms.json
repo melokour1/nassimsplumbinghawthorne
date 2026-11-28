@@ -1,0 +1,34 @@
+{
+  "note": "Terms the audit looks for. Copied from AGENTS.md (business name, service area, the 16 places in site order, the 20 services). 'names' are the plain ways a service may be named for items 1 and 2 (the first entry is the name as shown on the site). 'topic' are looser words that count as 'mentions the page's topic' for FAQ questions in item 3. Update this file when AGENTS.md changes.",
+  "business": "Nassim's Plumbing",
+  "whoStem": "plumb",
+  "serviceArea": "South Bay",
+  "cities": [
+    "Torrance", "Inglewood", "Gardena", "El Segundo", "Lawndale", "Hawthorne",
+    "Manhattan Beach", "Redondo Beach", "Hermosa Beach", "Westchester",
+    "Playa del Rey", "Carson", "Lomita", "Harbor City", "Palos Verdes",
+    "Marina del Rey"
+  ],
+  "services": {
+    "emergency-plumbing": { "names": ["Emergency Plumbing", "emergency plumber", "emergency plumbers"], "topic": ["emergency", "burst", "flood", "leak", "shut off", "shutoff"] },
+    "drain-cleaning": { "names": ["Drain Cleaning"], "topic": ["drain", "clog", "blockage", "blocked"] },
+    "hydro-jetting": { "names": ["Hydro Jetting", "hydro-jetting", "hydrojetting"], "topic": ["jetting", "hydro jet", "jetter"] },
+    "sewer-line-repair": { "names": ["Sewer Line Repair & Replacement", "sewer line repair and replacement", "sewer line repair", "sewer line replacement"], "topic": ["sewer"] },
+    "water-leak-detection": { "names": ["Water Leak Detection", "leak detection"], "topic": ["leak"] },
+    "slab-leak-repair": { "names": ["Slab Leak Repair"], "topic": ["slab leak", "slab"] },
+    "repiping": { "names": ["Repiping", "repipe", "repipes"], "topic": ["repip", "pipes", "piping"] },
+    "water-heaters": { "names": ["Water Heaters", "water heater"], "topic": ["water heater", "hot water"] },
+    "tankless-water-heaters": { "names": ["Tankless Water Heaters", "tankless water heater"], "topic": ["tankless", "water heater", "hot water"] },
+    "boiler-repair": { "names": ["Boiler Repair & Install", "boiler repair and install", "boiler repair", "boiler installation"], "topic": ["boiler"] },
+    "gas-line-repair": { "names": ["Gas Line Repair"], "topic": ["gas line", "gas leak", "gas"] },
+    "backflow-prevention": { "names": ["Backflow Prevention"], "topic": ["backflow"] },
+    "toilet-repair": { "names": ["Toilet Repair & Installation", "toilet repair and installation", "toilet repair", "toilet installation"], "topic": ["toilet"] },
+    "shower-installation": { "names": ["Shower Installation"], "topic": ["shower"] },
+    "garbage-disposal": { "names": ["Garbage Disposal Installation", "garbage disposal"], "topic": ["disposal"] },
+    "bathroom-kitchen-remodeling": { "names": ["Bathroom & Kitchen Remodeling", "bathroom and kitchen remodeling", "bathroom remodeling", "kitchen remodeling"], "topic": ["remodel", "bathroom", "kitchen"] },
+    "water-filtration": { "names": ["Water Filtration"], "topic": ["filtration", "filter"] },
+    "water-softeners": { "names": ["Water Softeners", "water softener"], "topic": ["softener", "hard water"] },
+    "commercial-plumbing": { "names": ["Commercial Plumbing", "commercial plumber", "commercial plumbers"], "topic": ["commercial", "business", "restaurant", "tenant"] },
+    "service-agreements": { "names": ["Service Agreements", "service agreement"], "topic": ["agreement", "maintenance", "plan"] }
+  }
+}

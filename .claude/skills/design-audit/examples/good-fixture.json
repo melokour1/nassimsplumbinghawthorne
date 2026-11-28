@@ -1,0 +1,308 @@
+{
+  "label": "good-fixture",
+  "date": "2026-11-28",
+  "root": "fixtures/design-audit/good",
+  "brief": "brief/design-brief.md",
+  "widths": [
+    1440,
+    390
+  ],
+  "viewports": [
+    "1440 × 900",
+    "390 × 844"
+  ],
+  "screenshots": "reports/screenshots/good-fixture/",
+  "pages": [
+    {
+      "path": "index.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "pass",
+          "flags": [],
+          "notes": [],
+          "measured": 71,
+          "notMeasurable": 0
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"BOOK A VISIT\" (book)"
+            },
+            {
+              "widths": [
+                390
+              ],
+              "message": "primary call to action: \"BOOK A VISIT\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "path": "services/drain-cleaning.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "pass",
+          "flags": [],
+          "notes": [],
+          "measured": 77,
+          "notMeasurable": 0
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"BOOK A VISIT\" (book)"
+            },
+            {
+              "widths": [
+                390
+              ],
+              "message": "primary call to action: \"BOOK A VISIT\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "permitted wording \"24/7 response\" in page text (permitted-wording.json: emergency-card-24-7-response) is not counted as a figure"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "itemsTotal": 11,
+    "itemsPassed": 11,
+    "score": "11/11",
+    "pagePassPercent": 100,
+    "perPage": [
+      {
+        "path": "index.html",
+        "itemsPassed": 11,
+        "percent": 100,
+        "failed": []
+      },
+      {
+        "path": "services/drain-cleaning.html",
+        "itemsPassed": 11,
+        "percent": 100,
+        "failed": []
+      }
+    ],
+    "items": [
+      {
+        "id": 1,
+        "name": "Colours match the brief tokens",
+        "status": "pass",
+        "pagesFailed": []
+      },
+      {
+        "id": 2,
+        "name": "Fraunces headings and Inter body, per the type scale",
+        "status": "pass",
+        "pagesFailed": []
+      },
+      {
+        "id": 3,
+        "name": "Contrast meets WCAG AA",
+        "status": "pass",
+        "pagesFailed": []
+      },
+      {
+        "id": 4,
+        "name": "No clipped or overflowing text",
+        "status": "pass",
+        "pagesFailed": []
+      },
+      {
+        "id": 5,
+        "name": "Logo per the brief",
+        "status": "pass",
+        "pagesFailed": []
+      },
+      {
+        "id": 6,
+        "name": "Consistent spacing",
+        "status": "pass",
+        "pagesFailed": []
+      },
+      {
+        "id": 7,
+        "name": "One clear call to action above the fold",
+        "status": "pass",
+        "pagesFailed": []
+      },
+      {
+        "id": 8,
+        "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+        "status": "pass",
+        "pagesFailed": []
+      },
+      {
+        "id": 9,
+        "name": "Licence number shown as CA Lic. No 1155035",
+        "status": "pass",
+        "pagesFailed": []
+      },
+      {
+        "id": 10,
+        "name": "No placeholder text",
+        "status": "pass",
+        "pagesFailed": []
+      },
+      {
+        "id": 11,
+        "name": "No invented figures",
+        "status": "pass",
+        "pagesFailed": []
+      }
+    ],
+    "seconds": 7
+  }
+}

@@ -1,0 +1,217 @@
+{
+ "label": "SAMPLE-AFTER (fake data, not a real audit)",
+ "date": "2099-01-01",
+ "pages": [
+  {
+   "path": "index.html",
+   "items": [
+    {
+     "id": 1,
+     "label": "Direct answer in the first two sentences",
+     "pass": true
+    },
+    {
+     "id": 2,
+     "label": "Business, service and city named plainly",
+     "pass": true
+    },
+    {
+     "id": 3,
+     "label": "FAQ section with real customer questions",
+     "pass": true
+    },
+    {
+     "id": 4,
+     "label": "FAQ schema",
+     "pass": true
+    },
+    {
+     "id": 5,
+     "label": "No unsourced statistic",
+     "pass": false
+    },
+    {
+     "id": 6,
+     "label": "Visible last-updated date",
+     "pass": true
+    },
+    {
+     "id": 7,
+     "label": "No vague filler",
+     "pass": true
+    }
+   ],
+   "score": 86
+  },
+  {
+   "path": "services/index.html",
+   "items": [
+    {
+     "id": 1,
+     "label": "Direct answer in the first two sentences",
+     "pass": true
+    },
+    {
+     "id": 2,
+     "label": "Business, service and city named plainly",
+     "pass": true
+    },
+    {
+     "id": 3,
+     "label": "FAQ section with real customer questions",
+     "pass": true
+    },
+    {
+     "id": 4,
+     "label": "FAQ schema",
+     "pass": true
+    },
+    {
+     "id": 5,
+     "label": "No unsourced statistic",
+     "pass": false
+    },
+    {
+     "id": 6,
+     "label": "Visible last-updated date",
+     "pass": true
+    },
+    {
+     "id": 7,
+     "label": "No vague filler",
+     "pass": true
+    }
+   ],
+   "score": 86
+  },
+  {
+   "path": "services/sample-service-a.html",
+   "items": [
+    {
+     "id": 1,
+     "label": "Direct answer in the first two sentences",
+     "pass": true
+    },
+    {
+     "id": 2,
+     "label": "Business, service and city named plainly",
+     "pass": true
+    },
+    {
+     "id": 3,
+     "label": "FAQ section with real customer questions",
+     "pass": true
+    },
+    {
+     "id": 4,
+     "label": "FAQ schema",
+     "pass": true
+    },
+    {
+     "id": 5,
+     "label": "No unsourced statistic",
+     "pass": false
+    },
+    {
+     "id": 6,
+     "label": "Visible last-updated date",
+     "pass": true
+    },
+    {
+     "id": 7,
+     "label": "No vague filler",
+     "pass": true
+    }
+   ],
+   "score": 86
+  },
+  {
+   "path": "service-areas/sample-city-a.html",
+   "items": [
+    {
+     "id": 1,
+     "label": "Direct answer in the first two sentences",
+     "pass": true
+    },
+    {
+     "id": 2,
+     "label": "Business, service and city named plainly",
+     "pass": true
+    },
+    {
+     "id": 3,
+     "label": "FAQ section with real customer questions",
+     "pass": true
+    },
+    {
+     "id": 4,
+     "label": "FAQ schema",
+     "pass": true
+    },
+    {
+     "id": 5,
+     "label": "No unsourced statistic",
+     "pass": false
+    },
+    {
+     "id": 6,
+     "label": "Visible last-updated date",
+     "pass": true
+    },
+    {
+     "id": 7,
+     "label": "No vague filler",
+     "pass": true
+    }
+   ],
+   "score": 86
+  },
+  {
+   "path": "service-areas/sample-city-b.html",
+   "items": [
+    {
+     "id": 1,
+     "label": "Direct answer in the first two sentences",
+     "pass": true
+    },
+    {
+     "id": 2,
+     "label": "Business, service and city named plainly",
+     "pass": true
+    },
+    {
+     "id": 3,
+     "label": "FAQ section with real customer questions",
+     "pass": true
+    },
+    {
+     "id": 4,
+     "label": "FAQ schema",
+     "pass": true
+    },
+    {
+     "id": 5,
+     "label": "No unsourced statistic",
+     "pass": false
+    },
+    {
+     "id": 6,
+     "label": "Visible last-updated date",
+     "pass": true
+    },
+    {
+     "id": 7,
+     "label": "No vague filler",
+     "pass": true
+    }
+   ],
+   "score": 86
+  }
+ ],
+ "summary": {
+  "itemsTotal": 7,
+  "itemsPassed": 6,
+  "score": 86,
+  "averagePageScore": 86
+ }
+}

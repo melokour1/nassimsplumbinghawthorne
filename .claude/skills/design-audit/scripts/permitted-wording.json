@@ -1,0 +1,32 @@
+{
+  "about": "Checklist item 11 (no invented figures). Exact wording the site already states and AGENTS.md records, which the owner's hours rule therefore permits: 'Use only what the site already states. Never write \"24/7\" or \"24-hour\" unless the site already says so.' (reports/run-spec.md, BUSINESS FACTS, Hours). An entry exempts one exact string in one recorded place and nothing else. Any other figure, any other 24/7 or 24-hour wording, and these strings anywhere else, still fail item 11.",
+  "howAnEntryMatches": {
+    "page text": "The whole visible text of one element (or of one element's direct children read together) equals `string` exactly, after collapsing whitespace. If `context` is set, the whole text of the parent element must equal `context` exactly. Longer text that merely contains `string` does not match.",
+    "og:description": "The og:description content starts with `string`, followed by a character that is not a letter or digit. Only that leading string is exempt; the rest of the content is still checked.",
+    "pages": "Page paths relative to --root, forward slashes. `*` stands for any run of characters other than `/`. The entry applies on those pages only."
+  },
+  "entries": [
+    {
+      "id": "emergency-card-24-7-response",
+      "string": "24/7 response",
+      "in": "page text",
+      "context": "Emergency Plumbing 24/7 response",
+      "pages": ["services/*.html"],
+      "source": "AGENTS.md section 2, 'Hours — exact wording already on the site': `24/7 response`, Emergency Plumbing `short` (tools/build-services.cjs), shown on the related-work cards of service pages. Permitted only in that phrase and only about the Emergency Plumbing service."
+    },
+    {
+      "id": "emergency-og-24-7-response",
+      "string": "24/7 response",
+      "in": "og:description",
+      "pages": ["services/emergency-plumbing.html"],
+      "source": "AGENTS.md section 2, 'Hours — exact wording already on the site': `24/7 response`, shown in services/emergency-plumbing.html og:description."
+    },
+    {
+      "id": "home-counter-24-hour-emergency-line",
+      "string": "24 Hour emergency line",
+      "in": "page text",
+      "pages": ["index.html"],
+      "source": "AGENTS.md section 2, 'Hours — exact wording already on the site': `Hour emergency line` with the counter `24`, home page stats (index.html)."
+    }
+  ]
+}
