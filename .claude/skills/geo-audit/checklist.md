@@ -119,10 +119,34 @@ A figure in the main content is any of:
 - a number with a unit of quantity or time: gallons, years, minutes, hours,
   days, weeks, months, seconds, degrees, psi, gpm, feet, homes, households,
   homeowners, customers, clients, jobs, calls, times, thousand, million,
-  billion ("40-gallon", "15 years", "30 minutes").
+  billion ("40-gallon", "15 years", "30 minutes", "24-hour");
+- "24/7" (the owner's Hours rule: never write it unless the site already says
+  so).
 
 Exempt, never counted: the licence number `1155035`, the phone number, the
 street address, the ZIP `90250`, dates and bare years.
+
+Permitted wording, never counted: the exact strings in
+`.claude/skills/design-audit/scripts/permitted-wording.json` (the same file
+design-audit item 11 uses, read directly so the two skills cannot drift). That
+file lists hours wording the site already states and `AGENTS.md` records, which
+the Hours rule in `reports/run-spec.md` permits, e.g. the home-page counter
+"24 Hour emergency line" (a service-hours statement, not a statistic). An entry
+counts only where it is recorded:
+
+- only entries with `"in": "page text"` (geo-audit reads no meta tags, so
+  `og:description` entries never apply here);
+- only on pages its `pages` globs match (path relative to `--root`, `*` = any
+  run of characters other than `/`);
+- only where one element's whole visible text (a block, or an inline element
+  inside it, after collapsing whitespace) equals the entry's `context` when it
+  has one, otherwise its `string`. Longer text that merely contains the string
+  does not match.
+
+Anything else is still a figure: any other "24/7" or "24-hour" wording, the
+permitted strings on any other page or inside other text, and every digit
+statistic. To permit new wording, add an entry to design-audit's file (with its
+`AGENTS.md` source); never add an exemption to geo-audit itself.
 
 A figure is sourced if the same paragraph (the same block of text) has a named
 source: an external link (`http…`), a `<cite>` element, "Source: …", or

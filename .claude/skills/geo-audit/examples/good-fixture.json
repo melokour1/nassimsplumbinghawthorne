@@ -67,6 +67,65 @@
       }
     },
     {
+      "path": "index.html",
+      "type": "home",
+      "score": 100,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "n/a",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "n/a",
+          "flags": []
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": [],
+          "detail": "permitted wording not counted (design-audit/scripts/permitted-wording.json): \"24 Hour emergency line\" (home-counter-24-hour-emergency-line)"
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "pass",
+          "flags": [],
+          "detail": "\"Last updated November 28, 2026\" (2026-11-28), in a <time datetime> element"
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Nassim’s Plumbing LLC is a licensed plumbing company based at 4249 W 138th St #B in Hawthorne, CA 90250.",
+          "It provides drain cleaning, water heaters and emergency plumbing across the South Bay, Los Angeles County."
+        ],
+        "firstTwoSentencesWords": 35,
+        "faqQuestions": []
+      }
+    },
+    {
       "path": "services/drain-cleaning.html",
       "type": "service",
       "score": 100,
@@ -140,14 +199,14 @@
         "id": 1,
         "name": "Direct answer in the first two sentences",
         "status": "pass",
-        "applies": 2,
+        "applies": 3,
         "failing": []
       },
       {
         "id": 2,
         "name": "Business, service and city named plainly",
         "status": "pass",
-        "applies": 2,
+        "applies": 3,
         "failing": []
       },
       {
@@ -168,21 +227,21 @@
         "id": 5,
         "name": "No unsourced statistic",
         "status": "pass",
-        "applies": 2,
+        "applies": 3,
         "failing": []
       },
       {
         "id": 6,
         "name": "Visible last-updated date",
         "status": "pass",
-        "applies": 2,
+        "applies": 3,
         "failing": []
       },
       {
         "id": 7,
         "name": "No vague filler",
         "status": "pass",
-        "applies": 2,
+        "applies": 3,
         "failing": []
       }
     ]

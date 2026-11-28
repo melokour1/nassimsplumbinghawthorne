@@ -1,0 +1,2856 @@
+{
+  "label": "round-0",
+  "date": "2026-11-28",
+  "root": ".",
+  "pages": [
+    {
+      "path": "areas/carson.html",
+      "type": "city",
+      "score": 43,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "fail",
+          "flags": [
+            "The first two sentences name neither \"Nassim's Plumbing\" nor a \"plumb…\" word. First two sentences: \"Carson is one of the South Bay areas we cover from our shop in Hawthorne. This page explains backflow prevention in plain terms and lists the services we offer here.\""
+          ],
+          "borderline": "fails one of the four proxy conditions only"
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "fail",
+          "flags": [
+            "No visible FAQ heading (for example \"Frequently asked questions\") in the main content."
+          ]
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "fail",
+          "flags": [
+            "No FAQPage JSON-LD on the page."
+          ]
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "fail",
+          "flags": [
+            "No visible \"Last updated <date>\" or \"Updated <date>\" text on the page."
+          ]
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Carson is one of the South Bay areas we cover from our shop in Hawthorne.",
+          "This page explains backflow prevention in plain terms and lists the services we offer here."
+        ],
+        "firstTwoSentencesWords": 30,
+        "faqQuestions": []
+      }
+    },
+    {
+      "path": "areas/el-segundo.html",
+      "type": "city",
+      "score": 43,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "fail",
+          "flags": [
+            "The first two sentences name neither \"Nassim's Plumbing\" nor a \"plumb…\" word. First two sentences: \"El Segundo is one of the South Bay areas we cover from our shop in Hawthorne. This page explains sewer line problems in plain terms and lists the services we offer here.\""
+          ],
+          "borderline": "fails one of the four proxy conditions only"
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "fail",
+          "flags": [
+            "No visible FAQ heading (for example \"Frequently asked questions\") in the main content."
+          ]
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "fail",
+          "flags": [
+            "No FAQPage JSON-LD on the page."
+          ]
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "fail",
+          "flags": [
+            "No visible \"Last updated <date>\" or \"Updated <date>\" text on the page."
+          ]
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "El Segundo is one of the South Bay areas we cover from our shop in Hawthorne.",
+          "This page explains sewer line problems in plain terms and lists the services we offer here."
+        ],
+        "firstTwoSentencesWords": 32,
+        "faqQuestions": []
+      }
+    },
+    {
+      "path": "areas/gardena.html",
+      "type": "city",
+      "score": 43,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "fail",
+          "flags": [
+            "The first two sentences name neither \"Nassim's Plumbing\" nor a \"plumb…\" word. First two sentences: \"Gardena is one of the South Bay areas we cover from our shop in Hawthorne. This page explains hydro jetting in plain terms and lists the services we offer here.\""
+          ],
+          "borderline": "fails one of the four proxy conditions only"
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "fail",
+          "flags": [
+            "No visible FAQ heading (for example \"Frequently asked questions\") in the main content."
+          ]
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "fail",
+          "flags": [
+            "No FAQPage JSON-LD on the page."
+          ]
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "fail",
+          "flags": [
+            "No visible \"Last updated <date>\" or \"Updated <date>\" text on the page."
+          ]
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Gardena is one of the South Bay areas we cover from our shop in Hawthorne.",
+          "This page explains hydro jetting in plain terms and lists the services we offer here."
+        ],
+        "firstTwoSentencesWords": 30,
+        "faqQuestions": []
+      }
+    },
+    {
+      "path": "areas/harbor-city.html",
+      "type": "city",
+      "score": 43,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "fail",
+          "flags": [
+            "The first two sentences name neither \"Nassim's Plumbing\" nor a \"plumb…\" word. First two sentences: \"Harbor City is one of the South Bay areas we cover from our shop in Hawthorne. This page explains shower valves and installation in plain terms and lists the services we offer here.\""
+          ],
+          "borderline": "fails one of the four proxy conditions only"
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "fail",
+          "flags": [
+            "No visible FAQ heading (for example \"Frequently asked questions\") in the main content."
+          ]
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "fail",
+          "flags": [
+            "No FAQPage JSON-LD on the page."
+          ]
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "fail",
+          "flags": [
+            "No visible \"Last updated <date>\" or \"Updated <date>\" text on the page."
+          ]
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Harbor City is one of the South Bay areas we cover from our shop in Hawthorne.",
+          "This page explains shower valves and installation in plain terms and lists the services we offer here."
+        ],
+        "firstTwoSentencesWords": 33,
+        "faqQuestions": []
+      }
+    },
+    {
+      "path": "areas/hawthorne.html",
+      "type": "city",
+      "score": 43,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "fail",
+          "flags": [
+            "The first two sentences name neither \"Nassim's Plumbing\" nor a \"plumb…\" word. First two sentences: \"Hawthorne is where our shop is: 4249 W 138th St #B, Hawthorne, CA 90250. This page explains slab leaks in plain terms and lists the services we offer here.\""
+          ],
+          "borderline": "fails one of the four proxy conditions only"
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "fail",
+          "flags": [
+            "No visible FAQ heading (for example \"Frequently asked questions\") in the main content."
+          ]
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "fail",
+          "flags": [
+            "No FAQPage JSON-LD on the page."
+          ]
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "fail",
+          "flags": [
+            "No visible \"Last updated <date>\" or \"Updated <date>\" text on the page."
+          ]
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Hawthorne is where our shop is: 4249 W 138th St #B, Hawthorne, CA 90250.",
+          "This page explains slab leaks in plain terms and lists the services we offer here."
+        ],
+        "firstTwoSentencesWords": 29,
+        "faqQuestions": []
+      }
+    },
+    {
+      "path": "areas/hermosa-beach.html",
+      "type": "city",
+      "score": 43,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "fail",
+          "flags": [
+            "The first two sentences name neither \"Nassim's Plumbing\" nor a \"plumb…\" word. First two sentences: \"Hermosa Beach is one of the South Bay areas we cover from our shop in Hawthorne. This page explains tankless water heaters in plain terms and lists the services we offer here.\""
+          ],
+          "borderline": "fails one of the four proxy conditions only"
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "fail",
+          "flags": [
+            "No visible FAQ heading (for example \"Frequently asked questions\") in the main content."
+          ]
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "fail",
+          "flags": [
+            "No FAQPage JSON-LD on the page."
+          ]
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "fail",
+          "flags": [
+            "No visible \"Last updated <date>\" or \"Updated <date>\" text on the page."
+          ]
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Hermosa Beach is one of the South Bay areas we cover from our shop in Hawthorne.",
+          "This page explains tankless water heaters in plain terms and lists the services we offer here."
+        ],
+        "firstTwoSentencesWords": 32,
+        "faqQuestions": []
+      }
+    },
+    {
+      "path": "areas/index.html",
+      "type": "areas-index",
+      "score": 80,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "n/a",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "n/a",
+          "flags": []
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "fail",
+          "flags": [
+            "No visible \"Last updated <date>\" or \"Updated <date>\" text on the page."
+          ]
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Nassim’s Plumbing LLC works across the South Bay, Los Angeles County, from a shop at 4249 W 138th St #B, Hawthorne, CA 90250.",
+          "Pick your area below."
+        ],
+        "firstTwoSentencesWords": 27,
+        "faqQuestions": []
+      }
+    },
+    {
+      "path": "areas/inglewood.html",
+      "type": "city",
+      "score": 43,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "fail",
+          "flags": [
+            "The first two sentences name neither \"Nassim's Plumbing\" nor a \"plumb…\" word. First two sentences: \"Inglewood is one of the South Bay areas we cover from our shop in Hawthorne. This page explains clogged drains in plain terms and lists the services we offer here.\""
+          ],
+          "borderline": "fails one of the four proxy conditions only"
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "fail",
+          "flags": [
+            "No visible FAQ heading (for example \"Frequently asked questions\") in the main content."
+          ]
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "fail",
+          "flags": [
+            "No FAQPage JSON-LD on the page."
+          ]
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "fail",
+          "flags": [
+            "No visible \"Last updated <date>\" or \"Updated <date>\" text on the page."
+          ]
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Inglewood is one of the South Bay areas we cover from our shop in Hawthorne.",
+          "This page explains clogged drains in plain terms and lists the services we offer here."
+        ],
+        "firstTwoSentencesWords": 30,
+        "faqQuestions": []
+      }
+    },
+    {
+      "path": "areas/lawndale.html",
+      "type": "city",
+      "score": 43,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "fail",
+          "flags": [
+            "The first two sentences name neither \"Nassim's Plumbing\" nor a \"plumb…\" word. First two sentences: \"Lawndale is one of the South Bay areas we cover from our shop in Hawthorne. This page explains hidden water leaks in plain terms and lists the services we offer here.\""
+          ],
+          "borderline": "fails one of the four proxy conditions only"
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "fail",
+          "flags": [
+            "No visible FAQ heading (for example \"Frequently asked questions\") in the main content."
+          ]
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "fail",
+          "flags": [
+            "No FAQPage JSON-LD on the page."
+          ]
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "fail",
+          "flags": [
+            "No visible \"Last updated <date>\" or \"Updated <date>\" text on the page."
+          ]
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Lawndale is one of the South Bay areas we cover from our shop in Hawthorne.",
+          "This page explains hidden water leaks in plain terms and lists the services we offer here."
+        ],
+        "firstTwoSentencesWords": 31,
+        "faqQuestions": []
+      }
+    },
+    {
+      "path": "areas/lomita.html",
+      "type": "city",
+      "score": 43,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "fail",
+          "flags": [
+            "The first two sentences name neither \"Nassim's Plumbing\" nor a \"plumb…\" word. First two sentences: \"Lomita is one of the South Bay areas we cover from our shop in Hawthorne. This page explains toilet problems in plain terms and lists the services we offer here.\""
+          ],
+          "borderline": "fails one of the four proxy conditions only"
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "fail",
+          "flags": [
+            "No visible FAQ heading (for example \"Frequently asked questions\") in the main content."
+          ]
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "fail",
+          "flags": [
+            "No FAQPage JSON-LD on the page."
+          ]
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "fail",
+          "flags": [
+            "No visible \"Last updated <date>\" or \"Updated <date>\" text on the page."
+          ]
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Lomita is one of the South Bay areas we cover from our shop in Hawthorne.",
+          "This page explains toilet problems in plain terms and lists the services we offer here."
+        ],
+        "firstTwoSentencesWords": 30,
+        "faqQuestions": []
+      }
+    },
+    {
+      "path": "areas/manhattan-beach.html",
+      "type": "city",
+      "score": 43,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "fail",
+          "flags": [
+            "The first two sentences name neither \"Nassim's Plumbing\" nor a \"plumb…\" word. First two sentences: \"Manhattan Beach is one of the South Bay areas we cover from our shop in Hawthorne. This page explains whole-house repiping in plain terms and lists the services we offer here.\""
+          ],
+          "borderline": "fails one of the four proxy conditions only"
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "fail",
+          "flags": [
+            "No visible FAQ heading (for example \"Frequently asked questions\") in the main content."
+          ]
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "fail",
+          "flags": [
+            "No FAQPage JSON-LD on the page."
+          ]
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "fail",
+          "flags": [
+            "No visible \"Last updated <date>\" or \"Updated <date>\" text on the page."
+          ]
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Manhattan Beach is one of the South Bay areas we cover from our shop in Hawthorne.",
+          "This page explains whole-house repiping in plain terms and lists the services we offer here."
+        ],
+        "firstTwoSentencesWords": 31,
+        "faqQuestions": []
+      }
+    },
+    {
+      "path": "areas/marina-del-rey.html",
+      "type": "city",
+      "score": 43,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "fail",
+          "flags": [],
+          "borderline": "passes on a \"plumb…\" word without the business name",
+          "overturned": {
+            "scriptStatus": "pass",
+            "by": "auditor",
+            "reason": "Says where (Marina del Rey, shop in Hawthorne) but never says who provides it: only 'we'/'our'. 'Plumbing' appears only as the explainer topic ('explains plumbing in a bathroom or kitchen remodel'); same wording as the 14 sibling city pages that fail."
+          }
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "fail",
+          "flags": [
+            "No visible FAQ heading (for example \"Frequently asked questions\") in the main content."
+          ]
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "fail",
+          "flags": [
+            "No FAQPage JSON-LD on the page."
+          ]
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "fail",
+          "flags": [
+            "No visible \"Last updated <date>\" or \"Updated <date>\" text on the page."
+          ]
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Marina del Rey is one of the South Bay areas we cover from our shop in Hawthorne.",
+          "This page explains plumbing in a bathroom or kitchen remodel in plain terms and lists the services we offer here."
+        ],
+        "firstTwoSentencesWords": 37,
+        "faqQuestions": []
+      }
+    },
+    {
+      "path": "areas/palos-verdes.html",
+      "type": "city",
+      "score": 43,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "fail",
+          "flags": [
+            "The first two sentences name neither \"Nassim's Plumbing\" nor a \"plumb…\" word. First two sentences: \"Palos Verdes is one of the South Bay areas we cover from our shop in Hawthorne. This page explains garbage disposals in plain terms and lists the services we offer here.\""
+          ],
+          "borderline": "fails one of the four proxy conditions only"
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "fail",
+          "flags": [
+            "No visible FAQ heading (for example \"Frequently asked questions\") in the main content."
+          ]
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "fail",
+          "flags": [
+            "No FAQPage JSON-LD on the page."
+          ]
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "fail",
+          "flags": [
+            "No visible \"Last updated <date>\" or \"Updated <date>\" text on the page."
+          ]
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Palos Verdes is one of the South Bay areas we cover from our shop in Hawthorne.",
+          "This page explains garbage disposals in plain terms and lists the services we offer here."
+        ],
+        "firstTwoSentencesWords": 31,
+        "faqQuestions": []
+      }
+    },
+    {
+      "path": "areas/playa-del-rey.html",
+      "type": "city",
+      "score": 43,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "fail",
+          "flags": [
+            "The first two sentences name neither \"Nassim's Plumbing\" nor a \"plumb…\" word. First two sentences: \"Playa del Rey is one of the South Bay areas we cover from our shop in Hawthorne. This page explains gas line leaks and repairs in plain terms and lists the services we offer here.\""
+          ],
+          "borderline": "fails one of the four proxy conditions only"
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "fail",
+          "flags": [
+            "No visible FAQ heading (for example \"Frequently asked questions\") in the main content."
+          ]
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "fail",
+          "flags": [
+            "No FAQPage JSON-LD on the page."
+          ]
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "fail",
+          "flags": [
+            "No visible \"Last updated <date>\" or \"Updated <date>\" text on the page."
+          ]
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Playa del Rey is one of the South Bay areas we cover from our shop in Hawthorne.",
+          "This page explains gas line leaks and repairs in plain terms and lists the services we offer here."
+        ],
+        "firstTwoSentencesWords": 35,
+        "faqQuestions": []
+      }
+    },
+    {
+      "path": "areas/redondo-beach.html",
+      "type": "city",
+      "score": 43,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "fail",
+          "flags": [
+            "The first two sentences name neither \"Nassim's Plumbing\" nor a \"plumb…\" word. First two sentences: \"Redondo Beach is one of the South Bay areas we cover from our shop in Hawthorne. This page explains tank water heaters in plain terms and lists the services we offer here.\""
+          ],
+          "borderline": "fails one of the four proxy conditions only"
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "fail",
+          "flags": [
+            "No visible FAQ heading (for example \"Frequently asked questions\") in the main content."
+          ]
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "fail",
+          "flags": [
+            "No FAQPage JSON-LD on the page."
+          ]
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "fail",
+          "flags": [
+            "No visible \"Last updated <date>\" or \"Updated <date>\" text on the page."
+          ]
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Redondo Beach is one of the South Bay areas we cover from our shop in Hawthorne.",
+          "This page explains tank water heaters in plain terms and lists the services we offer here."
+        ],
+        "firstTwoSentencesWords": 32,
+        "faqQuestions": []
+      }
+    },
+    {
+      "path": "areas/torrance.html",
+      "type": "city",
+      "score": 43,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "fail",
+          "flags": [],
+          "borderline": "passes on a \"plumb…\" word without the business name",
+          "overturned": {
+            "scriptStatus": "pass",
+            "by": "auditor",
+            "reason": "Says where (Torrance, shop in Hawthorne) but never says who provides it: only 'we'/'our'. 'Plumbing' appears as the topic of an explainer ('explains plumbing emergencies'), not as the provider; same wording as the 14 sibling city pages that fail."
+          }
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "fail",
+          "flags": [
+            "No visible FAQ heading (for example \"Frequently asked questions\") in the main content."
+          ]
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "fail",
+          "flags": [
+            "No FAQPage JSON-LD on the page."
+          ]
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "fail",
+          "flags": [
+            "No visible \"Last updated <date>\" or \"Updated <date>\" text on the page."
+          ]
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Torrance is one of the South Bay areas we cover from our shop in Hawthorne.",
+          "This page explains plumbing emergencies in plain terms and lists the services we offer here."
+        ],
+        "firstTwoSentencesWords": 30,
+        "faqQuestions": []
+      }
+    },
+    {
+      "path": "areas/westchester.html",
+      "type": "city",
+      "score": 43,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "fail",
+          "flags": [
+            "The first two sentences name neither \"Nassim's Plumbing\" nor a \"plumb…\" word. First two sentences: \"Westchester is one of the South Bay areas we cover from our shop in Hawthorne. This page explains boilers and hydronic heating in plain terms and lists the services we offer here.\""
+          ],
+          "borderline": "fails one of the four proxy conditions only"
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "fail",
+          "flags": [
+            "No visible FAQ heading (for example \"Frequently asked questions\") in the main content."
+          ]
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "fail",
+          "flags": [
+            "No FAQPage JSON-LD on the page."
+          ]
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "fail",
+          "flags": [
+            "No visible \"Last updated <date>\" or \"Updated <date>\" text on the page."
+          ]
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Westchester is one of the South Bay areas we cover from our shop in Hawthorne.",
+          "This page explains boilers and hydronic heating in plain terms and lists the services we offer here."
+        ],
+        "firstTwoSentencesWords": 32,
+        "faqQuestions": []
+      }
+    },
+    {
+      "path": "index.html",
+      "type": "home",
+      "score": 20,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "fail",
+          "flags": [
+            "The first two sentences do not name a served city or \"South Bay\". First two sentences: \"Every job starts at the source — the main, the meter, the pressure that everything downstream depends on. Copper, PEX and cast iron.\"",
+            "The first two sentences name neither \"Nassim's Plumbing\" nor a \"plumb…\" word."
+          ]
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "fail",
+          "flags": [
+            "\"Nassim's Plumbing\" does not appear in the main content (the nav, footer and NAP block do not count)."
+          ]
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "n/a",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "n/a",
+          "flags": []
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "fail",
+          "flags": [
+            "Unsourced figure \"24 Hour\" in: \"24 Hour emergency line\""
+          ]
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "fail",
+          "flags": [
+            "No visible \"Last updated <date>\" or \"Updated <date>\" text on the page."
+          ]
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Every job starts at the source — the main, the meter, the pressure that everything downstream depends on.",
+          "Copper, PEX and cast iron."
+        ],
+        "firstTwoSentencesWords": 22,
+        "faqQuestions": []
+      }
+    },
+    {
+      "path": "services/backflow-prevention.html",
+      "type": "service",
+      "score": 29,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "fail",
+          "flags": [
+            "The first two sentences do not name the service (\"Backflow Prevention\"). First two sentences: \"Assembly testing, repair and replacement so the potable supply stays potable — and so your annual notice gets answered on time. A backflow assembly is the one device standing between an irrigation, boiler or process line and the drinking water in the building.\"",
+            "The first two sentences name neither \"Nassim's Plumbing\" nor a \"plumb…\" word (apart from the service name)."
+          ]
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "fail",
+          "flags": [
+            "\"Nassim's Plumbing\" does not appear in the main content (the nav, footer and NAP block do not count)."
+          ]
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "fail",
+          "flags": [
+            "No visible FAQ heading (for example \"Frequently asked questions\") in the main content."
+          ]
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "fail",
+          "flags": [
+            "No FAQPage JSON-LD on the page."
+          ]
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "fail",
+          "flags": [
+            "No visible \"Last updated <date>\" or \"Updated <date>\" text on the page."
+          ]
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Assembly testing, repair and replacement so the potable supply stays potable — and so your annual notice gets answered on time.",
+          "A backflow assembly is the one device standing between an irrigation, boiler or process line and the drinking water in the building."
+        ],
+        "firstTwoSentencesWords": 42,
+        "faqQuestions": []
+      }
+    },
+    {
+      "path": "services/bathroom-kitchen-remodeling.html",
+      "type": "service",
+      "score": 29,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "fail",
+          "flags": [
+            "The first two sentences do not name the service (\"Bathroom & Kitchen Remodeling\"). First two sentences: \"The plumbing half of your remodel — rough-in, inspection and trim, sequenced so we are never the trade holding everyone else up. On a remodel, plumbing is mostly a scheduling problem.\""
+          ],
+          "borderline": "fails one of the four proxy conditions only"
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "fail",
+          "flags": [
+            "\"Nassim's Plumbing\" does not appear in the main content (the nav, footer and NAP block do not count)."
+          ]
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "fail",
+          "flags": [
+            "No visible FAQ heading (for example \"Frequently asked questions\") in the main content."
+          ]
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "fail",
+          "flags": [
+            "No FAQPage JSON-LD on the page."
+          ]
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "fail",
+          "flags": [
+            "No visible \"Last updated <date>\" or \"Updated <date>\" text on the page."
+          ]
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "The plumbing half of your remodel — rough-in, inspection and trim, sequenced so we are never the trade holding everyone else up.",
+          "On a remodel, plumbing is mostly a scheduling problem."
+        ],
+        "firstTwoSentencesWords": 30,
+        "faqQuestions": []
+      }
+    },
+    {
+      "path": "services/boiler-repair.html",
+      "type": "service",
+      "score": 29,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "fail",
+          "flags": [
+            "The first two sentences do not name the service (\"Boiler Repair & Install\"). First two sentences: \"Hydronic heating and domestic hot water — circulators, zone valves, expansion and controls, diagnosed properly rather than swapped hopefully. Boiler faults are usually a system problem wearing a boiler costume.\"",
+            "The first two sentences name neither \"Nassim's Plumbing\" nor a \"plumb…\" word (apart from the service name)."
+          ]
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "fail",
+          "flags": [
+            "\"Nassim's Plumbing\" does not appear in the main content (the nav, footer and NAP block do not count)."
+          ]
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "fail",
+          "flags": [
+            "No visible FAQ heading (for example \"Frequently asked questions\") in the main content."
+          ]
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "fail",
+          "flags": [
+            "No FAQPage JSON-LD on the page."
+          ]
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "fail",
+          "flags": [
+            "No visible \"Last updated <date>\" or \"Updated <date>\" text on the page."
+          ]
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Hydronic heating and domestic hot water — circulators, zone valves, expansion and controls, diagnosed properly rather than swapped hopefully.",
+          "Boiler faults are usually a system problem wearing a boiler costume."
+        ],
+        "firstTwoSentencesWords": 29,
+        "faqQuestions": []
+      }
+    },
+    {
+      "path": "services/commercial-plumbing.html",
+      "type": "service",
+      "score": 29,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "fail",
+          "flags": [
+            "The first two sentences do not name the service (\"Commercial Plumbing\"). First two sentences: \"Restaurants, retail, offices and multi-unit residential — scheduled around your trading hours instead of across them. Commercial work is judged on downtime more than anything else.\"",
+            "The first two sentences name neither \"Nassim's Plumbing\" nor a \"plumb…\" word (apart from the service name)."
+          ]
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "fail",
+          "flags": [
+            "\"Nassim's Plumbing\" does not appear in the main content (the nav, footer and NAP block do not count)."
+          ]
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "fail",
+          "flags": [
+            "No visible FAQ heading (for example \"Frequently asked questions\") in the main content."
+          ]
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "fail",
+          "flags": [
+            "No FAQPage JSON-LD on the page."
+          ]
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "fail",
+          "flags": [
+            "No visible \"Last updated <date>\" or \"Updated <date>\" text on the page."
+          ]
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Restaurants, retail, offices and multi-unit residential — scheduled around your trading hours instead of across them.",
+          "Commercial work is judged on downtime more than anything else."
+        ],
+        "firstTwoSentencesWords": 25,
+        "faqQuestions": []
+      }
+    },
+    {
+      "path": "services/drain-cleaning.html",
+      "type": "service",
+      "score": 29,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "fail",
+          "flags": [
+            "The first two sentences do not name the service (\"Drain Cleaning\"). First two sentences: \"Kitchen, bath, laundry or main line. We clear it, then tell you honestly whether it was a one-off or the start of a pattern.\"",
+            "The first two sentences name neither \"Nassim's Plumbing\" nor a \"plumb…\" word (apart from the service name)."
+          ]
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "fail",
+          "flags": [
+            "\"Nassim's Plumbing\" does not appear in the main content (the nav, footer and NAP block do not count)."
+          ]
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "fail",
+          "flags": [
+            "No visible FAQ heading (for example \"Frequently asked questions\") in the main content."
+          ]
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "fail",
+          "flags": [
+            "No FAQPage JSON-LD on the page."
+          ]
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "fail",
+          "flags": [
+            "No visible \"Last updated <date>\" or \"Updated <date>\" text on the page."
+          ]
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Kitchen, bath, laundry or main line.",
+          "We clear it, then tell you honestly whether it was a one-off or the start of a pattern."
+        ],
+        "firstTwoSentencesWords": 24,
+        "faqQuestions": []
+      }
+    },
+    {
+      "path": "services/emergency-plumbing.html",
+      "type": "service",
+      "score": 29,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "fail",
+          "flags": [
+            "The first two sentences do not name the service (\"Emergency Plumbing\"). First two sentences: \"Burst supply line, backed-up main, water where water should not be. Call and we will get the shut-off closed first, then give you a real plan.\"",
+            "The first two sentences name neither \"Nassim's Plumbing\" nor a \"plumb…\" word (apart from the service name)."
+          ]
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "fail",
+          "flags": [
+            "\"Nassim's Plumbing\" does not appear in the main content (the nav, footer and NAP block do not count)."
+          ]
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "fail",
+          "flags": [
+            "No visible FAQ heading (for example \"Frequently asked questions\") in the main content."
+          ]
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "fail",
+          "flags": [
+            "No FAQPage JSON-LD on the page."
+          ]
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "fail",
+          "flags": [
+            "No visible \"Last updated <date>\" or \"Updated <date>\" text on the page."
+          ]
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Burst supply line, backed-up main, water where water should not be.",
+          "Call and we will get the shut-off closed first, then give you a real plan."
+        ],
+        "firstTwoSentencesWords": 26,
+        "faqQuestions": []
+      }
+    },
+    {
+      "path": "services/garbage-disposal.html",
+      "type": "service",
+      "score": 29,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "fail",
+          "flags": [
+            "The first two sentences do not name the service (\"Garbage Disposal Installation\"). First two sentences: \"Jammed, humming, leaking or simply done. Replaced properly with the drain arrangement corrected rather than reused as-is.\"",
+            "The first two sentences name neither \"Nassim's Plumbing\" nor a \"plumb…\" word (apart from the service name)."
+          ]
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "fail",
+          "flags": [
+            "\"Nassim's Plumbing\" does not appear in the main content (the nav, footer and NAP block do not count)."
+          ]
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "fail",
+          "flags": [
+            "No visible FAQ heading (for example \"Frequently asked questions\") in the main content."
+          ]
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "fail",
+          "flags": [
+            "No FAQPage JSON-LD on the page."
+          ]
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "fail",
+          "flags": [
+            "No visible \"Last updated <date>\" or \"Updated <date>\" text on the page."
+          ]
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Jammed, humming, leaking or simply done.",
+          "Replaced properly with the drain arrangement corrected rather than reused as-is."
+        ],
+        "firstTwoSentencesWords": 17,
+        "faqQuestions": []
+      }
+    },
+    {
+      "path": "services/gas-line-repair.html",
+      "type": "service",
+      "score": 29,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "fail",
+          "flags": [
+            "The first two sentences do not name the service (\"Gas Line Repair\"). First two sentences: \"Leak testing, repair and new runs for ranges, dryers, heaters, fire pits and generators — pressure tested and inspected. Gas work is not the place for approximation.\"",
+            "The first two sentences name neither \"Nassim's Plumbing\" nor a \"plumb…\" word (apart from the service name)."
+          ]
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "fail",
+          "flags": [
+            "\"Nassim's Plumbing\" does not appear in the main content (the nav, footer and NAP block do not count)."
+          ]
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "fail",
+          "flags": [
+            "No visible FAQ heading (for example \"Frequently asked questions\") in the main content."
+          ]
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "fail",
+          "flags": [
+            "No FAQPage JSON-LD on the page."
+          ]
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "fail",
+          "flags": [
+            "No visible \"Last updated <date>\" or \"Updated <date>\" text on the page."
+          ]
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Leak testing, repair and new runs for ranges, dryers, heaters, fire pits and generators — pressure tested and inspected.",
+          "Gas work is not the place for approximation."
+        ],
+        "firstTwoSentencesWords": 26,
+        "faqQuestions": []
+      }
+    },
+    {
+      "path": "services/hydro-jetting.html",
+      "type": "service",
+      "score": 29,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "fail",
+          "flags": [
+            "The first two sentences do not name the service (\"Hydro Jetting\"). First two sentences: \"A cable punches a hole through the blockage. A jetter scrubs the pipe back to its actual diameter.\"",
+            "The first two sentences name neither \"Nassim's Plumbing\" nor a \"plumb…\" word (apart from the service name)."
+          ]
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "fail",
+          "flags": [
+            "\"Nassim's Plumbing\" does not appear in the main content (the nav, footer and NAP block do not count)."
+          ]
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "fail",
+          "flags": [
+            "No visible FAQ heading (for example \"Frequently asked questions\") in the main content."
+          ]
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "fail",
+          "flags": [
+            "No FAQPage JSON-LD on the page."
+          ]
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "fail",
+          "flags": [
+            "No visible \"Last updated <date>\" or \"Updated <date>\" text on the page."
+          ]
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "A cable punches a hole through the blockage.",
+          "A jetter scrubs the pipe back to its actual diameter."
+        ],
+        "firstTwoSentencesWords": 18,
+        "faqQuestions": []
+      }
+    },
+    {
+      "path": "services/index.html",
+      "type": "services-index",
+      "score": 40,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "fail",
+          "flags": [],
+          "borderline": "passes on a \"plumb…\" word without the business name",
+          "overturned": {
+            "scriptStatus": "pass",
+            "by": "auditor",
+            "reason": "Says what (residential and light commercial plumbing) and where (South Bay cities) but not who provides it: no business name, only 'we'. Meets the proxy on the word 'plumbing' alone."
+          }
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "fail",
+          "flags": [
+            "\"Nassim's Plumbing\" does not appear in the main content (the nav, footer and NAP block do not count)."
+          ]
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "n/a",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "n/a",
+          "flags": []
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "fail",
+          "flags": [
+            "No visible \"Last updated <date>\" or \"Updated <date>\" text on the page."
+          ]
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Residential and light commercial plumbing across the South Bay — Torrance, Inglewood, El Segundo, Gardena, the beach cities and everywhere between.",
+          "Pick the one that sounds like your problem, or call and describe it and we will work out which it is."
+        ],
+        "firstTwoSentencesWords": 41,
+        "faqQuestions": []
+      }
+    },
+    {
+      "path": "services/repiping.html",
+      "type": "service",
+      "score": 29,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "fail",
+          "flags": [
+            "The first two sentences do not name the service (\"Repiping\"). First two sentences: \"When the old galvanized has run out of road. Planned in sequence so you are never without water overnight.\"",
+            "The first two sentences name neither \"Nassim's Plumbing\" nor a \"plumb…\" word (apart from the service name)."
+          ]
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "fail",
+          "flags": [
+            "\"Nassim's Plumbing\" does not appear in the main content (the nav, footer and NAP block do not count)."
+          ]
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "fail",
+          "flags": [
+            "No visible FAQ heading (for example \"Frequently asked questions\") in the main content."
+          ]
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "fail",
+          "flags": [
+            "No FAQPage JSON-LD on the page."
+          ]
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "fail",
+          "flags": [
+            "No visible \"Last updated <date>\" or \"Updated <date>\" text on the page."
+          ]
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "When the old galvanized has run out of road.",
+          "Planned in sequence so you are never without water overnight."
+        ],
+        "firstTwoSentencesWords": 19,
+        "faqQuestions": []
+      }
+    },
+    {
+      "path": "services/service-agreements.html",
+      "type": "service",
+      "score": 29,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "fail",
+          "flags": [
+            "The first two sentences do not name the service (\"Service Agreements\"). First two sentences: \"Scheduled maintenance for homes and buildings, so the things that fail predictably get caught on a Tuesday instead of a holiday weekend. Almost nothing in a plumbing system fails without warning.\""
+          ],
+          "borderline": "fails one of the four proxy conditions only"
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "fail",
+          "flags": [
+            "\"Nassim's Plumbing\" does not appear in the main content (the nav, footer and NAP block do not count)."
+          ]
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "fail",
+          "flags": [
+            "No visible FAQ heading (for example \"Frequently asked questions\") in the main content."
+          ]
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "fail",
+          "flags": [
+            "No FAQPage JSON-LD on the page."
+          ]
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "fail",
+          "flags": [
+            "No visible \"Last updated <date>\" or \"Updated <date>\" text on the page."
+          ]
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Scheduled maintenance for homes and buildings, so the things that fail predictably get caught on a Tuesday instead of a holiday weekend.",
+          "Almost nothing in a plumbing system fails without warning."
+        ],
+        "firstTwoSentencesWords": 31,
+        "faqQuestions": []
+      }
+    },
+    {
+      "path": "services/sewer-line-repair.html",
+      "type": "service",
+      "score": 29,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "fail",
+          "flags": [
+            "The first two sentences do not name the service (\"Sewer Line Repair & Replacement\"). First two sentences: \"When the trouble is past the cleanout, guessing gets expensive fast. We put a camera down the line and show you the footage before anybody digs.\"",
+            "The first two sentences name neither \"Nassim's Plumbing\" nor a \"plumb…\" word (apart from the service name)."
+          ]
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "fail",
+          "flags": [
+            "\"Nassim's Plumbing\" does not appear in the main content (the nav, footer and NAP block do not count)."
+          ]
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "fail",
+          "flags": [
+            "No visible FAQ heading (for example \"Frequently asked questions\") in the main content."
+          ]
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "fail",
+          "flags": [
+            "No FAQPage JSON-LD on the page."
+          ]
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "fail",
+          "flags": [
+            "No visible \"Last updated <date>\" or \"Updated <date>\" text on the page."
+          ]
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "When the trouble is past the cleanout, guessing gets expensive fast.",
+          "We put a camera down the line and show you the footage before anybody digs."
+        ],
+        "firstTwoSentencesWords": 26,
+        "faqQuestions": []
+      }
+    },
+    {
+      "path": "services/shower-installation.html",
+      "type": "service",
+      "score": 29,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "fail",
+          "flags": [
+            "The first two sentences do not name the service (\"Shower Installation\"). First two sentences: \"Valve swaps, full rough-ins and pan work — done to code, pressure tested, and coordinated around the rest of your build. Most shower complaints trace back to the valve rather than the head.\"",
+            "The first two sentences name neither \"Nassim's Plumbing\" nor a \"plumb…\" word (apart from the service name)."
+          ]
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "fail",
+          "flags": [
+            "\"Nassim's Plumbing\" does not appear in the main content (the nav, footer and NAP block do not count)."
+          ]
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "fail",
+          "flags": [
+            "No visible FAQ heading (for example \"Frequently asked questions\") in the main content."
+          ]
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "fail",
+          "flags": [
+            "No FAQPage JSON-LD on the page."
+          ]
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "fail",
+          "flags": [
+            "No visible \"Last updated <date>\" or \"Updated <date>\" text on the page."
+          ]
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Valve swaps, full rough-ins and pan work — done to code, pressure tested, and coordinated around the rest of your build.",
+          "Most shower complaints trace back to the valve rather than the head."
+        ],
+        "firstTwoSentencesWords": 32,
+        "faqQuestions": []
+      }
+    },
+    {
+      "path": "services/slab-leak-repair.html",
+      "type": "service",
+      "score": 29,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "fail",
+          "flags": [
+            "The first two sentences do not name the service (\"Slab Leak Repair\"). First two sentences: \"A pressurised line failing under a concrete slab. Located precisely, then repaired, re-routed or repiped — whichever actually makes sense for your house.\"",
+            "The first two sentences name neither \"Nassim's Plumbing\" nor a \"plumb…\" word (apart from the service name)."
+          ]
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "fail",
+          "flags": [
+            "\"Nassim's Plumbing\" does not appear in the main content (the nav, footer and NAP block do not count)."
+          ]
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "fail",
+          "flags": [
+            "No visible FAQ heading (for example \"Frequently asked questions\") in the main content."
+          ]
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "fail",
+          "flags": [
+            "No FAQPage JSON-LD on the page."
+          ]
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "fail",
+          "flags": [
+            "No visible \"Last updated <date>\" or \"Updated <date>\" text on the page."
+          ]
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "A pressurised line failing under a concrete slab.",
+          "Located precisely, then repaired, re-routed or repiped — whichever actually makes sense for your house."
+        ],
+        "firstTwoSentencesWords": 22,
+        "faqQuestions": []
+      }
+    },
+    {
+      "path": "services/tankless-water-heaters.html",
+      "type": "service",
+      "score": 29,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "fail",
+          "flags": [
+            "The first two sentences do not name the service (\"Tankless Water Heaters\"). First two sentences: \"Endless hot water and a smaller footprint — when the gas line and venting can actually support it. We check that first, not after.\"",
+            "The first two sentences name neither \"Nassim's Plumbing\" nor a \"plumb…\" word (apart from the service name)."
+          ]
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "fail",
+          "flags": [
+            "\"Nassim's Plumbing\" does not appear in the main content (the nav, footer and NAP block do not count)."
+          ]
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "fail",
+          "flags": [
+            "No visible FAQ heading (for example \"Frequently asked questions\") in the main content."
+          ]
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "fail",
+          "flags": [
+            "No FAQPage JSON-LD on the page."
+          ]
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "fail",
+          "flags": [
+            "No visible \"Last updated <date>\" or \"Updated <date>\" text on the page."
+          ]
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Endless hot water and a smaller footprint — when the gas line and venting can actually support it.",
+          "We check that first, not after."
+        ],
+        "firstTwoSentencesWords": 23,
+        "faqQuestions": []
+      }
+    },
+    {
+      "path": "services/toilet-repair.html",
+      "type": "service",
+      "score": 29,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "fail",
+          "flags": [
+            "The first two sentences do not name the service (\"Toilet Repair & Installation\"). First two sentences: \"Running fills, weak flushes, rocking bowls and wax seal leaks — plus clean replacement when the fixture is not worth saving. A running toilet is the quietest expensive thing in a house.\"",
+            "The first two sentences name neither \"Nassim's Plumbing\" nor a \"plumb…\" word (apart from the service name)."
+          ]
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "fail",
+          "flags": [
+            "\"Nassim's Plumbing\" does not appear in the main content (the nav, footer and NAP block do not count)."
+          ]
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "fail",
+          "flags": [
+            "No visible FAQ heading (for example \"Frequently asked questions\") in the main content."
+          ]
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "fail",
+          "flags": [
+            "No FAQPage JSON-LD on the page."
+          ]
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "fail",
+          "flags": [
+            "No visible \"Last updated <date>\" or \"Updated <date>\" text on the page."
+          ]
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Running fills, weak flushes, rocking bowls and wax seal leaks — plus clean replacement when the fixture is not worth saving.",
+          "A running toilet is the quietest expensive thing in a house."
+        ],
+        "firstTwoSentencesWords": 31,
+        "faqQuestions": []
+      }
+    },
+    {
+      "path": "services/water-filtration.html",
+      "type": "service",
+      "score": 29,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "fail",
+          "flags": [
+            "The first two sentences do not name the service (\"Water Filtration\"). First two sentences: \"Under-sink and whole-house treatment, specified from what is actually in your water rather than from a catalogue. Filtration only works if it is matched to the problem.\"",
+            "The first two sentences name neither \"Nassim's Plumbing\" nor a \"plumb…\" word (apart from the service name)."
+          ]
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "fail",
+          "flags": [
+            "\"Nassim's Plumbing\" does not appear in the main content (the nav, footer and NAP block do not count)."
+          ]
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "fail",
+          "flags": [
+            "No visible FAQ heading (for example \"Frequently asked questions\") in the main content."
+          ]
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "fail",
+          "flags": [
+            "No FAQPage JSON-LD on the page."
+          ]
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "fail",
+          "flags": [
+            "No visible \"Last updated <date>\" or \"Updated <date>\" text on the page."
+          ]
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Under-sink and whole-house treatment, specified from what is actually in your water rather than from a catalogue.",
+          "Filtration only works if it is matched to the problem."
+        ],
+        "firstTwoSentencesWords": 27,
+        "faqQuestions": []
+      }
+    },
+    {
+      "path": "services/water-heaters.html",
+      "type": "service",
+      "score": 29,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "fail",
+          "flags": [
+            "The first two sentences do not name the service (\"Water Heaters\"). First two sentences: \"Repaired, flushed or replaced — with the venting, seismic strapping and expansion control done the way code actually requires. Most tank heaters give warning before they fail outright: longer recovery, rumbling from sediment, rusty hot water, a weeping fitting.\"",
+            "The first two sentences name neither \"Nassim's Plumbing\" nor a \"plumb…\" word (apart from the service name)."
+          ]
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "fail",
+          "flags": [
+            "\"Nassim's Plumbing\" does not appear in the main content (the nav, footer and NAP block do not count)."
+          ]
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "fail",
+          "flags": [
+            "No visible FAQ heading (for example \"Frequently asked questions\") in the main content."
+          ]
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "fail",
+          "flags": [
+            "No FAQPage JSON-LD on the page."
+          ]
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "fail",
+          "flags": [
+            "No visible \"Last updated <date>\" or \"Updated <date>\" text on the page."
+          ]
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Repaired, flushed or replaced — with the venting, seismic strapping and expansion control done the way code actually requires.",
+          "Most tank heaters give warning before they fail outright: longer recovery, rumbling from sediment, rusty hot water, a weeping fitting."
+        ],
+        "firstTwoSentencesWords": 38,
+        "faqQuestions": []
+      }
+    },
+    {
+      "path": "services/water-leak-detection.html",
+      "type": "service",
+      "score": 29,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "fail",
+          "flags": [
+            "The first two sentences do not name the service (\"Water Leak Detection\"). First two sentences: \"The stain on the ceiling is rarely above the leak. We locate the source properly so the repair is one small opening instead of four exploratory ones.\"",
+            "The first two sentences name neither \"Nassim's Plumbing\" nor a \"plumb…\" word (apart from the service name)."
+          ]
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "fail",
+          "flags": [
+            "\"Nassim's Plumbing\" does not appear in the main content (the nav, footer and NAP block do not count)."
+          ]
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "fail",
+          "flags": [
+            "No visible FAQ heading (for example \"Frequently asked questions\") in the main content."
+          ]
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "fail",
+          "flags": [
+            "No FAQPage JSON-LD on the page."
+          ]
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "fail",
+          "flags": [
+            "No visible \"Last updated <date>\" or \"Updated <date>\" text on the page."
+          ]
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "The stain on the ceiling is rarely above the leak.",
+          "We locate the source properly so the repair is one small opening instead of four exploratory ones."
+        ],
+        "firstTwoSentencesWords": 27,
+        "faqQuestions": []
+      }
+    },
+    {
+      "path": "services/water-softeners.html",
+      "type": "service",
+      "score": 29,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "fail",
+          "flags": [
+            "The first two sentences do not name the service (\"Water Softeners\"). First two sentences: \"Hard water quietly shortens the life of every heater, valve and cartridge in the house. Softening is maintenance you do once.\"",
+            "The first two sentences name neither \"Nassim's Plumbing\" nor a \"plumb…\" word (apart from the service name)."
+          ]
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "fail",
+          "flags": [
+            "\"Nassim's Plumbing\" does not appear in the main content (the nav, footer and NAP block do not count)."
+          ]
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "fail",
+          "flags": [
+            "No visible FAQ heading (for example \"Frequently asked questions\") in the main content."
+          ]
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "fail",
+          "flags": [
+            "No FAQPage JSON-LD on the page."
+          ]
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "fail",
+          "flags": [
+            "No visible \"Last updated <date>\" or \"Updated <date>\" text on the page."
+          ]
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Hard water quietly shortens the life of every heater, valve and cartridge in the house.",
+          "Softening is maintenance you do once."
+        ],
+        "firstTwoSentencesWords": 21,
+        "faqQuestions": []
+      }
+    }
+  ],
+  "summary": {
+    "itemsTotal": 7,
+    "itemsPassed": 1,
+    "score": 14,
+    "averagePageScore": 36,
+    "items": [
+      {
+        "id": 1,
+        "name": "Direct answer in the first two sentences",
+        "status": "fail",
+        "applies": 39,
+        "failing": [
+          "areas/carson.html",
+          "areas/el-segundo.html",
+          "areas/gardena.html",
+          "areas/harbor-city.html",
+          "areas/hawthorne.html",
+          "areas/hermosa-beach.html",
+          "areas/inglewood.html",
+          "areas/lawndale.html",
+          "areas/lomita.html",
+          "areas/manhattan-beach.html",
+          "areas/marina-del-rey.html",
+          "areas/palos-verdes.html",
+          "areas/playa-del-rey.html",
+          "areas/redondo-beach.html",
+          "areas/torrance.html",
+          "areas/westchester.html",
+          "index.html",
+          "services/backflow-prevention.html",
+          "services/bathroom-kitchen-remodeling.html",
+          "services/boiler-repair.html",
+          "services/commercial-plumbing.html",
+          "services/drain-cleaning.html",
+          "services/emergency-plumbing.html",
+          "services/garbage-disposal.html",
+          "services/gas-line-repair.html",
+          "services/hydro-jetting.html",
+          "services/index.html",
+          "services/repiping.html",
+          "services/service-agreements.html",
+          "services/sewer-line-repair.html",
+          "services/shower-installation.html",
+          "services/slab-leak-repair.html",
+          "services/tankless-water-heaters.html",
+          "services/toilet-repair.html",
+          "services/water-filtration.html",
+          "services/water-heaters.html",
+          "services/water-leak-detection.html",
+          "services/water-softeners.html"
+        ]
+      },
+      {
+        "id": 2,
+        "name": "Business, service and city named plainly",
+        "status": "fail",
+        "applies": 39,
+        "failing": [
+          "index.html",
+          "services/backflow-prevention.html",
+          "services/bathroom-kitchen-remodeling.html",
+          "services/boiler-repair.html",
+          "services/commercial-plumbing.html",
+          "services/drain-cleaning.html",
+          "services/emergency-plumbing.html",
+          "services/garbage-disposal.html",
+          "services/gas-line-repair.html",
+          "services/hydro-jetting.html",
+          "services/index.html",
+          "services/repiping.html",
+          "services/service-agreements.html",
+          "services/sewer-line-repair.html",
+          "services/shower-installation.html",
+          "services/slab-leak-repair.html",
+          "services/tankless-water-heaters.html",
+          "services/toilet-repair.html",
+          "services/water-filtration.html",
+          "services/water-heaters.html",
+          "services/water-leak-detection.html",
+          "services/water-softeners.html"
+        ]
+      },
+      {
+        "id": 3,
+        "name": "FAQ section with real customer questions",
+        "status": "fail",
+        "applies": 36,
+        "failing": [
+          "areas/carson.html",
+          "areas/el-segundo.html",
+          "areas/gardena.html",
+          "areas/harbor-city.html",
+          "areas/hawthorne.html",
+          "areas/hermosa-beach.html",
+          "areas/inglewood.html",
+          "areas/lawndale.html",
+          "areas/lomita.html",
+          "areas/manhattan-beach.html",
+          "areas/marina-del-rey.html",
+          "areas/palos-verdes.html",
+          "areas/playa-del-rey.html",
+          "areas/redondo-beach.html",
+          "areas/torrance.html",
+          "areas/westchester.html",
+          "services/backflow-prevention.html",
+          "services/bathroom-kitchen-remodeling.html",
+          "services/boiler-repair.html",
+          "services/commercial-plumbing.html",
+          "services/drain-cleaning.html",
+          "services/emergency-plumbing.html",
+          "services/garbage-disposal.html",
+          "services/gas-line-repair.html",
+          "services/hydro-jetting.html",
+          "services/repiping.html",
+          "services/service-agreements.html",
+          "services/sewer-line-repair.html",
+          "services/shower-installation.html",
+          "services/slab-leak-repair.html",
+          "services/tankless-water-heaters.html",
+          "services/toilet-repair.html",
+          "services/water-filtration.html",
+          "services/water-heaters.html",
+          "services/water-leak-detection.html",
+          "services/water-softeners.html"
+        ]
+      },
+      {
+        "id": 4,
+        "name": "FAQ schema matches the visible FAQ",
+        "status": "fail",
+        "applies": 36,
+        "failing": [
+          "areas/carson.html",
+          "areas/el-segundo.html",
+          "areas/gardena.html",
+          "areas/harbor-city.html",
+          "areas/hawthorne.html",
+          "areas/hermosa-beach.html",
+          "areas/inglewood.html",
+          "areas/lawndale.html",
+          "areas/lomita.html",
+          "areas/manhattan-beach.html",
+          "areas/marina-del-rey.html",
+          "areas/palos-verdes.html",
+          "areas/playa-del-rey.html",
+          "areas/redondo-beach.html",
+          "areas/torrance.html",
+          "areas/westchester.html",
+          "services/backflow-prevention.html",
+          "services/bathroom-kitchen-remodeling.html",
+          "services/boiler-repair.html",
+          "services/commercial-plumbing.html",
+          "services/drain-cleaning.html",
+          "services/emergency-plumbing.html",
+          "services/garbage-disposal.html",
+          "services/gas-line-repair.html",
+          "services/hydro-jetting.html",
+          "services/repiping.html",
+          "services/service-agreements.html",
+          "services/sewer-line-repair.html",
+          "services/shower-installation.html",
+          "services/slab-leak-repair.html",
+          "services/tankless-water-heaters.html",
+          "services/toilet-repair.html",
+          "services/water-filtration.html",
+          "services/water-heaters.html",
+          "services/water-leak-detection.html",
+          "services/water-softeners.html"
+        ]
+      },
+      {
+        "id": 5,
+        "name": "No unsourced statistic",
+        "status": "fail",
+        "applies": 39,
+        "failing": [
+          "index.html"
+        ]
+      },
+      {
+        "id": 6,
+        "name": "Visible last-updated date",
+        "status": "fail",
+        "applies": 39,
+        "failing": [
+          "areas/carson.html",
+          "areas/el-segundo.html",
+          "areas/gardena.html",
+          "areas/harbor-city.html",
+          "areas/hawthorne.html",
+          "areas/hermosa-beach.html",
+          "areas/index.html",
+          "areas/inglewood.html",
+          "areas/lawndale.html",
+          "areas/lomita.html",
+          "areas/manhattan-beach.html",
+          "areas/marina-del-rey.html",
+          "areas/palos-verdes.html",
+          "areas/playa-del-rey.html",
+          "areas/redondo-beach.html",
+          "areas/torrance.html",
+          "areas/westchester.html",
+          "index.html",
+          "services/backflow-prevention.html",
+          "services/bathroom-kitchen-remodeling.html",
+          "services/boiler-repair.html",
+          "services/commercial-plumbing.html",
+          "services/drain-cleaning.html",
+          "services/emergency-plumbing.html",
+          "services/garbage-disposal.html",
+          "services/gas-line-repair.html",
+          "services/hydro-jetting.html",
+          "services/index.html",
+          "services/repiping.html",
+          "services/service-agreements.html",
+          "services/sewer-line-repair.html",
+          "services/shower-installation.html",
+          "services/slab-leak-repair.html",
+          "services/tankless-water-heaters.html",
+          "services/toilet-repair.html",
+          "services/water-filtration.html",
+          "services/water-heaters.html",
+          "services/water-leak-detection.html",
+          "services/water-softeners.html"
+        ]
+      },
+      {
+        "id": 7,
+        "name": "No vague filler",
+        "status": "pass",
+        "applies": 39,
+        "failing": []
+      }
+    ]
+  }
+}

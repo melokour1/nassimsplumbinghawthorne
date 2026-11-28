@@ -115,6 +115,12 @@ A real report from the good fixture is in `examples/`.
 - `scripts/site-terms.json` - business name, cities and service names the
   audit looks for, copied from `AGENTS.md`. Update it when `AGENTS.md` changes.
 - `scripts/filler-phrases.json` - the filler phrase list for item 7.
+- `../design-audit/scripts/permitted-wording.json` - not ours: design-audit's
+  list of hours wording the site already states (e.g. the home counter
+  "24 Hour emergency line"). Item 5 reads it directly so the two skills cannot
+  drift, and exempts each string only in the place the file records (see
+  checklist item 5). The script stops with exit 2 if that file is missing or
+  malformed. Change it only through design-audit, with its `AGENTS.md` source.
 - `examples/good-fixture.md`, `examples/good-fixture.json` - example output.
 - Test inputs: `fixtures/geo-audit/` (see its README for the expected results).
 
@@ -126,4 +132,6 @@ A real report from the good fixture is in `examples/`.
 - Item 5 treats a whole paragraph as sourced when it has one external link,
   `<cite>`, "Source:" or "according to <Name>"; it does not check that the
   source supports the figure. Figures written out in words ("ninety percent")
-  are not detected, apart from "one in five" style ratios.
+  are not detected, apart from "one in five" style ratios ("twenty-four hour"
+  is not caught). When permitted wording matches, the page's item 5 `detail`
+  names the entry.

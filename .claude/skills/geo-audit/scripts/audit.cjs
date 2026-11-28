@@ -18,6 +18,9 @@ const path = require('path');
 const REPO = path.resolve(__dirname, '..', '..', '..', '..');
 const TERMS = JSON.parse(fs.readFileSync(path.join(__dirname, 'site-terms.json'), 'utf8'));
 const FILLER = JSON.parse(fs.readFileSync(path.join(__dirname, 'filler-phrases.json'), 'utf8')).phrases;
+/* Item 5: hours wording the site already states, which the owner's Hours rule
+   permits. Read from design-audit's own file so the two skills cannot drift. */
+const PERMITTED_FILE = path.join(__dirname, '..', '..', 'design-audit', 'scripts', 'permitted-wording.json');
 
 const ITEM_NAMES = {
   1: 'Direct answer in the first two sentences',
@@ -108,13 +111,19 @@ function parseBlocks(html, skipTags, skipClass) {
   let skipDepth = 0;
   let cur = null;
   const blockTag = () => { for (let i = stack.length - 1; i >= 0; i--) if (BLOCK.has(stack[i].tag)) return stack[i].tag; return 'body'; };
-  const open = () => { cur = { tag: blockTag(), parts: [], links: [], cite: false, times: [] }; };
+  const open = () => { cur = { tag: blockTag(), parts: [], links: [], cite: false, times: [], inline: [] }; };
   const flush = () => {
     if (cur) {
       const text = squash(cur.parts.join(''));
-      if (text) blocks.push({ tag: cur.tag, text, links: cur.links, cite: cur.cite, times: cur.times });
+      if (text) blocks.push({ tag: cur.tag, text, links: cur.links, cite: cur.cite, times: cur.times, inline: cur.inline });
     }
     open();
+  };
+  /* whole text of an inline element that opened and closed inside the current block (item 5's permitted wording) */
+  const inlineText = (e) => {
+    if (e.cur !== cur || e.skip || skipDepth) return;
+    const t = squash(cur.parts.slice(e.start).join(''));
+    if (t) cur.inline.push(t);
   };
   const pop = () => { const e = stack.pop(); if (e.skip) skipDepth--; return e; };
   open();
@@ -130,7 +139,10 @@ function parseBlocks(html, skipTags, skipClass) {
       for (let i = stack.length - 1; i >= 0; i--) if (stack[i].tag === name) { idx = i; break; }
       if (idx === -1) continue;
       let hadBlock = false;
-      while (stack.length > idx) if (BLOCK.has(pop().tag)) hadBlock = true;
+      while (stack.length > idx) {
+        const top = stack[stack.length - 1];
+        if (BLOCK.has(top.tag)) { pop(); hadBlock = true; } else { inlineText(top); pop(); }
+      }
       if (hadBlock) flush(); else if (!skipDepth) cur.parts.push(name === 'a' || name === 'span' || name === 'b' ? ' ' : '');
       continue;
     }
@@ -147,7 +159,7 @@ function parseBlocks(html, skipTags, skipClass) {
     /* count-up numbers: the page shows data-count (plus data-suffix), not the "0" in the markup */
     const count = attr(tok, 'data-count');
     if (count !== null && !skipDepth && !skip) { cur.parts.push(' ' + count + (attr(tok, 'data-suffix') || '') + ' '); skip = true; }
-    stack.push({ tag: name, skip });
+    stack.push({ tag: name, skip, cur: isBlock ? null : cur, start: cur.parts.length });
     if (skip) skipDepth++;
     if (isBlock) open();
     if (!skipDepth) {
@@ -368,15 +380,54 @@ const STAT_PATTERNS = [
   /\d[\d,]*(?:\.\d+)?\s?(?:%|percent\b|per\s?cent\b)/gi,
   new RegExp(`\\b${NUMWORD}(?:\\s+times)?\\s+(?:out\\s+of|in)\\s+(?:every\\s+)?(?:\\d[\\d,]*|two|three|four|five|six|seven|eight|nine|ten|a\\s+hundred)\\b`, 'gi'),
   /\$\s?\d[\d,]*(?:\.\d+)?|\b\d[\d,]*(?:\.\d+)?\s?(?:dollars|bucks)\b/gi,
+  /(?<![\w/])24\s*\/\s*7(?![\w/])/g,                                   // "24/7" (owner's Hours rule)
   /(?<![\w/#.-])\d[\d,]*(?:\.\d+)?\+?(?:\s?(?:-|to|\u2013)\s?\d[\d,]*(?:\.\d+)?)?(?:\s|-)?(?:gallons?|gal|years?|yrs?|minutes?|mins?|hours?|hrs?|days?|weeks?|months?|seconds?|degrees|psi|gpm|feet|ft|homes|households|homeowners|customers|clients|jobs|calls|times|thousand|million|billion)\b/gi,
 ];
 const SOURCE_TEXT = /\bsources?\s*:\s*\S|\baccording\s+to\s+(?:the\s+|a\s+)?[A-Z]/;
+/* Permitted wording (design-audit/scripts/permitted-wording.json). Only "page
+   text" entries apply here; geo-audit reads no meta tags. An entry exempts its
+   `string` only where one element's whole text (a block, or an inline element
+   inside it) equals `context` when set, else `string`, on a page its `pages`
+   globs match. Nothing wider. */
+let PERMITTED = null;
+function readPermitted() {
+  let j;
+  try { j = JSON.parse(fs.readFileSync(PERMITTED_FILE, 'utf8')); } catch (e) { fail(`cannot read ${PERMITTED_FILE} (item 5 permitted wording, owned by design-audit): ${e.message}`); }
+  if (!j || !Array.isArray(j.entries)) fail(`no "entries" array in ${PERMITTED_FILE}`);
+  const str = (v) => typeof v === 'string' && v.trim() !== '';
+  return j.entries.map((e, i) => {
+    if (!e || !str(e.id) || !str(e.string) || !Array.isArray(e.pages) || !e.pages.length || !e.pages.every(str)) fail(`entry ${i + 1} of ${PERMITTED_FILE} needs "id", "string" and a "pages" list`);
+    if (e.context !== undefined && !str(e.context)) fail(`entry ${i + 1} of ${PERMITTED_FILE}: "context" must be text`);
+    return { id: e.id, in: e.in, string: norm(e.string), context: e.context === undefined ? null : norm(e.context), pages: e.pages };
+  });
+}
+const globOk = (pat, p) => new RegExp('^' + String(pat).split('*').map(esc).join('[^/]*') + '$').test(p);
+const PERMITTED_MARK = '[permitted wording]';
+function permitBlock(b, entries, used) {
+  let text = norm(b.text);
+  const units = [text].concat(b.inline.map(norm));
+  for (const e of entries) {
+    const target = e.context || e.string;
+    let n = units.filter((u) => u === target).length;
+    while (n-- > 0) {
+      const at = text.indexOf(target);
+      if (at === -1) break;
+      used.add(e.id);
+      text = text.slice(0, at) + target.replace(e.string, PERMITTED_MARK) + text.slice(at + target.length);
+    }
+  }
+  return text;
+}
 function item5(page) {
   const flags = [];
+  if (!PERMITTED) PERMITTED = readPermitted();
+  const entries = PERMITTED.filter((e) => e.in === 'page text' && e.pages.some((g) => globOk(g, page.path)));
+  const used = new Set();
   for (const b of page.blocks) {
     const sourced = b.cite || b.links.some((h) => /^https?:\/\//i.test(h)) || SOURCE_TEXT.test(b.text);
     if (sourced) continue;
-    for (const s of sentences(b.text)) {
+    const text = entries.length ? permitBlock(b, entries, used) : b.text;
+    for (const s of sentences(text)) {
       let t = norm(s);
       for (const re of EXEMPT) t = t.replace(re, ' ');
       const hits = [];
@@ -384,7 +435,9 @@ function item5(page) {
       if (hits.length) flags.push(`Unsourced figure "${hits.join('", "')}" in: "${s}"`);
     }
   }
-  return { status: flags.length ? 'fail' : 'pass', flags };
+  const r = { status: flags.length ? 'fail' : 'pass', flags };
+  if (used.size) r.detail = `permitted wording not counted (design-audit/scripts/permitted-wording.json): ${PERMITTED.filter((e) => used.has(e.id)).map((e) => `"${e.string}" (${e.id})`).join(', ')}`;
+  return r;
 }
 
 /* ---------- item 6 ---------- */

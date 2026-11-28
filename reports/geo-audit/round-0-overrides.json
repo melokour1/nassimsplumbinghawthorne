@@ -1,0 +1,8 @@
+[
+  { "path": "areas/torrance.html", "id": 1, "status": "fail",
+    "reason": "Says where (Torrance, shop in Hawthorne) but never says who provides it: only 'we'/'our'. 'Plumbing' appears as the topic of an explainer ('explains plumbing emergencies'), not as the provider; same wording as the 14 sibling city pages that fail." },
+  { "path": "areas/marina-del-rey.html", "id": 1, "status": "fail",
+    "reason": "Says where (Marina del Rey, shop in Hawthorne) but never says who provides it: only 'we'/'our'. 'Plumbing' appears only as the explainer topic ('explains plumbing in a bathroom or kitchen remodel'); same wording as the 14 sibling city pages that fail." },
+  { "path": "services/index.html", "id": 1, "status": "fail",
+    "reason": "Says what (residential and light commercial plumbing) and where (South Bay cities) but not who provides it: no business name, only 'we'. Meets the proxy on the word 'plumbing' alone." }
+]
