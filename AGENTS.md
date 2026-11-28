@@ -91,27 +91,22 @@ Carson, Lomita, Harbor City, Palos Verdes, Marina del Rey.
 - "Palos Verdes" is written exactly so on the site (no "Estates", no "Rancho").
 - State for every place: CA.
 
-### Live site URL — UNKNOWN
+### Live site URL — confirmed 2026-11-28
 
-Not found anywhere in the repo: no canonical tag, no `og:url`, no `url` in the
-JSON-LD, no domain in `README.md`, `vercel.json`, `package.json` or `api/`.
-`.env.example:34` mentions `alerts@nassimsplumbing.com` only as an illustrative
-example in a comment; it is not a confirmed domain or address.
+`https://www.nassimsplumbing.com` (production domain on the owner's Vercel
+project `supreme-winner-nassimsplumbing`; `nassimsplumbing.com` redirects to
+it with a 308; `supreme-winner-nassimsplumbing.vercel.app` also serves the
+site). That project deploys from the `owner` remote,
+`nassimsplumbing-gif/supreme-winner-nassimsplumbing`, not from `origin`.
 
-Consequences (rule from the run spec): `SITE_URL` is one empty constant,
-`const SITE_URL = '';` at `tools/build-services.cjs:13`; no canonical tags; no
-`sitemap.xml`; no `og:url`; no `Sitemap:` line in `robots.txt`; `og:image` is
-relative; no absolute URLs to this site anywhere; those audit items (seo-audit
-6, 9, 10, 15) stay failing and are logged as open flags. First item in
-`reports/needs-from-owner.md`.
-
-When the owner supplies it, that one constant (`https://host`, no trailing
-slash, no path) is the only edit: `node tools/build-services.cjs` then writes
-the canonical tag, `og:url` and an absolute `og:image` on every generated page,
-`sitemap.xml`, and the `Sitemap:` line in `robots.txt`, and at the end runs
+`SITE_URL` at `tools/build-services.cjs:13` is set to that address
+(`https://host`, no trailing slash, no path). `node tools/build-services.cjs`
+writes the canonical tag, `og:url` and an absolute `og:image` on every
+generated page, `sitemap.xml`, and the `Sitemap:` line in `robots.txt`, and
+at the end runs
 `.claude/skills/seo-apply-fixes/scripts/sync-index-head.cjs`, which rewrites
 the `seo:head` block (canonical, `og:url`, `og:image`) and the `seo:plumber`
-block (adds `url`) in `index.html`.
+block (`url`) in `index.html`.
 
 ### Email — NONE
 
@@ -210,17 +205,17 @@ on 2026-11-28 (design-audit item 11) and are waiting on the owner
   "assets/logo.png" (relative), `telephone` "+13106179503", `address`
   (PostalAddress: "4249 W 138th St #B", Hawthorne, CA, 90250, US), `areaServed`
   "South Bay, Los Angeles County, CA", `identifier` "CA Lic. No 1155035". It
-  has no `url` (added only when `SITE_URL` is set), no hours, no `geo`, no
+  has `url` (from `SITE_URL`), no hours, no `geo`, no
   `sameAs`, no reviews.
 - Each service page has Service JSON-LD (`serviceSchema()` in
   `tools/build-services.cjs`): `serviceType`, `provider` (Plumber: name,
   telephone `+13106179503` from `BIZ.tel`, address), `areaServed`.
   `services/index.html` and the `areas/` pages have no JSON-LD.
 - Head tags today: every public page has a title, meta description, viewport
-  and theme-color, and `og:title`, `og:description`, `og:type` and a
-  relative `og:image` (generated pages: `/assets/logo.png` from `head(o)`;
-  `index.html`: `assets/logo.png` in the `seo:head` block). No page has a
-  canonical tag or `og:url` (both wait on `SITE_URL`).
+  and theme-color, and `og:title`, `og:description`, `og:type`, an
+  absolute `og:image`, a canonical tag and `og:url`, all built from
+  `SITE_URL` (generated pages by `head(o)`; `index.html` in the `seo:head`
+  block).
 - `index.html` title: "South Bay Plumber in Hawthorne, CA | Nassim's
   Plumbing". Service-page titles are "<name> in the South Bay, CA | Nassim's
   Plumbing", except the seven rows with a `title` field in `SERVICES`
@@ -229,8 +224,8 @@ on 2026-11-28 (design-audit item 11) and are waiting on the owner
   which use that field before " | Nassim's Plumbing". City pages: "Plumber in
   <city>, CA | Nassim's Plumbing".
 - `robots.txt` (generated): `User-agent: *`, `Allow: /`, `Disallow:` for
-  `/admin.html`, `/operator.html` and `/api/`; no `Sitemap:` line while
-  `SITE_URL` is empty.
+  `/admin.html`, `/operator.html` and `/api/`, then the `Sitemap:` line.
+  `sitemap.xml` (generated) lists the 39 public pages.
 - Every public page has: top bar with click-to-call, nav (Services, Areas,
   Process, Service Area, Contact, the phone and a "Book online" button,
   `data-book`), footer with the full NAP, a mobile sticky bar (Call / Text /
@@ -243,9 +238,8 @@ on 2026-11-28 (design-audit item 11) and are waiting on the owner
   404 on a plain local server, which is expected.
 - `vercel.json`: `trailingSlash: false`, security headers, cache headers,
   `api/*.js` functions. No redirects or rewrites.
-- Known gaps: no `sitemap.xml`, no canonical tags, no `og:url`, no absolute
-  `og:image`, no `Sitemap:` line in `robots.txt` — all waiting on the live
-  site URL (§2).
+- Known gaps: the website field in the ten `citations/final/` listings
+  was written before the live site URL was known.
 
 ## 6. Repo layout
 
@@ -291,7 +285,7 @@ fixtures/                good and bad test inputs for each check skill
   while it is empty) and the six partials it writes next to itself: `footer-root.html`, `nav-root.html`,
   `topbar-root.html`, `sticky-root.html`, `scripts-root.html`,
   `services-grid-root.html`.
-- Data lives in the script: `SITE_URL` (live address, empty today), `OG_IMAGE`
+- Data lives in the script: `SITE_URL` (live address), `OG_IMAGE`
   (`assets/logo.png`), `BIZ` (NAP), `SERVICES` (copy; optional `title` per
   row), `CARDS` (grid one-liners), `CITIES` and `CITY_ORDER` (city pages, in
   §2 site order), `FEATURED` (the six on the home page), `I` (icons).

@@ -10,7 +10,7 @@ const OUT  = path.join(ROOT, 'services');
    item 1). While empty: no canonical, no og:url, relative og:image, no
    sitemap.xml and no Sitemap: line. Filling it in and re-running this script
    turns all of those on, and syncs the index.html head block. */
-const SITE_URL = '';
+const SITE_URL = 'https://www.nassimsplumbing.com';
 /* Open Graph image, as a path from the repo root (also read by
    .claude/skills/seo-apply-fixes/scripts/sync-index-head.cjs). */
 const OG_IMAGE = 'assets/logo.png';

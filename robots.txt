@@ -3,3 +3,5 @@ Allow: /
 Disallow: /admin.html
 Disallow: /operator.html
 Disallow: /api/
+
+Sitemap: https://www.nassimsplumbing.com/sitemap.xml

@@ -5,15 +5,13 @@ and what your answer unlocks. Nothing here blocked the run.
 
 ## 1. Live site URL (the public address of the website)
 
-- Missing: not found anywhere in the repo (no canonical tag, no `og:url`, no
-  `url` in the schema, nothing in README, `vercel.json`, `package.json` or
-  `api/`).
-- Rule applied: `SITE_URL` is one empty constant in
-  `tools/build-services.cjs`. No canonical tags, no `sitemap.xml`, no `og:url`,
-  no absolute links to the site. Those SEO audit items are left failing.
-- Unlocks: canonical tags on every page, `sitemap.xml` and the sitemap line in
-  `robots.txt`, `og:url` and absolute `og:image`, `url` in the Plumber schema,
-  the website field in all ten directory listings.
+- RESOLVED 2026-11-28: `https://www.nassimsplumbing.com`, read from the
+  Domains page of the owner's Vercel project. `SITE_URL` is set and the site
+  was rebuilt: canonical tags, `sitemap.xml`, the sitemap line in
+  `robots.txt`, `og:url`, absolute `og:image` and `url` in the Plumber schema
+  are in place.
+- Still open: add the website to the ten directory listings in
+  `citations/final/` when pasting them.
 
 ## 2. Existing claims on the site that are not confirmed
 
