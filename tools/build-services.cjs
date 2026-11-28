@@ -3,7 +3,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const ROOT = 'C:/Users/moham/OneDrive/Desktop/Nassimsplumbing';
+const ROOT = path.resolve(__dirname, '..');
 const OUT  = path.join(ROOT, 'services');
 
 const BIZ = {
