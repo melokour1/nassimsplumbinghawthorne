@@ -56,7 +56,7 @@
 | `areas/redondo-beach.html` | 100% (12/12) | none | 22.7 KB | 502.0 KB |
 | `areas/torrance.html` | 100% (12/12) | none | 22.8 KB | 502.0 KB |
 | `areas/westchester.html` | 100% (12/12) | none | 22.7 KB | 502.0 KB |
-| `index.html` | 100% (11/11) | none | 60.7 KB | 502.0 KB |
+| `index.html` | 100% (11/11) | none | 60.8 KB | 502.0 KB |
 | `services/backflow-prevention.html` | 100% (13/13) | none | 25.4 KB | 502.0 KB |
 | `services/bathroom-kitchen-remodeling.html` | 100% (13/13) | none | 25.5 KB | 502.0 KB |
 | `services/boiler-repair.html` | 100% (13/13) | none | 25.4 KB | 502.0 KB |
@@ -91,6 +91,6 @@ Budget: HTML ≤ 100.0 KB per page; local assets referenced by a page ≤ 1536.0
 | --- | --- |
 | `assets/logo.png` | 306.3 KB |
 | `assets/mark.png` | 81.7 KB |
-| `index.html` | 60.7 KB |
+| `index.html` | 60.8 KB |
 | `services/water-heaters.html` | 27.6 KB |
 | `assets/chat.js` | 26.4 KB |

@@ -1506,7 +1506,7 @@
       "passPct": 100,
       "passed": 11,
       "applicable": 11,
-      "htmlBytes": 62126,
+      "htmlBytes": 62219,
       "assetBytes": 514026,
       "items": [
         {
@@ -3631,7 +3631,7 @@
       },
       {
         "file": "index.html",
-        "bytes": 62126
+        "bytes": 62219
       },
       {
         "file": "services/water-heaters.html",
