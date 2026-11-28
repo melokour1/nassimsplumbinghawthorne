@@ -1,0 +1,2538 @@
+{
+  "label": "before",
+  "date": "2026-11-28",
+  "root": ".",
+  "siteUrl": null,
+  "siteUrlSource": "not found",
+  "pages": [
+    {
+      "path": "index.html",
+      "passPct": 45,
+      "passed": 5,
+      "applicable": 11,
+      "htmlBytes": 60116,
+      "assetBytes": 476823,
+      "items": [
+        {
+          "id": 1,
+          "name": "Unique title within length",
+          "status": "fail",
+          "flags": [
+            "title is 69 characters (allowed 30–60): \"Nassim’s Plumbing — South Bay Plumber | Quality Work. Honest Service.\""
+          ]
+        },
+        {
+          "id": 2,
+          "name": "Unique meta description within length",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "Exactly one H1",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "H2–H6 in order",
+          "status": "fail",
+          "flags": [
+            "heading 19 is <h4> directly after <h2> (skips <h3>)"
+          ]
+        },
+        {
+          "id": 5,
+          "name": "Alt text on every image",
+          "status": "fail",
+          "flags": [
+            "<img src=\"assets/mark.png\"> has empty alt without aria-hidden=\"true\" or role=\"presentation\""
+          ]
+        },
+        {
+          "id": 6,
+          "name": "Canonical tag",
+          "status": "fail",
+          "flags": [
+            "SITE_URL unknown — see reports/needs-from-owner.md"
+          ]
+        },
+        {
+          "id": 7,
+          "name": "Plumber schema valid and matching the NAP",
+          "status": "fail",
+          "flags": [
+            "Plumber telephone is \"+1-310-617-9503\", must be \"+13106179503\" or \"(310) 617-9503\""
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Service schema on each service page",
+          "status": "na",
+          "flags": []
+        },
+        {
+          "id": 12,
+          "name": "Internal links between service and city pages",
+          "status": "na",
+          "flags": []
+        },
+        {
+          "id": 13,
+          "name": "No broken internal links",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 14,
+          "name": "Mobile viewport meta",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 15,
+          "name": "Open Graph tags",
+          "status": "fail",
+          "flags": [
+            "SITE_URL unknown — see reports/needs-from-owner.md"
+          ]
+        },
+        {
+          "id": 16,
+          "name": "Page weight within budget",
+          "status": "pass",
+          "flags": []
+        }
+      ]
+    },
+    {
+      "path": "services/backflow-prevention.html",
+      "passPct": 62,
+      "passed": 8,
+      "applicable": 13,
+      "htmlBytes": 20115,
+      "assetBytes": 476823,
+      "items": [
+        {
+          "id": 1,
+          "name": "Unique title within length",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Unique meta description within length",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "Exactly one H1",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "H2–H6 in order",
+          "status": "fail",
+          "flags": [
+            "heading 12 is <h4> directly after <h2> (skips <h3>)"
+          ]
+        },
+        {
+          "id": 5,
+          "name": "Alt text on every image",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Canonical tag",
+          "status": "fail",
+          "flags": [
+            "SITE_URL unknown — see reports/needs-from-owner.md"
+          ]
+        },
+        {
+          "id": 7,
+          "name": "Plumber schema valid and matching the NAP",
+          "status": "fail",
+          "flags": [
+            "Plumber telephone is \"+1-310-617-9503\", must be \"+13106179503\" or \"(310) 617-9503\""
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Service schema on each service page",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 12,
+          "name": "Internal links between service and city pages",
+          "status": "fail",
+          "flags": [
+            "service page links to no city page (areas/<city-slug>.html)"
+          ]
+        },
+        {
+          "id": 13,
+          "name": "No broken internal links",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 14,
+          "name": "Mobile viewport meta",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 15,
+          "name": "Open Graph tags",
+          "status": "fail",
+          "flags": [
+            "missing og:image",
+            "SITE_URL unknown — see reports/needs-from-owner.md"
+          ]
+        },
+        {
+          "id": 16,
+          "name": "Page weight within budget",
+          "status": "pass",
+          "flags": []
+        }
+      ]
+    },
+    {
+      "path": "services/bathroom-kitchen-remodeling.html",
+      "passPct": 54,
+      "passed": 7,
+      "applicable": 13,
+      "htmlBytes": 20142,
+      "assetBytes": 476823,
+      "items": [
+        {
+          "id": 1,
+          "name": "Unique title within length",
+          "status": "fail",
+          "flags": [
+            "title is 70 characters (allowed 30–60): \"Bathroom & Kitchen Remodeling in the South Bay, CA | Nassim’s Plumbing\""
+          ]
+        },
+        {
+          "id": 2,
+          "name": "Unique meta description within length",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "Exactly one H1",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "H2–H6 in order",
+          "status": "fail",
+          "flags": [
+            "heading 12 is <h4> directly after <h2> (skips <h3>)"
+          ]
+        },
+        {
+          "id": 5,
+          "name": "Alt text on every image",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Canonical tag",
+          "status": "fail",
+          "flags": [
+            "SITE_URL unknown — see reports/needs-from-owner.md"
+          ]
+        },
+        {
+          "id": 7,
+          "name": "Plumber schema valid and matching the NAP",
+          "status": "fail",
+          "flags": [
+            "Plumber telephone is \"+1-310-617-9503\", must be \"+13106179503\" or \"(310) 617-9503\""
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Service schema on each service page",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 12,
+          "name": "Internal links between service and city pages",
+          "status": "fail",
+          "flags": [
+            "service page links to no city page (areas/<city-slug>.html)"
+          ]
+        },
+        {
+          "id": 13,
+          "name": "No broken internal links",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 14,
+          "name": "Mobile viewport meta",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 15,
+          "name": "Open Graph tags",
+          "status": "fail",
+          "flags": [
+            "missing og:image",
+            "SITE_URL unknown — see reports/needs-from-owner.md"
+          ]
+        },
+        {
+          "id": 16,
+          "name": "Page weight within budget",
+          "status": "pass",
+          "flags": []
+        }
+      ]
+    },
+    {
+      "path": "services/boiler-repair.html",
+      "passPct": 54,
+      "passed": 7,
+      "applicable": 13,
+      "htmlBytes": 20052,
+      "assetBytes": 476823,
+      "items": [
+        {
+          "id": 1,
+          "name": "Unique title within length",
+          "status": "fail",
+          "flags": [
+            "title is 64 characters (allowed 30–60): \"Boiler Repair & Install in the South Bay, CA | Nassim’s Plumbing\""
+          ]
+        },
+        {
+          "id": 2,
+          "name": "Unique meta description within length",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "Exactly one H1",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "H2–H6 in order",
+          "status": "fail",
+          "flags": [
+            "heading 12 is <h4> directly after <h2> (skips <h3>)"
+          ]
+        },
+        {
+          "id": 5,
+          "name": "Alt text on every image",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Canonical tag",
+          "status": "fail",
+          "flags": [
+            "SITE_URL unknown — see reports/needs-from-owner.md"
+          ]
+        },
+        {
+          "id": 7,
+          "name": "Plumber schema valid and matching the NAP",
+          "status": "fail",
+          "flags": [
+            "Plumber telephone is \"+1-310-617-9503\", must be \"+13106179503\" or \"(310) 617-9503\""
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Service schema on each service page",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 12,
+          "name": "Internal links between service and city pages",
+          "status": "fail",
+          "flags": [
+            "service page links to no city page (areas/<city-slug>.html)"
+          ]
+        },
+        {
+          "id": 13,
+          "name": "No broken internal links",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 14,
+          "name": "Mobile viewport meta",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 15,
+          "name": "Open Graph tags",
+          "status": "fail",
+          "flags": [
+            "missing og:image",
+            "SITE_URL unknown — see reports/needs-from-owner.md"
+          ]
+        },
+        {
+          "id": 16,
+          "name": "Page weight within budget",
+          "status": "pass",
+          "flags": []
+        }
+      ]
+    },
+    {
+      "path": "services/commercial-plumbing.html",
+      "passPct": 62,
+      "passed": 8,
+      "applicable": 13,
+      "htmlBytes": 19986,
+      "assetBytes": 476823,
+      "items": [
+        {
+          "id": 1,
+          "name": "Unique title within length",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Unique meta description within length",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "Exactly one H1",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "H2–H6 in order",
+          "status": "fail",
+          "flags": [
+            "heading 12 is <h4> directly after <h2> (skips <h3>)"
+          ]
+        },
+        {
+          "id": 5,
+          "name": "Alt text on every image",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Canonical tag",
+          "status": "fail",
+          "flags": [
+            "SITE_URL unknown — see reports/needs-from-owner.md"
+          ]
+        },
+        {
+          "id": 7,
+          "name": "Plumber schema valid and matching the NAP",
+          "status": "fail",
+          "flags": [
+            "Plumber telephone is \"+1-310-617-9503\", must be \"+13106179503\" or \"(310) 617-9503\""
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Service schema on each service page",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 12,
+          "name": "Internal links between service and city pages",
+          "status": "fail",
+          "flags": [
+            "service page links to no city page (areas/<city-slug>.html)"
+          ]
+        },
+        {
+          "id": 13,
+          "name": "No broken internal links",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 14,
+          "name": "Mobile viewport meta",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 15,
+          "name": "Open Graph tags",
+          "status": "fail",
+          "flags": [
+            "missing og:image",
+            "SITE_URL unknown — see reports/needs-from-owner.md"
+          ]
+        },
+        {
+          "id": 16,
+          "name": "Page weight within budget",
+          "status": "pass",
+          "flags": []
+        }
+      ]
+    },
+    {
+      "path": "services/drain-cleaning.html",
+      "passPct": 62,
+      "passed": 8,
+      "applicable": 13,
+      "htmlBytes": 19932,
+      "assetBytes": 476823,
+      "items": [
+        {
+          "id": 1,
+          "name": "Unique title within length",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Unique meta description within length",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "Exactly one H1",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "H2–H6 in order",
+          "status": "fail",
+          "flags": [
+            "heading 12 is <h4> directly after <h2> (skips <h3>)"
+          ]
+        },
+        {
+          "id": 5,
+          "name": "Alt text on every image",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Canonical tag",
+          "status": "fail",
+          "flags": [
+            "SITE_URL unknown — see reports/needs-from-owner.md"
+          ]
+        },
+        {
+          "id": 7,
+          "name": "Plumber schema valid and matching the NAP",
+          "status": "fail",
+          "flags": [
+            "Plumber telephone is \"+1-310-617-9503\", must be \"+13106179503\" or \"(310) 617-9503\""
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Service schema on each service page",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 12,
+          "name": "Internal links between service and city pages",
+          "status": "fail",
+          "flags": [
+            "service page links to no city page (areas/<city-slug>.html)"
+          ]
+        },
+        {
+          "id": 13,
+          "name": "No broken internal links",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 14,
+          "name": "Mobile viewport meta",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 15,
+          "name": "Open Graph tags",
+          "status": "fail",
+          "flags": [
+            "missing og:image",
+            "SITE_URL unknown — see reports/needs-from-owner.md"
+          ]
+        },
+        {
+          "id": 16,
+          "name": "Page weight within budget",
+          "status": "pass",
+          "flags": []
+        }
+      ]
+    },
+    {
+      "path": "services/emergency-plumbing.html",
+      "passPct": 62,
+      "passed": 8,
+      "applicable": 13,
+      "htmlBytes": 19996,
+      "assetBytes": 476823,
+      "items": [
+        {
+          "id": 1,
+          "name": "Unique title within length",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Unique meta description within length",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "Exactly one H1",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "H2–H6 in order",
+          "status": "fail",
+          "flags": [
+            "heading 12 is <h4> directly after <h2> (skips <h3>)"
+          ]
+        },
+        {
+          "id": 5,
+          "name": "Alt text on every image",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Canonical tag",
+          "status": "fail",
+          "flags": [
+            "SITE_URL unknown — see reports/needs-from-owner.md"
+          ]
+        },
+        {
+          "id": 7,
+          "name": "Plumber schema valid and matching the NAP",
+          "status": "fail",
+          "flags": [
+            "Plumber telephone is \"+1-310-617-9503\", must be \"+13106179503\" or \"(310) 617-9503\""
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Service schema on each service page",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 12,
+          "name": "Internal links between service and city pages",
+          "status": "fail",
+          "flags": [
+            "service page links to no city page (areas/<city-slug>.html)"
+          ]
+        },
+        {
+          "id": 13,
+          "name": "No broken internal links",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 14,
+          "name": "Mobile viewport meta",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 15,
+          "name": "Open Graph tags",
+          "status": "fail",
+          "flags": [
+            "missing og:image",
+            "SITE_URL unknown — see reports/needs-from-owner.md"
+          ]
+        },
+        {
+          "id": 16,
+          "name": "Page weight within budget",
+          "status": "pass",
+          "flags": []
+        }
+      ]
+    },
+    {
+      "path": "services/garbage-disposal.html",
+      "passPct": 54,
+      "passed": 7,
+      "applicable": 13,
+      "htmlBytes": 20092,
+      "assetBytes": 476823,
+      "items": [
+        {
+          "id": 1,
+          "name": "Unique title within length",
+          "status": "fail",
+          "flags": [
+            "title is 70 characters (allowed 30–60): \"Garbage Disposal Installation in the South Bay, CA | Nassim’s Plumbing\""
+          ]
+        },
+        {
+          "id": 2,
+          "name": "Unique meta description within length",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "Exactly one H1",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "H2–H6 in order",
+          "status": "fail",
+          "flags": [
+            "heading 12 is <h4> directly after <h2> (skips <h3>)"
+          ]
+        },
+        {
+          "id": 5,
+          "name": "Alt text on every image",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Canonical tag",
+          "status": "fail",
+          "flags": [
+            "SITE_URL unknown — see reports/needs-from-owner.md"
+          ]
+        },
+        {
+          "id": 7,
+          "name": "Plumber schema valid and matching the NAP",
+          "status": "fail",
+          "flags": [
+            "Plumber telephone is \"+1-310-617-9503\", must be \"+13106179503\" or \"(310) 617-9503\""
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Service schema on each service page",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 12,
+          "name": "Internal links between service and city pages",
+          "status": "fail",
+          "flags": [
+            "service page links to no city page (areas/<city-slug>.html)"
+          ]
+        },
+        {
+          "id": 13,
+          "name": "No broken internal links",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 14,
+          "name": "Mobile viewport meta",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 15,
+          "name": "Open Graph tags",
+          "status": "fail",
+          "flags": [
+            "missing og:image",
+            "SITE_URL unknown — see reports/needs-from-owner.md"
+          ]
+        },
+        {
+          "id": 16,
+          "name": "Page weight within budget",
+          "status": "pass",
+          "flags": []
+        }
+      ]
+    },
+    {
+      "path": "services/gas-line-repair.html",
+      "passPct": 62,
+      "passed": 8,
+      "applicable": 13,
+      "htmlBytes": 19971,
+      "assetBytes": 476823,
+      "items": [
+        {
+          "id": 1,
+          "name": "Unique title within length",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Unique meta description within length",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "Exactly one H1",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "H2–H6 in order",
+          "status": "fail",
+          "flags": [
+            "heading 12 is <h4> directly after <h2> (skips <h3>)"
+          ]
+        },
+        {
+          "id": 5,
+          "name": "Alt text on every image",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Canonical tag",
+          "status": "fail",
+          "flags": [
+            "SITE_URL unknown — see reports/needs-from-owner.md"
+          ]
+        },
+        {
+          "id": 7,
+          "name": "Plumber schema valid and matching the NAP",
+          "status": "fail",
+          "flags": [
+            "Plumber telephone is \"+1-310-617-9503\", must be \"+13106179503\" or \"(310) 617-9503\""
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Service schema on each service page",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 12,
+          "name": "Internal links between service and city pages",
+          "status": "fail",
+          "flags": [
+            "service page links to no city page (areas/<city-slug>.html)"
+          ]
+        },
+        {
+          "id": 13,
+          "name": "No broken internal links",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 14,
+          "name": "Mobile viewport meta",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 15,
+          "name": "Open Graph tags",
+          "status": "fail",
+          "flags": [
+            "missing og:image",
+            "SITE_URL unknown — see reports/needs-from-owner.md"
+          ]
+        },
+        {
+          "id": 16,
+          "name": "Page weight within budget",
+          "status": "pass",
+          "flags": []
+        }
+      ]
+    },
+    {
+      "path": "services/hydro-jetting.html",
+      "passPct": 62,
+      "passed": 8,
+      "applicable": 13,
+      "htmlBytes": 20104,
+      "assetBytes": 476823,
+      "items": [
+        {
+          "id": 1,
+          "name": "Unique title within length",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Unique meta description within length",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "Exactly one H1",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "H2–H6 in order",
+          "status": "fail",
+          "flags": [
+            "heading 12 is <h4> directly after <h2> (skips <h3>)"
+          ]
+        },
+        {
+          "id": 5,
+          "name": "Alt text on every image",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Canonical tag",
+          "status": "fail",
+          "flags": [
+            "SITE_URL unknown — see reports/needs-from-owner.md"
+          ]
+        },
+        {
+          "id": 7,
+          "name": "Plumber schema valid and matching the NAP",
+          "status": "fail",
+          "flags": [
+            "Plumber telephone is \"+1-310-617-9503\", must be \"+13106179503\" or \"(310) 617-9503\""
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Service schema on each service page",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 12,
+          "name": "Internal links between service and city pages",
+          "status": "fail",
+          "flags": [
+            "service page links to no city page (areas/<city-slug>.html)"
+          ]
+        },
+        {
+          "id": 13,
+          "name": "No broken internal links",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 14,
+          "name": "Mobile viewport meta",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 15,
+          "name": "Open Graph tags",
+          "status": "fail",
+          "flags": [
+            "missing og:image",
+            "SITE_URL unknown — see reports/needs-from-owner.md"
+          ]
+        },
+        {
+          "id": 16,
+          "name": "Page weight within budget",
+          "status": "pass",
+          "flags": []
+        }
+      ]
+    },
+    {
+      "path": "services/index.html",
+      "passPct": 70,
+      "passed": 7,
+      "applicable": 10,
+      "htmlBytes": 19506,
+      "assetBytes": 476823,
+      "items": [
+        {
+          "id": 1,
+          "name": "Unique title within length",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Unique meta description within length",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "Exactly one H1",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "H2–H6 in order",
+          "status": "fail",
+          "flags": [
+            "heading 2 is <h3> directly after <h1> (skips <h2>)",
+            "heading 23 is <h4> directly after <h2> (skips <h3>)"
+          ]
+        },
+        {
+          "id": 5,
+          "name": "Alt text on every image",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Canonical tag",
+          "status": "fail",
+          "flags": [
+            "SITE_URL unknown — see reports/needs-from-owner.md"
+          ]
+        },
+        {
+          "id": 7,
+          "name": "Plumber schema valid and matching the NAP",
+          "status": "na",
+          "flags": []
+        },
+        {
+          "id": 8,
+          "name": "Service schema on each service page",
+          "status": "na",
+          "flags": []
+        },
+        {
+          "id": 12,
+          "name": "Internal links between service and city pages",
+          "status": "na",
+          "flags": []
+        },
+        {
+          "id": 13,
+          "name": "No broken internal links",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 14,
+          "name": "Mobile viewport meta",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 15,
+          "name": "Open Graph tags",
+          "status": "fail",
+          "flags": [
+            "missing og:title",
+            "missing og:description",
+            "missing og:type",
+            "missing og:image",
+            "SITE_URL unknown — see reports/needs-from-owner.md"
+          ]
+        },
+        {
+          "id": 16,
+          "name": "Page weight within budget",
+          "status": "pass",
+          "flags": []
+        }
+      ]
+    },
+    {
+      "path": "services/repiping.html",
+      "passPct": 62,
+      "passed": 8,
+      "applicable": 13,
+      "htmlBytes": 19901,
+      "assetBytes": 476823,
+      "items": [
+        {
+          "id": 1,
+          "name": "Unique title within length",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Unique meta description within length",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "Exactly one H1",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "H2–H6 in order",
+          "status": "fail",
+          "flags": [
+            "heading 12 is <h4> directly after <h2> (skips <h3>)"
+          ]
+        },
+        {
+          "id": 5,
+          "name": "Alt text on every image",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Canonical tag",
+          "status": "fail",
+          "flags": [
+            "SITE_URL unknown — see reports/needs-from-owner.md"
+          ]
+        },
+        {
+          "id": 7,
+          "name": "Plumber schema valid and matching the NAP",
+          "status": "fail",
+          "flags": [
+            "Plumber telephone is \"+1-310-617-9503\", must be \"+13106179503\" or \"(310) 617-9503\""
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Service schema on each service page",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 12,
+          "name": "Internal links between service and city pages",
+          "status": "fail",
+          "flags": [
+            "service page links to no city page (areas/<city-slug>.html)"
+          ]
+        },
+        {
+          "id": 13,
+          "name": "No broken internal links",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 14,
+          "name": "Mobile viewport meta",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 15,
+          "name": "Open Graph tags",
+          "status": "fail",
+          "flags": [
+            "missing og:image",
+            "SITE_URL unknown — see reports/needs-from-owner.md"
+          ]
+        },
+        {
+          "id": 16,
+          "name": "Page weight within budget",
+          "status": "pass",
+          "flags": []
+        }
+      ]
+    },
+    {
+      "path": "services/service-agreements.html",
+      "passPct": 62,
+      "passed": 8,
+      "applicable": 13,
+      "htmlBytes": 19959,
+      "assetBytes": 476823,
+      "items": [
+        {
+          "id": 1,
+          "name": "Unique title within length",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Unique meta description within length",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "Exactly one H1",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "H2–H6 in order",
+          "status": "fail",
+          "flags": [
+            "heading 12 is <h4> directly after <h2> (skips <h3>)"
+          ]
+        },
+        {
+          "id": 5,
+          "name": "Alt text on every image",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Canonical tag",
+          "status": "fail",
+          "flags": [
+            "SITE_URL unknown — see reports/needs-from-owner.md"
+          ]
+        },
+        {
+          "id": 7,
+          "name": "Plumber schema valid and matching the NAP",
+          "status": "fail",
+          "flags": [
+            "Plumber telephone is \"+1-310-617-9503\", must be \"+13106179503\" or \"(310) 617-9503\""
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Service schema on each service page",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 12,
+          "name": "Internal links between service and city pages",
+          "status": "fail",
+          "flags": [
+            "service page links to no city page (areas/<city-slug>.html)"
+          ]
+        },
+        {
+          "id": 13,
+          "name": "No broken internal links",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 14,
+          "name": "Mobile viewport meta",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 15,
+          "name": "Open Graph tags",
+          "status": "fail",
+          "flags": [
+            "missing og:image",
+            "SITE_URL unknown — see reports/needs-from-owner.md"
+          ]
+        },
+        {
+          "id": 16,
+          "name": "Page weight within budget",
+          "status": "pass",
+          "flags": []
+        }
+      ]
+    },
+    {
+      "path": "services/sewer-line-repair.html",
+      "passPct": 54,
+      "passed": 7,
+      "applicable": 13,
+      "htmlBytes": 20280,
+      "assetBytes": 476823,
+      "items": [
+        {
+          "id": 1,
+          "name": "Unique title within length",
+          "status": "fail",
+          "flags": [
+            "title is 72 characters (allowed 30–60): \"Sewer Line Repair & Replacement in the South Bay, CA | Nassim’s Plumbing\""
+          ]
+        },
+        {
+          "id": 2,
+          "name": "Unique meta description within length",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "Exactly one H1",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "H2–H6 in order",
+          "status": "fail",
+          "flags": [
+            "heading 12 is <h4> directly after <h2> (skips <h3>)"
+          ]
+        },
+        {
+          "id": 5,
+          "name": "Alt text on every image",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Canonical tag",
+          "status": "fail",
+          "flags": [
+            "SITE_URL unknown — see reports/needs-from-owner.md"
+          ]
+        },
+        {
+          "id": 7,
+          "name": "Plumber schema valid and matching the NAP",
+          "status": "fail",
+          "flags": [
+            "Plumber telephone is \"+1-310-617-9503\", must be \"+13106179503\" or \"(310) 617-9503\""
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Service schema on each service page",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 12,
+          "name": "Internal links between service and city pages",
+          "status": "fail",
+          "flags": [
+            "service page links to no city page (areas/<city-slug>.html)"
+          ]
+        },
+        {
+          "id": 13,
+          "name": "No broken internal links",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 14,
+          "name": "Mobile viewport meta",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 15,
+          "name": "Open Graph tags",
+          "status": "fail",
+          "flags": [
+            "missing og:image",
+            "SITE_URL unknown — see reports/needs-from-owner.md"
+          ]
+        },
+        {
+          "id": 16,
+          "name": "Page weight within budget",
+          "status": "pass",
+          "flags": []
+        }
+      ]
+    },
+    {
+      "path": "services/shower-installation.html",
+      "passPct": 62,
+      "passed": 8,
+      "applicable": 13,
+      "htmlBytes": 20089,
+      "assetBytes": 476823,
+      "items": [
+        {
+          "id": 1,
+          "name": "Unique title within length",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Unique meta description within length",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "Exactly one H1",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "H2–H6 in order",
+          "status": "fail",
+          "flags": [
+            "heading 12 is <h4> directly after <h2> (skips <h3>)"
+          ]
+        },
+        {
+          "id": 5,
+          "name": "Alt text on every image",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Canonical tag",
+          "status": "fail",
+          "flags": [
+            "SITE_URL unknown — see reports/needs-from-owner.md"
+          ]
+        },
+        {
+          "id": 7,
+          "name": "Plumber schema valid and matching the NAP",
+          "status": "fail",
+          "flags": [
+            "Plumber telephone is \"+1-310-617-9503\", must be \"+13106179503\" or \"(310) 617-9503\""
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Service schema on each service page",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 12,
+          "name": "Internal links between service and city pages",
+          "status": "fail",
+          "flags": [
+            "service page links to no city page (areas/<city-slug>.html)"
+          ]
+        },
+        {
+          "id": 13,
+          "name": "No broken internal links",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 14,
+          "name": "Mobile viewport meta",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 15,
+          "name": "Open Graph tags",
+          "status": "fail",
+          "flags": [
+            "missing og:image",
+            "SITE_URL unknown — see reports/needs-from-owner.md"
+          ]
+        },
+        {
+          "id": 16,
+          "name": "Page weight within budget",
+          "status": "pass",
+          "flags": []
+        }
+      ]
+    },
+    {
+      "path": "services/slab-leak-repair.html",
+      "passPct": 62,
+      "passed": 8,
+      "applicable": 13,
+      "htmlBytes": 20074,
+      "assetBytes": 476823,
+      "items": [
+        {
+          "id": 1,
+          "name": "Unique title within length",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Unique meta description within length",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "Exactly one H1",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "H2–H6 in order",
+          "status": "fail",
+          "flags": [
+            "heading 12 is <h4> directly after <h2> (skips <h3>)"
+          ]
+        },
+        {
+          "id": 5,
+          "name": "Alt text on every image",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Canonical tag",
+          "status": "fail",
+          "flags": [
+            "SITE_URL unknown — see reports/needs-from-owner.md"
+          ]
+        },
+        {
+          "id": 7,
+          "name": "Plumber schema valid and matching the NAP",
+          "status": "fail",
+          "flags": [
+            "Plumber telephone is \"+1-310-617-9503\", must be \"+13106179503\" or \"(310) 617-9503\""
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Service schema on each service page",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 12,
+          "name": "Internal links between service and city pages",
+          "status": "fail",
+          "flags": [
+            "service page links to no city page (areas/<city-slug>.html)"
+          ]
+        },
+        {
+          "id": 13,
+          "name": "No broken internal links",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 14,
+          "name": "Mobile viewport meta",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 15,
+          "name": "Open Graph tags",
+          "status": "fail",
+          "flags": [
+            "missing og:image",
+            "SITE_URL unknown — see reports/needs-from-owner.md"
+          ]
+        },
+        {
+          "id": 16,
+          "name": "Page weight within budget",
+          "status": "pass",
+          "flags": []
+        }
+      ]
+    },
+    {
+      "path": "services/tankless-water-heaters.html",
+      "passPct": 54,
+      "passed": 7,
+      "applicable": 13,
+      "htmlBytes": 20188,
+      "assetBytes": 476823,
+      "items": [
+        {
+          "id": 1,
+          "name": "Unique title within length",
+          "status": "fail",
+          "flags": [
+            "title is 63 characters (allowed 30–60): \"Tankless Water Heaters in the South Bay, CA | Nassim’s Plumbing\""
+          ]
+        },
+        {
+          "id": 2,
+          "name": "Unique meta description within length",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "Exactly one H1",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "H2–H6 in order",
+          "status": "fail",
+          "flags": [
+            "heading 12 is <h4> directly after <h2> (skips <h3>)"
+          ]
+        },
+        {
+          "id": 5,
+          "name": "Alt text on every image",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Canonical tag",
+          "status": "fail",
+          "flags": [
+            "SITE_URL unknown — see reports/needs-from-owner.md"
+          ]
+        },
+        {
+          "id": 7,
+          "name": "Plumber schema valid and matching the NAP",
+          "status": "fail",
+          "flags": [
+            "Plumber telephone is \"+1-310-617-9503\", must be \"+13106179503\" or \"(310) 617-9503\""
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Service schema on each service page",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 12,
+          "name": "Internal links between service and city pages",
+          "status": "fail",
+          "flags": [
+            "service page links to no city page (areas/<city-slug>.html)"
+          ]
+        },
+        {
+          "id": 13,
+          "name": "No broken internal links",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 14,
+          "name": "Mobile viewport meta",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 15,
+          "name": "Open Graph tags",
+          "status": "fail",
+          "flags": [
+            "missing og:image",
+            "SITE_URL unknown — see reports/needs-from-owner.md"
+          ]
+        },
+        {
+          "id": 16,
+          "name": "Page weight within budget",
+          "status": "pass",
+          "flags": []
+        }
+      ]
+    },
+    {
+      "path": "services/toilet-repair.html",
+      "passPct": 54,
+      "passed": 7,
+      "applicable": 13,
+      "htmlBytes": 20059,
+      "assetBytes": 476823,
+      "items": [
+        {
+          "id": 1,
+          "name": "Unique title within length",
+          "status": "fail",
+          "flags": [
+            "title is 69 characters (allowed 30–60): \"Toilet Repair & Installation in the South Bay, CA | Nassim’s Plumbing\""
+          ]
+        },
+        {
+          "id": 2,
+          "name": "Unique meta description within length",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "Exactly one H1",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "H2–H6 in order",
+          "status": "fail",
+          "flags": [
+            "heading 12 is <h4> directly after <h2> (skips <h3>)"
+          ]
+        },
+        {
+          "id": 5,
+          "name": "Alt text on every image",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Canonical tag",
+          "status": "fail",
+          "flags": [
+            "SITE_URL unknown — see reports/needs-from-owner.md"
+          ]
+        },
+        {
+          "id": 7,
+          "name": "Plumber schema valid and matching the NAP",
+          "status": "fail",
+          "flags": [
+            "Plumber telephone is \"+1-310-617-9503\", must be \"+13106179503\" or \"(310) 617-9503\""
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Service schema on each service page",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 12,
+          "name": "Internal links between service and city pages",
+          "status": "fail",
+          "flags": [
+            "service page links to no city page (areas/<city-slug>.html)"
+          ]
+        },
+        {
+          "id": 13,
+          "name": "No broken internal links",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 14,
+          "name": "Mobile viewport meta",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 15,
+          "name": "Open Graph tags",
+          "status": "fail",
+          "flags": [
+            "missing og:image",
+            "SITE_URL unknown — see reports/needs-from-owner.md"
+          ]
+        },
+        {
+          "id": 16,
+          "name": "Page weight within budget",
+          "status": "pass",
+          "flags": []
+        }
+      ]
+    },
+    {
+      "path": "services/water-filtration.html",
+      "passPct": 62,
+      "passed": 8,
+      "applicable": 13,
+      "htmlBytes": 19910,
+      "assetBytes": 476823,
+      "items": [
+        {
+          "id": 1,
+          "name": "Unique title within length",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Unique meta description within length",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "Exactly one H1",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "H2–H6 in order",
+          "status": "fail",
+          "flags": [
+            "heading 12 is <h4> directly after <h2> (skips <h3>)"
+          ]
+        },
+        {
+          "id": 5,
+          "name": "Alt text on every image",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Canonical tag",
+          "status": "fail",
+          "flags": [
+            "SITE_URL unknown — see reports/needs-from-owner.md"
+          ]
+        },
+        {
+          "id": 7,
+          "name": "Plumber schema valid and matching the NAP",
+          "status": "fail",
+          "flags": [
+            "Plumber telephone is \"+1-310-617-9503\", must be \"+13106179503\" or \"(310) 617-9503\""
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Service schema on each service page",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 12,
+          "name": "Internal links between service and city pages",
+          "status": "fail",
+          "flags": [
+            "service page links to no city page (areas/<city-slug>.html)"
+          ]
+        },
+        {
+          "id": 13,
+          "name": "No broken internal links",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 14,
+          "name": "Mobile viewport meta",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 15,
+          "name": "Open Graph tags",
+          "status": "fail",
+          "flags": [
+            "missing og:image",
+            "SITE_URL unknown — see reports/needs-from-owner.md"
+          ]
+        },
+        {
+          "id": 16,
+          "name": "Page weight within budget",
+          "status": "pass",
+          "flags": []
+        }
+      ]
+    },
+    {
+      "path": "services/water-heaters.html",
+      "passPct": 62,
+      "passed": 8,
+      "applicable": 13,
+      "htmlBytes": 20056,
+      "assetBytes": 476823,
+      "items": [
+        {
+          "id": 1,
+          "name": "Unique title within length",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Unique meta description within length",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "Exactly one H1",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "H2–H6 in order",
+          "status": "fail",
+          "flags": [
+            "heading 12 is <h4> directly after <h2> (skips <h3>)"
+          ]
+        },
+        {
+          "id": 5,
+          "name": "Alt text on every image",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Canonical tag",
+          "status": "fail",
+          "flags": [
+            "SITE_URL unknown — see reports/needs-from-owner.md"
+          ]
+        },
+        {
+          "id": 7,
+          "name": "Plumber schema valid and matching the NAP",
+          "status": "fail",
+          "flags": [
+            "Plumber telephone is \"+1-310-617-9503\", must be \"+13106179503\" or \"(310) 617-9503\""
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Service schema on each service page",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 12,
+          "name": "Internal links between service and city pages",
+          "status": "fail",
+          "flags": [
+            "service page links to no city page (areas/<city-slug>.html)"
+          ]
+        },
+        {
+          "id": 13,
+          "name": "No broken internal links",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 14,
+          "name": "Mobile viewport meta",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 15,
+          "name": "Open Graph tags",
+          "status": "fail",
+          "flags": [
+            "missing og:image",
+            "SITE_URL unknown — see reports/needs-from-owner.md"
+          ]
+        },
+        {
+          "id": 16,
+          "name": "Page weight within budget",
+          "status": "pass",
+          "flags": []
+        }
+      ]
+    },
+    {
+      "path": "services/water-leak-detection.html",
+      "passPct": 54,
+      "passed": 7,
+      "applicable": 13,
+      "htmlBytes": 20045,
+      "assetBytes": 476823,
+      "items": [
+        {
+          "id": 1,
+          "name": "Unique title within length",
+          "status": "fail",
+          "flags": [
+            "title is 61 characters (allowed 30–60): \"Water Leak Detection in the South Bay, CA | Nassim’s Plumbing\""
+          ]
+        },
+        {
+          "id": 2,
+          "name": "Unique meta description within length",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "Exactly one H1",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "H2–H6 in order",
+          "status": "fail",
+          "flags": [
+            "heading 12 is <h4> directly after <h2> (skips <h3>)"
+          ]
+        },
+        {
+          "id": 5,
+          "name": "Alt text on every image",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Canonical tag",
+          "status": "fail",
+          "flags": [
+            "SITE_URL unknown — see reports/needs-from-owner.md"
+          ]
+        },
+        {
+          "id": 7,
+          "name": "Plumber schema valid and matching the NAP",
+          "status": "fail",
+          "flags": [
+            "Plumber telephone is \"+1-310-617-9503\", must be \"+13106179503\" or \"(310) 617-9503\""
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Service schema on each service page",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 12,
+          "name": "Internal links between service and city pages",
+          "status": "fail",
+          "flags": [
+            "service page links to no city page (areas/<city-slug>.html)"
+          ]
+        },
+        {
+          "id": 13,
+          "name": "No broken internal links",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 14,
+          "name": "Mobile viewport meta",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 15,
+          "name": "Open Graph tags",
+          "status": "fail",
+          "flags": [
+            "missing og:image",
+            "SITE_URL unknown — see reports/needs-from-owner.md"
+          ]
+        },
+        {
+          "id": 16,
+          "name": "Page weight within budget",
+          "status": "pass",
+          "flags": []
+        }
+      ]
+    },
+    {
+      "path": "services/water-softeners.html",
+      "passPct": 62,
+      "passed": 8,
+      "applicable": 13,
+      "htmlBytes": 20020,
+      "assetBytes": 476823,
+      "items": [
+        {
+          "id": 1,
+          "name": "Unique title within length",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Unique meta description within length",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "Exactly one H1",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "H2–H6 in order",
+          "status": "fail",
+          "flags": [
+            "heading 12 is <h4> directly after <h2> (skips <h3>)"
+          ]
+        },
+        {
+          "id": 5,
+          "name": "Alt text on every image",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Canonical tag",
+          "status": "fail",
+          "flags": [
+            "SITE_URL unknown — see reports/needs-from-owner.md"
+          ]
+        },
+        {
+          "id": 7,
+          "name": "Plumber schema valid and matching the NAP",
+          "status": "fail",
+          "flags": [
+            "Plumber telephone is \"+1-310-617-9503\", must be \"+13106179503\" or \"(310) 617-9503\""
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Service schema on each service page",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 12,
+          "name": "Internal links between service and city pages",
+          "status": "fail",
+          "flags": [
+            "service page links to no city page (areas/<city-slug>.html)"
+          ]
+        },
+        {
+          "id": 13,
+          "name": "No broken internal links",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 14,
+          "name": "Mobile viewport meta",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 15,
+          "name": "Open Graph tags",
+          "status": "fail",
+          "flags": [
+            "missing og:image",
+            "SITE_URL unknown — see reports/needs-from-owner.md"
+          ]
+        },
+        {
+          "id": 16,
+          "name": "Page weight within budget",
+          "status": "pass",
+          "flags": []
+        }
+      ]
+    }
+  ],
+  "site": [
+    {
+      "id": 9,
+      "name": "robots.txt correct",
+      "status": "fail",
+      "flags": [
+        "robots.txt does not exist at the site root"
+      ]
+    },
+    {
+      "id": 10,
+      "name": "sitemap.xml lists every public page",
+      "status": "fail",
+      "flags": [
+        "SITE_URL unknown — see reports/needs-from-owner.md",
+        "sitemap.xml does not exist at the site root"
+      ]
+    },
+    {
+      "id": 11,
+      "name": "admin.html and operator.html not indexable",
+      "status": "pass",
+      "flags": []
+    },
+    {
+      "id": 12,
+      "name": "Internal links between service and city pages",
+      "status": "fail",
+      "flags": [
+        "no city pages exist at areas/<city-slug>.html",
+        "areas/index.html does not exist"
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": 1,
+      "name": "Unique title within length",
+      "status": "fail",
+      "pagesApplicable": 22,
+      "pagesFailed": 8,
+      "failedPages": [
+        "index.html",
+        "services/bathroom-kitchen-remodeling.html",
+        "services/boiler-repair.html",
+        "services/garbage-disposal.html",
+        "services/sewer-line-repair.html",
+        "services/tankless-water-heaters.html",
+        "services/toilet-repair.html",
+        "services/water-leak-detection.html"
+      ],
+      "siteLevelFail": false
+    },
+    {
+      "id": 2,
+      "name": "Unique meta description within length",
+      "status": "pass",
+      "pagesApplicable": 22,
+      "pagesFailed": 0,
+      "failedPages": [],
+      "siteLevelFail": false
+    },
+    {
+      "id": 3,
+      "name": "Exactly one H1",
+      "status": "pass",
+      "pagesApplicable": 22,
+      "pagesFailed": 0,
+      "failedPages": [],
+      "siteLevelFail": false
+    },
+    {
+      "id": 4,
+      "name": "H2–H6 in order",
+      "status": "fail",
+      "pagesApplicable": 22,
+      "pagesFailed": 22,
+      "failedPages": [
+        "index.html",
+        "services/backflow-prevention.html",
+        "services/bathroom-kitchen-remodeling.html",
+        "services/boiler-repair.html",
+        "services/commercial-plumbing.html",
+        "services/drain-cleaning.html",
+        "services/emergency-plumbing.html",
+        "services/garbage-disposal.html",
+        "services/gas-line-repair.html",
+        "services/hydro-jetting.html",
+        "services/index.html",
+        "services/repiping.html",
+        "services/service-agreements.html",
+        "services/sewer-line-repair.html",
+        "services/shower-installation.html",
+        "services/slab-leak-repair.html",
+        "services/tankless-water-heaters.html",
+        "services/toilet-repair.html",
+        "services/water-filtration.html",
+        "services/water-heaters.html",
+        "services/water-leak-detection.html",
+        "services/water-softeners.html"
+      ],
+      "siteLevelFail": false
+    },
+    {
+      "id": 5,
+      "name": "Alt text on every image",
+      "status": "fail",
+      "pagesApplicable": 22,
+      "pagesFailed": 1,
+      "failedPages": [
+        "index.html"
+      ],
+      "siteLevelFail": false
+    },
+    {
+      "id": 6,
+      "name": "Canonical tag",
+      "status": "fail",
+      "pagesApplicable": 22,
+      "pagesFailed": 22,
+      "failedPages": [
+        "index.html",
+        "services/backflow-prevention.html",
+        "services/bathroom-kitchen-remodeling.html",
+        "services/boiler-repair.html",
+        "services/commercial-plumbing.html",
+        "services/drain-cleaning.html",
+        "services/emergency-plumbing.html",
+        "services/garbage-disposal.html",
+        "services/gas-line-repair.html",
+        "services/hydro-jetting.html",
+        "services/index.html",
+        "services/repiping.html",
+        "services/service-agreements.html",
+        "services/sewer-line-repair.html",
+        "services/shower-installation.html",
+        "services/slab-leak-repair.html",
+        "services/tankless-water-heaters.html",
+        "services/toilet-repair.html",
+        "services/water-filtration.html",
+        "services/water-heaters.html",
+        "services/water-leak-detection.html",
+        "services/water-softeners.html"
+      ],
+      "siteLevelFail": false
+    },
+    {
+      "id": 7,
+      "name": "Plumber schema valid and matching the NAP",
+      "status": "fail",
+      "pagesApplicable": 21,
+      "pagesFailed": 21,
+      "failedPages": [
+        "index.html",
+        "services/backflow-prevention.html",
+        "services/bathroom-kitchen-remodeling.html",
+        "services/boiler-repair.html",
+        "services/commercial-plumbing.html",
+        "services/drain-cleaning.html",
+        "services/emergency-plumbing.html",
+        "services/garbage-disposal.html",
+        "services/gas-line-repair.html",
+        "services/hydro-jetting.html",
+        "services/repiping.html",
+        "services/service-agreements.html",
+        "services/sewer-line-repair.html",
+        "services/shower-installation.html",
+        "services/slab-leak-repair.html",
+        "services/tankless-water-heaters.html",
+        "services/toilet-repair.html",
+        "services/water-filtration.html",
+        "services/water-heaters.html",
+        "services/water-leak-detection.html",
+        "services/water-softeners.html"
+      ],
+      "siteLevelFail": false
+    },
+    {
+      "id": 8,
+      "name": "Service schema on each service page",
+      "status": "pass",
+      "pagesApplicable": 20,
+      "pagesFailed": 0,
+      "failedPages": [],
+      "siteLevelFail": false
+    },
+    {
+      "id": 9,
+      "name": "robots.txt correct",
+      "status": "fail",
+      "pagesApplicable": 0,
+      "pagesFailed": 0,
+      "failedPages": [],
+      "siteLevelFail": true
+    },
+    {
+      "id": 10,
+      "name": "sitemap.xml lists every public page",
+      "status": "fail",
+      "pagesApplicable": 0,
+      "pagesFailed": 0,
+      "failedPages": [],
+      "siteLevelFail": true
+    },
+    {
+      "id": 11,
+      "name": "admin.html and operator.html not indexable",
+      "status": "pass",
+      "pagesApplicable": 0,
+      "pagesFailed": 0,
+      "failedPages": [],
+      "siteLevelFail": false
+    },
+    {
+      "id": 12,
+      "name": "Internal links between service and city pages",
+      "status": "fail",
+      "pagesApplicable": 20,
+      "pagesFailed": 20,
+      "failedPages": [
+        "services/backflow-prevention.html",
+        "services/bathroom-kitchen-remodeling.html",
+        "services/boiler-repair.html",
+        "services/commercial-plumbing.html",
+        "services/drain-cleaning.html",
+        "services/emergency-plumbing.html",
+        "services/garbage-disposal.html",
+        "services/gas-line-repair.html",
+        "services/hydro-jetting.html",
+        "services/repiping.html",
+        "services/service-agreements.html",
+        "services/sewer-line-repair.html",
+        "services/shower-installation.html",
+        "services/slab-leak-repair.html",
+        "services/tankless-water-heaters.html",
+        "services/toilet-repair.html",
+        "services/water-filtration.html",
+        "services/water-heaters.html",
+        "services/water-leak-detection.html",
+        "services/water-softeners.html"
+      ],
+      "siteLevelFail": true
+    },
+    {
+      "id": 13,
+      "name": "No broken internal links",
+      "status": "pass",
+      "pagesApplicable": 22,
+      "pagesFailed": 0,
+      "failedPages": [],
+      "siteLevelFail": false
+    },
+    {
+      "id": 14,
+      "name": "Mobile viewport meta",
+      "status": "pass",
+      "pagesApplicable": 22,
+      "pagesFailed": 0,
+      "failedPages": [],
+      "siteLevelFail": false
+    },
+    {
+      "id": 15,
+      "name": "Open Graph tags",
+      "status": "fail",
+      "pagesApplicable": 22,
+      "pagesFailed": 22,
+      "failedPages": [
+        "index.html",
+        "services/backflow-prevention.html",
+        "services/bathroom-kitchen-remodeling.html",
+        "services/boiler-repair.html",
+        "services/commercial-plumbing.html",
+        "services/drain-cleaning.html",
+        "services/emergency-plumbing.html",
+        "services/garbage-disposal.html",
+        "services/gas-line-repair.html",
+        "services/hydro-jetting.html",
+        "services/index.html",
+        "services/repiping.html",
+        "services/service-agreements.html",
+        "services/sewer-line-repair.html",
+        "services/shower-installation.html",
+        "services/slab-leak-repair.html",
+        "services/tankless-water-heaters.html",
+        "services/toilet-repair.html",
+        "services/water-filtration.html",
+        "services/water-heaters.html",
+        "services/water-leak-detection.html",
+        "services/water-softeners.html"
+      ],
+      "siteLevelFail": false
+    },
+    {
+      "id": 16,
+      "name": "Page weight within budget",
+      "status": "pass",
+      "pagesApplicable": 22,
+      "pagesFailed": 0,
+      "failedPages": [],
+      "siteLevelFail": false
+    }
+  ],
+  "summary": {
+    "itemsTotal": 16,
+    "itemsPassed": 7,
+    "score": "7/16",
+    "pagesAudited": 22,
+    "averagePagePassPct": 59,
+    "budget": {
+      "htmlBytes": 102400,
+      "assetBytes": 1572864
+    },
+    "heaviest": [
+      {
+        "file": "assets/logo.png",
+        "bytes": 313674
+      },
+      {
+        "file": "assets/mark.png",
+        "bytes": 83613
+      },
+      {
+        "file": "index.html",
+        "bytes": 60116
+      },
+      {
+        "file": "assets/chat.js",
+        "bytes": 27049
+      },
+      {
+        "file": "services/sewer-line-repair.html",
+        "bytes": 20280
+      }
+    ]
+  }
+}

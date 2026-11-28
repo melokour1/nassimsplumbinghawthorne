@@ -1,0 +1,269 @@
+{
+ "label": "SAMPLE-BEFORE (fake data, not a real audit)",
+ "date": "2099-01-01",
+ "pages": [
+  {
+   "path": "index.html",
+   "items": [
+    {
+     "id": 1,
+     "label": "Unique title within length",
+     "pass": true
+    },
+    {
+     "id": 2,
+     "label": "Unique meta description within length",
+     "pass": false
+    },
+    {
+     "id": 3,
+     "label": "Exactly one H1",
+     "pass": true
+    },
+    {
+     "id": 4,
+     "label": "H2-H6 in order",
+     "pass": false
+    },
+    {
+     "id": 5,
+     "label": "Alt text on every image",
+     "pass": true
+    },
+    {
+     "id": 6,
+     "label": "Canonical tag",
+     "pass": false
+    },
+    {
+     "id": 7,
+     "label": "Plumber schema valid and matching the NAP",
+     "pass": true
+    },
+    {
+     "id": 8,
+     "label": "Service schema on each service page",
+     "pass": false
+    },
+    {
+     "id": 9,
+     "label": "robots.txt correct",
+     "pass": false
+    },
+    {
+     "id": 10,
+     "label": "sitemap.xml lists every public page",
+     "pass": false
+    },
+    {
+     "id": 11,
+     "label": "admin.html and operator.html not indexable",
+     "pass": true
+    },
+    {
+     "id": 12,
+     "label": "Internal links between service and city pages",
+     "pass": false
+    },
+    {
+     "id": 13,
+     "label": "No broken links",
+     "pass": true
+    },
+    {
+     "id": 14,
+     "label": "Mobile viewport",
+     "pass": true
+    },
+    {
+     "id": 15,
+     "label": "Open Graph tags",
+     "pass": false
+    },
+    {
+     "id": 16,
+     "label": "Page weight within budget",
+     "pass": false
+    }
+   ],
+   "score": 44
+  },
+  {
+   "path": "services/index.html",
+   "items": [
+    {
+     "id": 1,
+     "label": "Unique title within length",
+     "pass": true
+    },
+    {
+     "id": 2,
+     "label": "Unique meta description within length",
+     "pass": false
+    },
+    {
+     "id": 3,
+     "label": "Exactly one H1",
+     "pass": true
+    },
+    {
+     "id": 4,
+     "label": "H2-H6 in order",
+     "pass": false
+    },
+    {
+     "id": 5,
+     "label": "Alt text on every image",
+     "pass": true
+    },
+    {
+     "id": 6,
+     "label": "Canonical tag",
+     "pass": false
+    },
+    {
+     "id": 7,
+     "label": "Plumber schema valid and matching the NAP",
+     "pass": true
+    },
+    {
+     "id": 8,
+     "label": "Service schema on each service page",
+     "pass": false
+    },
+    {
+     "id": 9,
+     "label": "robots.txt correct",
+     "pass": false
+    },
+    {
+     "id": 10,
+     "label": "sitemap.xml lists every public page",
+     "pass": false
+    },
+    {
+     "id": 11,
+     "label": "admin.html and operator.html not indexable",
+     "pass": true
+    },
+    {
+     "id": 12,
+     "label": "Internal links between service and city pages",
+     "pass": false
+    },
+    {
+     "id": 13,
+     "label": "No broken links",
+     "pass": true
+    },
+    {
+     "id": 14,
+     "label": "Mobile viewport",
+     "pass": true
+    },
+    {
+     "id": 15,
+     "label": "Open Graph tags",
+     "pass": false
+    },
+    {
+     "id": 16,
+     "label": "Page weight within budget",
+     "pass": false
+    }
+   ],
+   "score": 44
+  },
+  {
+   "path": "services/sample-service-a.html",
+   "items": [
+    {
+     "id": 1,
+     "label": "Unique title within length",
+     "pass": false
+    },
+    {
+     "id": 2,
+     "label": "Unique meta description within length",
+     "pass": false
+    },
+    {
+     "id": 3,
+     "label": "Exactly one H1",
+     "pass": true
+    },
+    {
+     "id": 4,
+     "label": "H2-H6 in order",
+     "pass": false
+    },
+    {
+     "id": 5,
+     "label": "Alt text on every image",
+     "pass": true
+    },
+    {
+     "id": 6,
+     "label": "Canonical tag",
+     "pass": false
+    },
+    {
+     "id": 7,
+     "label": "Plumber schema valid and matching the NAP",
+     "pass": true
+    },
+    {
+     "id": 8,
+     "label": "Service schema on each service page",
+     "pass": false
+    },
+    {
+     "id": 9,
+     "label": "robots.txt correct",
+     "pass": false
+    },
+    {
+     "id": 10,
+     "label": "sitemap.xml lists every public page",
+     "pass": false
+    },
+    {
+     "id": 11,
+     "label": "admin.html and operator.html not indexable",
+     "pass": true
+    },
+    {
+     "id": 12,
+     "label": "Internal links between service and city pages",
+     "pass": false
+    },
+    {
+     "id": 13,
+     "label": "No broken links",
+     "pass": true
+    },
+    {
+     "id": 14,
+     "label": "Mobile viewport",
+     "pass": true
+    },
+    {
+     "id": 15,
+     "label": "Open Graph tags",
+     "pass": false
+    },
+    {
+     "id": 16,
+     "label": "Page weight within budget",
+     "pass": false
+    }
+   ],
+   "score": 38
+  }
+ ],
+ "summary": {
+  "itemsTotal": 16,
+  "itemsPassed": 6,
+  "score": 38
+ }
+}

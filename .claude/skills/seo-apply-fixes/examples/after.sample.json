@@ -1,0 +1,373 @@
+{
+  "label": "after",
+  "date": "2026-11-28",
+  "pages": [
+    {
+      "path": "index.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Unique title within length (30-60)",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Unique meta description within length (70-160)",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "Exactly one H1",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "Headings in order",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 5,
+          "name": "Alt text on every image",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Canonical tag",
+          "status": "fail",
+          "flags": [
+            "no rel=canonical link"
+          ]
+        },
+        {
+          "id": 7,
+          "name": "Plumber schema valid, NAP character for character",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 8,
+          "name": "Service schema on each service page",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 12,
+          "name": "Internal links between service and city pages",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 13,
+          "name": "No broken internal links",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 14,
+          "name": "Mobile viewport",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 15,
+          "name": "Open Graph tags",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 16,
+          "name": "Page weight within budget",
+          "status": "pass",
+          "flags": []
+        }
+      ]
+    },
+    {
+      "path": "services/index.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Unique title within length (30-60)",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Unique meta description within length (70-160)",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "Exactly one H1",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "Headings in order",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 5,
+          "name": "Alt text on every image",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Canonical tag",
+          "status": "fail",
+          "flags": [
+            "no rel=canonical link"
+          ]
+        },
+        {
+          "id": 7,
+          "name": "Plumber schema valid, NAP character for character",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 8,
+          "name": "Service schema on each service page",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 12,
+          "name": "Internal links between service and city pages",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 13,
+          "name": "No broken internal links",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 14,
+          "name": "Mobile viewport",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 15,
+          "name": "Open Graph tags",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 16,
+          "name": "Page weight within budget",
+          "status": "pass",
+          "flags": []
+        }
+      ]
+    },
+    {
+      "path": "services/drain-cleaning.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Unique title within length (30-60)",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Unique meta description within length (70-160)",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "Exactly one H1",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "Headings in order",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 5,
+          "name": "Alt text on every image",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Canonical tag",
+          "status": "fail",
+          "flags": [
+            "no rel=canonical link"
+          ]
+        },
+        {
+          "id": 7,
+          "name": "Plumber schema valid, NAP character for character",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 8,
+          "name": "Service schema on each service page",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 12,
+          "name": "Internal links between service and city pages",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 13,
+          "name": "No broken internal links",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 14,
+          "name": "Mobile viewport",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 15,
+          "name": "Open Graph tags",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 16,
+          "name": "Page weight within budget",
+          "status": "pass",
+          "flags": []
+        }
+      ]
+    },
+    {
+      "path": "areas/hawthorne.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Unique title within length (30-60)",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Unique meta description within length (70-160)",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "Exactly one H1",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "Headings in order",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 5,
+          "name": "Alt text on every image",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Canonical tag",
+          "status": "fail",
+          "flags": [
+            "no rel=canonical link"
+          ]
+        },
+        {
+          "id": 7,
+          "name": "Plumber schema valid, NAP character for character",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 8,
+          "name": "Service schema on each service page",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 12,
+          "name": "Internal links between service and city pages",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 13,
+          "name": "No broken internal links",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 14,
+          "name": "Mobile viewport",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 15,
+          "name": "Open Graph tags",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 16,
+          "name": "Page weight within budget",
+          "status": "pass",
+          "flags": []
+        }
+      ]
+    }
+  ],
+  "site": [
+    {
+      "id": 9,
+      "name": "robots.txt correct",
+      "status": "pass",
+      "flags": []
+    },
+    {
+      "id": 10,
+      "name": "sitemap.xml lists every public page",
+      "status": "fail",
+      "flags": [
+        "sitemap.xml not found"
+      ]
+    },
+    {
+      "id": 11,
+      "name": "admin.html and operator.html not indexable",
+      "status": "pass",
+      "flags": []
+    }
+  ],
+  "summary": {
+    "itemsTotal": 16,
+    "itemsPassed": 14,
+    "score": 88
+  }
+}

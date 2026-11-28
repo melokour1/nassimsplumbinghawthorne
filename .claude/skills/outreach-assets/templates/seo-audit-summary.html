@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="outreach:kind" content="page">
+<meta name="outreach:onepage" content="true">
+<title>SEO audit summary | {{biz.name}}</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+@page{size:Letter;margin:0}
+{{{css}}}
+</style>
+</head>
+<body>
+<main class="page">
+  {{{sampleBanner}}}
+  <header class="head">
+    <div class="logo-tile"><img src="{{logo}}" alt="{{biz.name}}"></div>
+    <div class="head-main">
+      <p class="eyebrow">SEO audit summary</p>
+      <h1>Before and after, item by item</h1>
+      <p class="lede">Checklist results for the website only: design, SEO and GEO (how easy a page is for AI answer engines to quote).</p>
+    </div>
+    <address class="nap"><b>{{biz.name}}</b>{{biz.address}}<br>{{biz.phone}}<br>{{biz.licence}}</address>
+  </header>
+
+  <section class="sec">
+    <p class="eyebrow">Scores</p>
+    <div class="scores" style="margin-top:9px">
+      {{{scoreCards}}}
+    </div>
+  </section>
+
+  <section class="sec">
+    <p class="eyebrow">SEO checklist — pages passing each item</p>
+    <div style="margin-top:9px">
+      {{{seoTable}}}
+    </div>
+  </section>
+
+  <section class="sec cols">
+    <div>
+      <p class="eyebrow">Pages added and changed</p>
+      <div style="margin-top:8px">{{{pagesBlock}}}</div>
+    </div>
+    <div>
+      <p class="eyebrow">Open flags</p>
+      <div style="margin-top:8px">{{{flagsBlock}}}</div>
+    </div>
+  </section>
+
+  <footer class="foot">
+    <div>
+      <p class="honest">{{honestLine}} Search engines decide what they show and where.</p>
+      <p class="rule">{{figureRule}} No figure here is an estimate.</p>
+    </div>
+    <p class="meta">Prepared {{prepared}}<br>{{biz.name}} · {{biz.phone}}</p>
+  </footer>
+</main>
+</body>
+</html>

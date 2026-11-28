@@ -1,0 +1,65 @@
+{
+  "directory": "apple-business-connect",
+  "writer": "a",
+  "round": 1,
+  "score": 10,
+  "pass": true,
+  "items": [
+    {
+      "id": 1,
+      "name": "NAP matches AGENTS.md character for character",
+      "status": "pass",
+      "flags": []
+    },
+    {
+      "id": 2,
+      "name": "Within the directory's character limits",
+      "status": "pass",
+      "flags": []
+    },
+    {
+      "id": 3,
+      "name": "Correct categories",
+      "status": "pass",
+      "flags": []
+    },
+    {
+      "id": 4,
+      "name": "Natural keywords",
+      "status": "pass",
+      "flags": []
+    },
+    {
+      "id": 5,
+      "name": "Unique description per directory",
+      "status": "pass",
+      "flags": []
+    },
+    {
+      "id": 6,
+      "name": "No unverifiable claims",
+      "status": "pass",
+      "flags": []
+    },
+    {
+      "id": 7,
+      "name": "No missing required field except those logged as unknown",
+      "status": "pass",
+      "flags": []
+    }
+  ],
+  "draft": "citations/drafts/apple-business-connect/a-r1.md",
+  "gatesFailed": [],
+  "comparedWith": [
+    "angi/a-r1",
+    "bbb/a-r1",
+    "bing-places/a-r1",
+    "facebook/a-r1",
+    "google-business-profile/a-r1",
+    "nextdoor/a-r1",
+    "thumbtack/a-r1",
+    "yellow-pages/a-r1",
+    "yelp/a-r1"
+  ],
+  "readAloudJudgment": "pass"
+}

@@ -1,0 +1,249 @@
+{
+  "label": "good-fixture",
+  "date": "2026-11-28",
+  "root": "fixtures/geo-audit/good",
+  "pages": [
+    {
+      "path": "areas/hawthorne.html",
+      "type": "city",
+      "score": 100,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "pass",
+          "flags": [],
+          "detail": "\"Last updated November 28, 2026\" (2026-11-28), in a <time datetime> element"
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Nassim’s Plumbing LLC is a licensed plumbing company based at 4249 W 138th St #B in Hawthorne, CA 90250.",
+          "It provides plumbing services such as drain cleaning, water heaters and emergency plumbing in Hawthorne and across the South Bay, Los Angeles County."
+        ],
+        "firstTwoSentencesWords": 42,
+        "faqQuestions": [
+          "Where is Nassim’s Plumbing located in Hawthorne?",
+          "Which plumbing services are available in Hawthorne?",
+          "How do I reach a plumber in Hawthorne in an emergency?",
+          "Is Nassim’s Plumbing licensed in California?"
+        ]
+      }
+    },
+    {
+      "path": "index.html",
+      "type": "home",
+      "score": 100,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "n/a",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "n/a",
+          "flags": []
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": [],
+          "detail": "permitted wording not counted (design-audit/scripts/permitted-wording.json): \"24 Hour emergency line\" (home-counter-24-hour-emergency-line)"
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "pass",
+          "flags": [],
+          "detail": "\"Last updated November 28, 2026\" (2026-11-28), in a <time datetime> element"
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Nassim’s Plumbing LLC is a licensed plumbing company based at 4249 W 138th St #B in Hawthorne, CA 90250.",
+          "It provides drain cleaning, water heaters and emergency plumbing across the South Bay, Los Angeles County."
+        ],
+        "firstTwoSentencesWords": 35,
+        "faqQuestions": []
+      }
+    },
+    {
+      "path": "services/drain-cleaning.html",
+      "type": "service",
+      "score": 100,
+      "items": [
+        {
+          "id": 1,
+          "name": "Direct answer in the first two sentences",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 2,
+          "name": "Business, service and city named plainly",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 3,
+          "name": "FAQ section with real customer questions",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 4,
+          "name": "FAQ schema matches the visible FAQ",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 5,
+          "name": "No unsourced statistic",
+          "status": "pass",
+          "flags": []
+        },
+        {
+          "id": 6,
+          "name": "Visible last-updated date",
+          "status": "pass",
+          "flags": [],
+          "detail": "\"Last updated November 28, 2026\" (2026-11-28), in a <time datetime> element"
+        },
+        {
+          "id": 7,
+          "name": "No vague filler",
+          "status": "pass",
+          "flags": []
+        }
+      ],
+      "evidence": {
+        "firstTwoSentences": [
+          "Drain cleaning clears slow or blocked sink, tub, shower, laundry and main sewer lines.",
+          "Nassim’s Plumbing LLC provides drain cleaning in Hawthorne and across the South Bay, Los Angeles County, CA."
+        ],
+        "firstTwoSentencesWords": 31,
+        "faqQuestions": [
+          "What causes a drain to clog?",
+          "How do I know if a slow drain is a main line problem?",
+          "Is drain cleaning the same as hydro jetting?",
+          "Who does drain cleaning in Hawthorne, CA?"
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "itemsTotal": 7,
+    "itemsPassed": 7,
+    "score": 100,
+    "averagePageScore": 100,
+    "items": [
+      {
+        "id": 1,
+        "name": "Direct answer in the first two sentences",
+        "status": "pass",
+        "applies": 3,
+        "failing": []
+      },
+      {
+        "id": 2,
+        "name": "Business, service and city named plainly",
+        "status": "pass",
+        "applies": 3,
+        "failing": []
+      },
+      {
+        "id": 3,
+        "name": "FAQ section with real customer questions",
+        "status": "pass",
+        "applies": 2,
+        "failing": []
+      },
+      {
+        "id": 4,
+        "name": "FAQ schema matches the visible FAQ",
+        "status": "pass",
+        "applies": 2,
+        "failing": []
+      },
+      {
+        "id": 5,
+        "name": "No unsourced statistic",
+        "status": "pass",
+        "applies": 3,
+        "failing": []
+      },
+      {
+        "id": 6,
+        "name": "Visible last-updated date",
+        "status": "pass",
+        "applies": 3,
+        "failing": []
+      },
+      {
+        "id": 7,
+        "name": "No vague filler",
+        "status": "pass",
+        "applies": 3,
+        "failing": []
+      }
+    ]
+  }
+}

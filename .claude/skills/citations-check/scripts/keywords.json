@@ -1,0 +1,43 @@
+{
+  "about": "Keyword lists and thresholds for checklist item 4 (natural keywords). Service groups come from the 20 services and the keyword pattern in AGENTS.md section 1; place terms are the 16 names in AGENTS.md section 2 plus the service-area wording. Matching is case-insensitive on whole words; hyphens count as spaces. Longer forms are matched first, so `emergency plumbing` is not also counted as `plumbing`.",
+  "thresholds": {
+    "maxPerHundredWords": 2,
+    "repeatedPhraseMinWords": 3,
+    "repeatedPhraseMaxWords": 5,
+    "maxPlaceRun": 5,
+    "maxServiceRun": 6,
+    "note": "Allowed repeats of one keyword group or one exact 3-5 word phrase = maxPerHundredWords x ceil(words / 100), counted per description. A run is a list of keywords separated only by commas, `and`, `or`, `&` or the state `CA`."
+  },
+  "serviceGroups": {
+    "plumber": ["plumber", "plumbers"],
+    "plumbing": ["plumbing"],
+    "emergency plumbing": ["emergency plumbing", "emergency plumber", "emergency plumbers"],
+    "commercial plumbing": ["commercial plumbing", "commercial plumber", "commercial plumbers"],
+    "drain cleaning": ["drain cleaning", "drain", "drains"],
+    "hydro jetting": ["hydro jetting", "hydrojetting"],
+    "sewer line": ["sewer line", "sewer lines", "sewer"],
+    "leak detection": ["leak detection", "water leak detection"],
+    "slab leak": ["slab leak", "slab leaks"],
+    "repiping": ["repiping", "repipe", "repipes"],
+    "water heater": ["water heater", "water heaters"],
+    "tankless water heater": ["tankless water heater", "tankless water heaters", "tankless"],
+    "boiler": ["boiler", "boilers"],
+    "gas line": ["gas line", "gas lines"],
+    "backflow": ["backflow", "backflow prevention"],
+    "toilet": ["toilet", "toilets"],
+    "shower": ["shower", "showers"],
+    "garbage disposal": ["garbage disposal", "garbage disposals"],
+    "remodeling": ["remodeling", "remodel", "remodels"],
+    "water filtration": ["water filtration", "water filter", "water filters"],
+    "water softener": ["water softener", "water softeners"],
+    "service agreement": ["service agreement", "service agreements"]
+  },
+  "placeTerms": [
+    "South Bay", "Los Angeles County",
+    "Torrance", "Inglewood", "Gardena", "El Segundo", "Lawndale", "Hawthorne",
+    "Manhattan Beach", "Redondo Beach", "Hermosa Beach", "Westchester",
+    "Playa del Rey", "Carson", "Lomita", "Harbor City", "Palos Verdes",
+    "Marina del Rey"
+  ],
+  "runSeparators": ["and", "or", "ca"]
+}

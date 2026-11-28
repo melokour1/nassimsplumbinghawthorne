@@ -1,0 +1,3725 @@
+{
+  "label": "before",
+  "date": "2026-11-28",
+  "root": ".",
+  "brief": "brief/design-brief.md",
+  "widths": [
+    1440,
+    390
+  ],
+  "viewports": [
+    "1440 × 900",
+    "390 × 844"
+  ],
+  "screenshots": "reports/screenshots/before/",
+  "pages": [
+    {
+      "path": "index.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"© Nassim’s Plumbing LLC. All rights res…\"",
+              "selector": "div.wrap > div.foot-bottom > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"2026\"",
+              "selector": "div.foot-bottom > span > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"CA Lic. No 1155035 · Quality Work. Hone…\"",
+              "selector": "div.wrap > div.foot-bottom > span.lic"
+            }
+          ],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "14 text element(s) not measurable (over canvas ×14): neither passed nor failed"
+            },
+            {
+              "widths": [
+                390
+              ],
+              "message": "5 text element(s) not measurable (over canvas ×5): neither passed nor failed"
+            }
+          ],
+          "measured": 251,
+          "notMeasurable": 19
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "pass",
+          "flags": [],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\" (book)"
+            },
+            {
+              "widths": [
+                390
+              ],
+              "message": "primary call to action: \"CALL\" (call)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "percentage figure \"100%\" in page text: \"100%\"",
+              "selector": "div.stats.in > div.stat > b"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "years in business figure \"15 Years on the tools\" in page text: \"15 Years on the tools\"",
+              "selector": "div.wrap > div.stats.in > div.stat"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "response time figure \"24 Hour\" in page text: \"24 Hour emergency line\"",
+              "selector": "div.wrap > div.stats.in > div.stat"
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "path": "services/backflow-prevention.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 2.40:1, needs 4.5:1 (#8ea3c4 at 45% on #050d1c, 11px) ×2: \"/\"",
+              "selector": "div.in > div.crumbs > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"© Nassim’s Plumbing LLC. All rights res…\"",
+              "selector": "div.wrap > div.foot-bottom > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"2026\"",
+              "selector": "div.foot-bottom > span > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"CA Lic. No 1155035 · Quality Work. Hone…\"",
+              "selector": "div.wrap > div.foot-bottom > span.lic"
+            }
+          ],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "2 text element(s) not measurable (over svg ×1, over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 242,
+          "notMeasurable": 4
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                390
+              ],
+              "message": "2 competing primary calls to action in the first viewport: \"SCHEDULE SERVICE\" (book), \"CALL\" (call)",
+              "selector": "div.in > div.cta > button.btn.btn-solid"
+            }
+          ],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"SCHEDULE SERVICE\", \"BOOK ONLINE\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "\"(310) 617-9503\" is shown but not a link; must link to tel:+13106179503: \"Call (310) 617-9503\"",
+              "selector": "div.two-col > div.callout.in > button.btn"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "path": "services/bathroom-kitchen-remodeling.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 2.40:1, needs 4.5:1 (#8ea3c4 at 45% on #050d1c, 11px) ×2: \"/\"",
+              "selector": "div.in > div.crumbs > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"© Nassim’s Plumbing LLC. All rights res…\"",
+              "selector": "div.wrap > div.foot-bottom > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"2026\"",
+              "selector": "div.foot-bottom > span > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"CA Lic. No 1155035 · Quality Work. Hone…\"",
+              "selector": "div.wrap > div.foot-bottom > span.lic"
+            }
+          ],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "2 text element(s) not measurable (over svg ×1, over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 242,
+          "notMeasurable": 4
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                390
+              ],
+              "message": "2 competing primary calls to action in the first viewport: \"SCHEDULE SERVICE\" (book), \"CALL\" (call)",
+              "selector": "div.in > div.cta > button.btn.btn-solid"
+            }
+          ],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"SCHEDULE SERVICE\", \"BOOK ONLINE\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "\"(310) 617-9503\" is shown but not a link; must link to tel:+13106179503: \"Call (310) 617-9503\"",
+              "selector": "div.two-col > div.callout.in > button.btn"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "path": "services/boiler-repair.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 2.40:1, needs 4.5:1 (#8ea3c4 at 45% on #050d1c, 11px) ×2: \"/\"",
+              "selector": "div.in > div.crumbs > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"© Nassim’s Plumbing LLC. All rights res…\"",
+              "selector": "div.wrap > div.foot-bottom > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"2026\"",
+              "selector": "div.foot-bottom > span > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"CA Lic. No 1155035 · Quality Work. Hone…\"",
+              "selector": "div.wrap > div.foot-bottom > span.lic"
+            }
+          ],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "2 text element(s) not measurable (over svg ×1, over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 242,
+          "notMeasurable": 4
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                390
+              ],
+              "message": "2 competing primary calls to action in the first viewport: \"SCHEDULE SERVICE\" (book), \"CALL\" (call)",
+              "selector": "div.in > div.cta > button.btn.btn-solid"
+            }
+          ],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"SCHEDULE SERVICE\", \"BOOK ONLINE\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "\"(310) 617-9503\" is shown but not a link; must link to tel:+13106179503: \"Call (310) 617-9503\"",
+              "selector": "div.two-col > div.callout.in > button.btn"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "path": "services/commercial-plumbing.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 2.40:1, needs 4.5:1 (#8ea3c4 at 45% on #050d1c, 11px) ×2: \"/\"",
+              "selector": "div.in > div.crumbs > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"© Nassim’s Plumbing LLC. All rights res…\"",
+              "selector": "div.wrap > div.foot-bottom > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"2026\"",
+              "selector": "div.foot-bottom > span > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"CA Lic. No 1155035 · Quality Work. Hone…\"",
+              "selector": "div.wrap > div.foot-bottom > span.lic"
+            }
+          ],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "2 text element(s) not measurable (over svg ×1, over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 242,
+          "notMeasurable": 4
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                390
+              ],
+              "message": "2 competing primary calls to action in the first viewport: \"SCHEDULE SERVICE\" (book), \"CALL\" (call)",
+              "selector": "div.in > div.cta > button.btn.btn-solid"
+            }
+          ],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"SCHEDULE SERVICE\", \"BOOK ONLINE\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "\"(310) 617-9503\" is shown but not a link; must link to tel:+13106179503: \"Call (310) 617-9503\"",
+              "selector": "div.two-col > div.callout.in > button.btn"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "path": "services/drain-cleaning.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 2.40:1, needs 4.5:1 (#8ea3c4 at 45% on #050d1c, 11px) ×2: \"/\"",
+              "selector": "div.in > div.crumbs > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"© Nassim’s Plumbing LLC. All rights res…\"",
+              "selector": "div.wrap > div.foot-bottom > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"2026\"",
+              "selector": "div.foot-bottom > span > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"CA Lic. No 1155035 · Quality Work. Hone…\"",
+              "selector": "div.wrap > div.foot-bottom > span.lic"
+            }
+          ],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "2 text element(s) not measurable (over svg ×1, over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 242,
+          "notMeasurable": 4
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                390
+              ],
+              "message": "2 competing primary calls to action in the first viewport: \"SCHEDULE SERVICE\" (book), \"CALL\" (call)",
+              "selector": "div.in > div.cta > button.btn.btn-solid"
+            }
+          ],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"SCHEDULE SERVICE\", \"BOOK ONLINE\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "\"(310) 617-9503\" is shown but not a link; must link to tel:+13106179503: \"Call (310) 617-9503\"",
+              "selector": "div.two-col > div.callout.in > button.btn"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "path": "services/emergency-plumbing.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 2.40:1, needs 4.5:1 (#8ea3c4 at 45% on #050d1c, 11px) ×2: \"/\"",
+              "selector": "div.in > div.crumbs > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"© Nassim’s Plumbing LLC. All rights res…\"",
+              "selector": "div.wrap > div.foot-bottom > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"2026\"",
+              "selector": "div.foot-bottom > span > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"CA Lic. No 1155035 · Quality Work. Hone…\"",
+              "selector": "div.wrap > div.foot-bottom > span.lic"
+            }
+          ],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "2 text element(s) not measurable (over svg ×1, over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 242,
+          "notMeasurable": 4
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                390
+              ],
+              "message": "2 competing primary calls to action in the first viewport: \"SCHEDULE SERVICE\" (book), \"CALL\" (call)",
+              "selector": "div.in > div.cta > button.btn.btn-solid"
+            }
+          ],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"SCHEDULE SERVICE\", \"BOOK ONLINE\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "\"(310) 617-9503\" is shown but not a link; must link to tel:+13106179503: \"Call (310) 617-9503\"",
+              "selector": "div.two-col > div.callout.in > button.btn"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "response time figure \"24/7\" in <meta og:description>: \"24/7 response - across the South Bay, Los Angeles County. CA Lic. No …\""
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "path": "services/garbage-disposal.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 2.40:1, needs 4.5:1 (#8ea3c4 at 45% on #050d1c, 11px) ×2: \"/\"",
+              "selector": "div.in > div.crumbs > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"© Nassim’s Plumbing LLC. All rights res…\"",
+              "selector": "div.wrap > div.foot-bottom > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"2026\"",
+              "selector": "div.foot-bottom > span > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"CA Lic. No 1155035 · Quality Work. Hone…\"",
+              "selector": "div.wrap > div.foot-bottom > span.lic"
+            }
+          ],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "2 text element(s) not measurable (over svg ×1, over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 242,
+          "notMeasurable": 4
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                390
+              ],
+              "message": "2 competing primary calls to action in the first viewport: \"SCHEDULE SERVICE\" (book), \"CALL\" (call)",
+              "selector": "div.in > div.cta > button.btn.btn-solid"
+            }
+          ],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"SCHEDULE SERVICE\", \"BOOK ONLINE\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "\"(310) 617-9503\" is shown but not a link; must link to tel:+13106179503: \"Call (310) 617-9503\"",
+              "selector": "div.two-col > div.callout.in > button.btn"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "path": "services/gas-line-repair.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 2.40:1, needs 4.5:1 (#8ea3c4 at 45% on #050d1c, 11px) ×2: \"/\"",
+              "selector": "div.in > div.crumbs > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"© Nassim’s Plumbing LLC. All rights res…\"",
+              "selector": "div.wrap > div.foot-bottom > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"2026\"",
+              "selector": "div.foot-bottom > span > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"CA Lic. No 1155035 · Quality Work. Hone…\"",
+              "selector": "div.wrap > div.foot-bottom > span.lic"
+            }
+          ],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "2 text element(s) not measurable (over svg ×1, over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 242,
+          "notMeasurable": 4
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                390
+              ],
+              "message": "2 competing primary calls to action in the first viewport: \"SCHEDULE SERVICE\" (book), \"CALL\" (call)",
+              "selector": "div.in > div.cta > button.btn.btn-solid"
+            }
+          ],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"SCHEDULE SERVICE\", \"BOOK ONLINE\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "\"(310) 617-9503\" is shown but not a link; must link to tel:+13106179503: \"Call (310) 617-9503\"",
+              "selector": "div.two-col > div.callout.in > button.btn"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "response time figure \"24/7\" in page text: \"24/7 response\"",
+              "selector": "div.rel-grid.in > a.rel > span"
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "path": "services/hydro-jetting.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 2.40:1, needs 4.5:1 (#8ea3c4 at 45% on #050d1c, 11px) ×2: \"/\"",
+              "selector": "div.in > div.crumbs > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"© Nassim’s Plumbing LLC. All rights res…\"",
+              "selector": "div.wrap > div.foot-bottom > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"2026\"",
+              "selector": "div.foot-bottom > span > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"CA Lic. No 1155035 · Quality Work. Hone…\"",
+              "selector": "div.wrap > div.foot-bottom > span.lic"
+            }
+          ],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "2 text element(s) not measurable (over svg ×1, over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 242,
+          "notMeasurable": 4
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                390
+              ],
+              "message": "2 competing primary calls to action in the first viewport: \"SCHEDULE SERVICE\" (book), \"CALL\" (call)",
+              "selector": "div.in > div.cta > button.btn.btn-solid"
+            }
+          ],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"SCHEDULE SERVICE\", \"BOOK ONLINE\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "\"(310) 617-9503\" is shown but not a link; must link to tel:+13106179503: \"Call (310) 617-9503\"",
+              "selector": "div.two-col > div.callout.in > button.btn"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "path": "services/index.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 2.40:1, needs 4.5:1 (#8ea3c4 at 45% on #050d1c, 11px): \"/\"",
+              "selector": "div.in > div.crumbs > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"© Nassim’s Plumbing LLC. All rights res…\"",
+              "selector": "div.wrap > div.foot-bottom > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"2026\"",
+              "selector": "div.foot-bottom > span > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"CA Lic. No 1155035 · Quality Work. Hone…\"",
+              "selector": "div.wrap > div.foot-bottom > span.lic"
+            }
+          ],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "1 text element(s) not measurable (over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 260,
+          "notMeasurable": 2
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "2 competing primary calls to action in the first viewport: \"BOOK ONLINE\" (book), \"CALL (310) 617-9503\" (call)",
+              "selector": "header#nav > div.nav-actions > button.nav-book"
+            }
+          ],
+          "notes": [
+            {
+              "widths": [
+                390
+              ],
+              "message": "primary call to action: \"CALL (310) 617-9503\", \"CALL\" (call)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "path": "services/repiping.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 2.40:1, needs 4.5:1 (#8ea3c4 at 45% on #050d1c, 11px) ×2: \"/\"",
+              "selector": "div.in > div.crumbs > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"© Nassim’s Plumbing LLC. All rights res…\"",
+              "selector": "div.wrap > div.foot-bottom > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"2026\"",
+              "selector": "div.foot-bottom > span > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"CA Lic. No 1155035 · Quality Work. Hone…\"",
+              "selector": "div.wrap > div.foot-bottom > span.lic"
+            }
+          ],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "2 text element(s) not measurable (over svg ×1, over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 242,
+          "notMeasurable": 4
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                390
+              ],
+              "message": "2 competing primary calls to action in the first viewport: \"SCHEDULE SERVICE\" (book), \"CALL\" (call)",
+              "selector": "div.in > div.cta > button.btn.btn-solid"
+            }
+          ],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"SCHEDULE SERVICE\", \"BOOK ONLINE\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "\"(310) 617-9503\" is shown but not a link; must link to tel:+13106179503: \"Call (310) 617-9503\"",
+              "selector": "div.two-col > div.callout.in > button.btn"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "path": "services/service-agreements.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 2.40:1, needs 4.5:1 (#8ea3c4 at 45% on #050d1c, 11px) ×2: \"/\"",
+              "selector": "div.in > div.crumbs > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"© Nassim’s Plumbing LLC. All rights res…\"",
+              "selector": "div.wrap > div.foot-bottom > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"2026\"",
+              "selector": "div.foot-bottom > span > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"CA Lic. No 1155035 · Quality Work. Hone…\"",
+              "selector": "div.wrap > div.foot-bottom > span.lic"
+            }
+          ],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "2 text element(s) not measurable (over svg ×1, over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 242,
+          "notMeasurable": 4
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                390
+              ],
+              "message": "2 competing primary calls to action in the first viewport: \"SCHEDULE SERVICE\" (book), \"CALL\" (call)",
+              "selector": "div.in > div.cta > button.btn.btn-solid"
+            }
+          ],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"SCHEDULE SERVICE\", \"BOOK ONLINE\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "\"(310) 617-9503\" is shown but not a link; must link to tel:+13106179503: \"Call (310) 617-9503\"",
+              "selector": "div.two-col > div.callout.in > button.btn"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "path": "services/sewer-line-repair.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 2.40:1, needs 4.5:1 (#8ea3c4 at 45% on #050d1c, 11px) ×2: \"/\"",
+              "selector": "div.in > div.crumbs > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"© Nassim’s Plumbing LLC. All rights res…\"",
+              "selector": "div.wrap > div.foot-bottom > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"2026\"",
+              "selector": "div.foot-bottom > span > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"CA Lic. No 1155035 · Quality Work. Hone…\"",
+              "selector": "div.wrap > div.foot-bottom > span.lic"
+            }
+          ],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "2 text element(s) not measurable (over svg ×1, over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 242,
+          "notMeasurable": 4
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                390
+              ],
+              "message": "2 competing primary calls to action in the first viewport: \"SCHEDULE SERVICE\" (book), \"CALL\" (call)",
+              "selector": "div.in > div.cta > button.btn.btn-solid"
+            }
+          ],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"SCHEDULE SERVICE\", \"BOOK ONLINE\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "\"(310) 617-9503\" is shown but not a link; must link to tel:+13106179503: \"Call (310) 617-9503\"",
+              "selector": "div.two-col > div.callout.in > button.btn"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "response time figure \"24/7\" in page text: \"24/7 response\"",
+              "selector": "div.rel-grid.in > a.rel > span"
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "path": "services/shower-installation.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 2.40:1, needs 4.5:1 (#8ea3c4 at 45% on #050d1c, 11px) ×2: \"/\"",
+              "selector": "div.in > div.crumbs > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"© Nassim’s Plumbing LLC. All rights res…\"",
+              "selector": "div.wrap > div.foot-bottom > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"2026\"",
+              "selector": "div.foot-bottom > span > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"CA Lic. No 1155035 · Quality Work. Hone…\"",
+              "selector": "div.wrap > div.foot-bottom > span.lic"
+            }
+          ],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "2 text element(s) not measurable (over svg ×1, over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 242,
+          "notMeasurable": 4
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                390
+              ],
+              "message": "2 competing primary calls to action in the first viewport: \"SCHEDULE SERVICE\" (book), \"CALL\" (call)",
+              "selector": "div.in > div.cta > button.btn.btn-solid"
+            }
+          ],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"SCHEDULE SERVICE\", \"BOOK ONLINE\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "\"(310) 617-9503\" is shown but not a link; must link to tel:+13106179503: \"Call (310) 617-9503\"",
+              "selector": "div.two-col > div.callout.in > button.btn"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "path": "services/slab-leak-repair.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 2.40:1, needs 4.5:1 (#8ea3c4 at 45% on #050d1c, 11px) ×2: \"/\"",
+              "selector": "div.in > div.crumbs > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"© Nassim’s Plumbing LLC. All rights res…\"",
+              "selector": "div.wrap > div.foot-bottom > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"2026\"",
+              "selector": "div.foot-bottom > span > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"CA Lic. No 1155035 · Quality Work. Hone…\"",
+              "selector": "div.wrap > div.foot-bottom > span.lic"
+            }
+          ],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "2 text element(s) not measurable (over svg ×1, over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 242,
+          "notMeasurable": 4
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                390
+              ],
+              "message": "2 competing primary calls to action in the first viewport: \"SCHEDULE SERVICE\" (book), \"CALL\" (call)",
+              "selector": "div.in > div.cta > button.btn.btn-solid"
+            }
+          ],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"SCHEDULE SERVICE\", \"BOOK ONLINE\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "\"(310) 617-9503\" is shown but not a link; must link to tel:+13106179503: \"Call (310) 617-9503\"",
+              "selector": "div.two-col > div.callout.in > button.btn"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "response time figure \"24/7\" in page text: \"24/7 response\"",
+              "selector": "div.rel-grid.in > a.rel > span"
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "path": "services/tankless-water-heaters.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 2.40:1, needs 4.5:1 (#8ea3c4 at 45% on #050d1c, 11px) ×2: \"/\"",
+              "selector": "div.in > div.crumbs > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"© Nassim’s Plumbing LLC. All rights res…\"",
+              "selector": "div.wrap > div.foot-bottom > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"2026\"",
+              "selector": "div.foot-bottom > span > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"CA Lic. No 1155035 · Quality Work. Hone…\"",
+              "selector": "div.wrap > div.foot-bottom > span.lic"
+            }
+          ],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "2 text element(s) not measurable (over svg ×1, over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 242,
+          "notMeasurable": 4
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                390
+              ],
+              "message": "2 competing primary calls to action in the first viewport: \"SCHEDULE SERVICE\" (book), \"CALL\" (call)",
+              "selector": "div.in > div.cta > button.btn.btn-solid"
+            }
+          ],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"SCHEDULE SERVICE\", \"BOOK ONLINE\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "\"(310) 617-9503\" is shown but not a link; must link to tel:+13106179503: \"Call (310) 617-9503\"",
+              "selector": "div.two-col > div.callout.in > button.btn"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "path": "services/toilet-repair.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 2.40:1, needs 4.5:1 (#8ea3c4 at 45% on #050d1c, 11px) ×2: \"/\"",
+              "selector": "div.in > div.crumbs > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"© Nassim’s Plumbing LLC. All rights res…\"",
+              "selector": "div.wrap > div.foot-bottom > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"2026\"",
+              "selector": "div.foot-bottom > span > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"CA Lic. No 1155035 · Quality Work. Hone…\"",
+              "selector": "div.wrap > div.foot-bottom > span.lic"
+            }
+          ],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "2 text element(s) not measurable (over svg ×1, over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 242,
+          "notMeasurable": 4
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                390
+              ],
+              "message": "2 competing primary calls to action in the first viewport: \"SCHEDULE SERVICE\" (book), \"CALL\" (call)",
+              "selector": "div.in > div.cta > button.btn.btn-solid"
+            }
+          ],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"SCHEDULE SERVICE\", \"BOOK ONLINE\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "\"(310) 617-9503\" is shown but not a link; must link to tel:+13106179503: \"Call (310) 617-9503\"",
+              "selector": "div.two-col > div.callout.in > button.btn"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "path": "services/water-filtration.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 2.40:1, needs 4.5:1 (#8ea3c4 at 45% on #050d1c, 11px) ×2: \"/\"",
+              "selector": "div.in > div.crumbs > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"© Nassim’s Plumbing LLC. All rights res…\"",
+              "selector": "div.wrap > div.foot-bottom > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"2026\"",
+              "selector": "div.foot-bottom > span > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"CA Lic. No 1155035 · Quality Work. Hone…\"",
+              "selector": "div.wrap > div.foot-bottom > span.lic"
+            }
+          ],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "2 text element(s) not measurable (over svg ×1, over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 242,
+          "notMeasurable": 4
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                390
+              ],
+              "message": "2 competing primary calls to action in the first viewport: \"SCHEDULE SERVICE\" (book), \"CALL\" (call)",
+              "selector": "div.in > div.cta > button.btn.btn-solid"
+            }
+          ],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"SCHEDULE SERVICE\", \"BOOK ONLINE\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "\"(310) 617-9503\" is shown but not a link; must link to tel:+13106179503: \"Call (310) 617-9503\"",
+              "selector": "div.two-col > div.callout.in > button.btn"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "path": "services/water-heaters.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 2.40:1, needs 4.5:1 (#8ea3c4 at 45% on #050d1c, 11px) ×2: \"/\"",
+              "selector": "div.in > div.crumbs > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"© Nassim’s Plumbing LLC. All rights res…\"",
+              "selector": "div.wrap > div.foot-bottom > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"2026\"",
+              "selector": "div.foot-bottom > span > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"CA Lic. No 1155035 · Quality Work. Hone…\"",
+              "selector": "div.wrap > div.foot-bottom > span.lic"
+            }
+          ],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "2 text element(s) not measurable (over svg ×1, over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 242,
+          "notMeasurable": 4
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                390
+              ],
+              "message": "2 competing primary calls to action in the first viewport: \"SCHEDULE SERVICE\" (book), \"CALL\" (call)",
+              "selector": "div.in > div.cta > button.btn.btn-solid"
+            }
+          ],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"SCHEDULE SERVICE\", \"BOOK ONLINE\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "\"(310) 617-9503\" is shown but not a link; must link to tel:+13106179503: \"Call (310) 617-9503\"",
+              "selector": "div.two-col > div.callout.in > button.btn"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "response time figure \"24/7\" in page text: \"24/7 response\"",
+              "selector": "div.rel-grid.in > a.rel > span"
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "path": "services/water-leak-detection.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 2.40:1, needs 4.5:1 (#8ea3c4 at 45% on #050d1c, 11px) ×2: \"/\"",
+              "selector": "div.in > div.crumbs > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"© Nassim’s Plumbing LLC. All rights res…\"",
+              "selector": "div.wrap > div.foot-bottom > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"2026\"",
+              "selector": "div.foot-bottom > span > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"CA Lic. No 1155035 · Quality Work. Hone…\"",
+              "selector": "div.wrap > div.foot-bottom > span.lic"
+            }
+          ],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "2 text element(s) not measurable (over svg ×1, over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 242,
+          "notMeasurable": 4
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                390
+              ],
+              "message": "2 competing primary calls to action in the first viewport: \"SCHEDULE SERVICE\" (book), \"CALL\" (call)",
+              "selector": "div.in > div.cta > button.btn.btn-solid"
+            }
+          ],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"SCHEDULE SERVICE\", \"BOOK ONLINE\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "\"(310) 617-9503\" is shown but not a link; must link to tel:+13106179503: \"Call (310) 617-9503\"",
+              "selector": "div.two-col > div.callout.in > button.btn"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "response time figure \"24/7\" in page text: \"24/7 response\"",
+              "selector": "div.rel-grid.in > a.rel > span"
+            }
+          ],
+          "notes": []
+        }
+      ]
+    },
+    {
+      "path": "services/water-softeners.html",
+      "items": [
+        {
+          "id": 1,
+          "name": "Colours match the brief tokens",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 2,
+          "name": "Fraunces headings and Inter body, per the type scale",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 3,
+          "name": "Contrast meets WCAG AA",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 2.40:1, needs 4.5:1 (#8ea3c4 at 45% on #050d1c, 11px) ×2: \"/\"",
+              "selector": "div.in > div.crumbs > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"© Nassim’s Plumbing LLC. All rights res…\"",
+              "selector": "div.wrap > div.foot-bottom > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"2026\"",
+              "selector": "div.foot-bottom > span > span"
+            },
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "contrast 4.12:1, needs 4.5:1 (#8ea3c4 at 70% on #081426, 12px): \"CA Lic. No 1155035 · Quality Work. Hone…\"",
+              "selector": "div.wrap > div.foot-bottom > span.lic"
+            }
+          ],
+          "notes": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "2 text element(s) not measurable (over svg ×1, over canvas ×1): neither passed nor failed"
+            }
+          ],
+          "measured": 242,
+          "notMeasurable": 4
+        },
+        {
+          "id": 4,
+          "name": "No clipped or overflowing text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 5,
+          "name": "Logo per the brief",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 6,
+          "name": "Consistent spacing",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 7,
+          "name": "One clear call to action above the fold",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                390
+              ],
+              "message": "2 competing primary calls to action in the first viewport: \"SCHEDULE SERVICE\" (book), \"CALL\" (call)",
+              "selector": "div.in > div.cta > button.btn.btn-solid"
+            }
+          ],
+          "notes": [
+            {
+              "widths": [
+                1440
+              ],
+              "message": "primary call to action: \"BOOK ONLINE\", \"SCHEDULE SERVICE\", \"BOOK ONLINE\" (book)"
+            }
+          ]
+        },
+        {
+          "id": 8,
+          "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+          "status": "fail",
+          "flags": [
+            {
+              "widths": [
+                1440,
+                390
+              ],
+              "message": "\"(310) 617-9503\" is shown but not a link; must link to tel:+13106179503: \"Call (310) 617-9503\"",
+              "selector": "div.two-col > div.callout.in > button.btn"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "id": 9,
+          "name": "Licence number shown as CA Lic. No 1155035",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 10,
+          "name": "No placeholder text",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        },
+        {
+          "id": 11,
+          "name": "No invented figures",
+          "status": "pass",
+          "flags": [],
+          "notes": []
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "itemsTotal": 11,
+    "itemsPassed": 7,
+    "score": "7/11",
+    "pagePassPercent": 71,
+    "perPage": [
+      {
+        "path": "index.html",
+        "itemsPassed": 9,
+        "percent": 82,
+        "failed": [
+          3,
+          11
+        ]
+      },
+      {
+        "path": "services/backflow-prevention.html",
+        "itemsPassed": 8,
+        "percent": 73,
+        "failed": [
+          3,
+          7,
+          8
+        ]
+      },
+      {
+        "path": "services/bathroom-kitchen-remodeling.html",
+        "itemsPassed": 8,
+        "percent": 73,
+        "failed": [
+          3,
+          7,
+          8
+        ]
+      },
+      {
+        "path": "services/boiler-repair.html",
+        "itemsPassed": 8,
+        "percent": 73,
+        "failed": [
+          3,
+          7,
+          8
+        ]
+      },
+      {
+        "path": "services/commercial-plumbing.html",
+        "itemsPassed": 8,
+        "percent": 73,
+        "failed": [
+          3,
+          7,
+          8
+        ]
+      },
+      {
+        "path": "services/drain-cleaning.html",
+        "itemsPassed": 8,
+        "percent": 73,
+        "failed": [
+          3,
+          7,
+          8
+        ]
+      },
+      {
+        "path": "services/emergency-plumbing.html",
+        "itemsPassed": 7,
+        "percent": 64,
+        "failed": [
+          3,
+          7,
+          8,
+          11
+        ]
+      },
+      {
+        "path": "services/garbage-disposal.html",
+        "itemsPassed": 8,
+        "percent": 73,
+        "failed": [
+          3,
+          7,
+          8
+        ]
+      },
+      {
+        "path": "services/gas-line-repair.html",
+        "itemsPassed": 7,
+        "percent": 64,
+        "failed": [
+          3,
+          7,
+          8,
+          11
+        ]
+      },
+      {
+        "path": "services/hydro-jetting.html",
+        "itemsPassed": 8,
+        "percent": 73,
+        "failed": [
+          3,
+          7,
+          8
+        ]
+      },
+      {
+        "path": "services/index.html",
+        "itemsPassed": 9,
+        "percent": 82,
+        "failed": [
+          3,
+          7
+        ]
+      },
+      {
+        "path": "services/repiping.html",
+        "itemsPassed": 8,
+        "percent": 73,
+        "failed": [
+          3,
+          7,
+          8
+        ]
+      },
+      {
+        "path": "services/service-agreements.html",
+        "itemsPassed": 8,
+        "percent": 73,
+        "failed": [
+          3,
+          7,
+          8
+        ]
+      },
+      {
+        "path": "services/sewer-line-repair.html",
+        "itemsPassed": 7,
+        "percent": 64,
+        "failed": [
+          3,
+          7,
+          8,
+          11
+        ]
+      },
+      {
+        "path": "services/shower-installation.html",
+        "itemsPassed": 8,
+        "percent": 73,
+        "failed": [
+          3,
+          7,
+          8
+        ]
+      },
+      {
+        "path": "services/slab-leak-repair.html",
+        "itemsPassed": 7,
+        "percent": 64,
+        "failed": [
+          3,
+          7,
+          8,
+          11
+        ]
+      },
+      {
+        "path": "services/tankless-water-heaters.html",
+        "itemsPassed": 8,
+        "percent": 73,
+        "failed": [
+          3,
+          7,
+          8
+        ]
+      },
+      {
+        "path": "services/toilet-repair.html",
+        "itemsPassed": 8,
+        "percent": 73,
+        "failed": [
+          3,
+          7,
+          8
+        ]
+      },
+      {
+        "path": "services/water-filtration.html",
+        "itemsPassed": 8,
+        "percent": 73,
+        "failed": [
+          3,
+          7,
+          8
+        ]
+      },
+      {
+        "path": "services/water-heaters.html",
+        "itemsPassed": 7,
+        "percent": 64,
+        "failed": [
+          3,
+          7,
+          8,
+          11
+        ]
+      },
+      {
+        "path": "services/water-leak-detection.html",
+        "itemsPassed": 7,
+        "percent": 64,
+        "failed": [
+          3,
+          7,
+          8,
+          11
+        ]
+      },
+      {
+        "path": "services/water-softeners.html",
+        "itemsPassed": 8,
+        "percent": 73,
+        "failed": [
+          3,
+          7,
+          8
+        ]
+      }
+    ],
+    "items": [
+      {
+        "id": 1,
+        "name": "Colours match the brief tokens",
+        "status": "pass",
+        "pagesFailed": []
+      },
+      {
+        "id": 2,
+        "name": "Fraunces headings and Inter body, per the type scale",
+        "status": "pass",
+        "pagesFailed": []
+      },
+      {
+        "id": 3,
+        "name": "Contrast meets WCAG AA",
+        "status": "fail",
+        "pagesFailed": [
+          "index.html",
+          "services/backflow-prevention.html",
+          "services/bathroom-kitchen-remodeling.html",
+          "services/boiler-repair.html",
+          "services/commercial-plumbing.html",
+          "services/drain-cleaning.html",
+          "services/emergency-plumbing.html",
+          "services/garbage-disposal.html",
+          "services/gas-line-repair.html",
+          "services/hydro-jetting.html",
+          "services/index.html",
+          "services/repiping.html",
+          "services/service-agreements.html",
+          "services/sewer-line-repair.html",
+          "services/shower-installation.html",
+          "services/slab-leak-repair.html",
+          "services/tankless-water-heaters.html",
+          "services/toilet-repair.html",
+          "services/water-filtration.html",
+          "services/water-heaters.html",
+          "services/water-leak-detection.html",
+          "services/water-softeners.html"
+        ]
+      },
+      {
+        "id": 4,
+        "name": "No clipped or overflowing text",
+        "status": "pass",
+        "pagesFailed": []
+      },
+      {
+        "id": 5,
+        "name": "Logo per the brief",
+        "status": "pass",
+        "pagesFailed": []
+      },
+      {
+        "id": 6,
+        "name": "Consistent spacing",
+        "status": "pass",
+        "pagesFailed": []
+      },
+      {
+        "id": 7,
+        "name": "One clear call to action above the fold",
+        "status": "fail",
+        "pagesFailed": [
+          "services/backflow-prevention.html",
+          "services/bathroom-kitchen-remodeling.html",
+          "services/boiler-repair.html",
+          "services/commercial-plumbing.html",
+          "services/drain-cleaning.html",
+          "services/emergency-plumbing.html",
+          "services/garbage-disposal.html",
+          "services/gas-line-repair.html",
+          "services/hydro-jetting.html",
+          "services/index.html",
+          "services/repiping.html",
+          "services/service-agreements.html",
+          "services/sewer-line-repair.html",
+          "services/shower-installation.html",
+          "services/slab-leak-repair.html",
+          "services/tankless-water-heaters.html",
+          "services/toilet-repair.html",
+          "services/water-filtration.html",
+          "services/water-heaters.html",
+          "services/water-leak-detection.html",
+          "services/water-softeners.html"
+        ]
+      },
+      {
+        "id": 8,
+        "name": "Phone shown as (310) 617-9503 and linked to tel:+13106179503",
+        "status": "fail",
+        "pagesFailed": [
+          "services/backflow-prevention.html",
+          "services/bathroom-kitchen-remodeling.html",
+          "services/boiler-repair.html",
+          "services/commercial-plumbing.html",
+          "services/drain-cleaning.html",
+          "services/emergency-plumbing.html",
+          "services/garbage-disposal.html",
+          "services/gas-line-repair.html",
+          "services/hydro-jetting.html",
+          "services/repiping.html",
+          "services/service-agreements.html",
+          "services/sewer-line-repair.html",
+          "services/shower-installation.html",
+          "services/slab-leak-repair.html",
+          "services/tankless-water-heaters.html",
+          "services/toilet-repair.html",
+          "services/water-filtration.html",
+          "services/water-heaters.html",
+          "services/water-leak-detection.html",
+          "services/water-softeners.html"
+        ]
+      },
+      {
+        "id": 9,
+        "name": "Licence number shown as CA Lic. No 1155035",
+        "status": "pass",
+        "pagesFailed": []
+      },
+      {
+        "id": 10,
+        "name": "No placeholder text",
+        "status": "pass",
+        "pagesFailed": []
+      },
+      {
+        "id": 11,
+        "name": "No invented figures",
+        "status": "fail",
+        "pagesFailed": [
+          "index.html",
+          "services/emergency-plumbing.html",
+          "services/gas-line-repair.html",
+          "services/sewer-line-repair.html",
+          "services/slab-leak-repair.html",
+          "services/water-heaters.html",
+          "services/water-leak-detection.html"
+        ]
+      }
+    ],
+    "seconds": 68
+  }
+}

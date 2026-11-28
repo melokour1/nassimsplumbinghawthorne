@@ -1,0 +1,135 @@
+{
+ "label": "SAMPLE-BEFORE (fake data, not a real audit)",
+ "date": "2099-01-01",
+ "pages": [
+  {
+   "path": "index.html",
+   "items": [
+    {
+     "id": 1,
+     "label": "Direct answer in the first two sentences",
+     "pass": false
+    },
+    {
+     "id": 2,
+     "label": "Business, service and city named plainly",
+     "pass": true
+    },
+    {
+     "id": 3,
+     "label": "FAQ section with real customer questions",
+     "pass": false
+    },
+    {
+     "id": 4,
+     "label": "FAQ schema",
+     "pass": false
+    },
+    {
+     "id": 5,
+     "label": "No unsourced statistic",
+     "pass": false
+    },
+    {
+     "id": 6,
+     "label": "Visible last-updated date",
+     "pass": false
+    },
+    {
+     "id": 7,
+     "label": "No vague filler",
+     "pass": true
+    }
+   ],
+   "score": 29
+  },
+  {
+   "path": "services/index.html",
+   "items": [
+    {
+     "id": 1,
+     "label": "Direct answer in the first two sentences",
+     "pass": false
+    },
+    {
+     "id": 2,
+     "label": "Business, service and city named plainly",
+     "pass": true
+    },
+    {
+     "id": 3,
+     "label": "FAQ section with real customer questions",
+     "pass": false
+    },
+    {
+     "id": 4,
+     "label": "FAQ schema",
+     "pass": false
+    },
+    {
+     "id": 5,
+     "label": "No unsourced statistic",
+     "pass": false
+    },
+    {
+     "id": 6,
+     "label": "Visible last-updated date",
+     "pass": false
+    },
+    {
+     "id": 7,
+     "label": "No vague filler",
+     "pass": true
+    }
+   ],
+   "score": 29
+  },
+  {
+   "path": "services/sample-service-a.html",
+   "items": [
+    {
+     "id": 1,
+     "label": "Direct answer in the first two sentences",
+     "pass": false
+    },
+    {
+     "id": 2,
+     "label": "Business, service and city named plainly",
+     "pass": true
+    },
+    {
+     "id": 3,
+     "label": "FAQ section with real customer questions",
+     "pass": false
+    },
+    {
+     "id": 4,
+     "label": "FAQ schema",
+     "pass": false
+    },
+    {
+     "id": 5,
+     "label": "No unsourced statistic",
+     "pass": false
+    },
+    {
+     "id": 6,
+     "label": "Visible last-updated date",
+     "pass": false
+    },
+    {
+     "id": 7,
+     "label": "No vague filler",
+     "pass": true
+    }
+   ],
+   "score": 29
+  }
+ ],
+ "summary": {
+  "itemsTotal": 7,
+  "itemsPassed": 1,
+  "score": 14,
+  "averagePageScore": 29
+ }
+}
