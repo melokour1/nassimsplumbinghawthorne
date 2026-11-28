@@ -22,7 +22,7 @@ Read first, every run: `AGENTS.md` (all of it), `brief/design-brief.md`,
 | Service page body | `servicePage()` template; copy in `SERVICES`; grid one-liners in `CARDS`; NAP in `BIZ`; icons in `I` | Edit the table or template, regenerate |
 | `services/index.html` body | `indexPage()` | Edit, regenerate |
 | City pages, `areas/index.html` | `CITIES`, `cityPage()`, `areasIndexPage()`, `areaHead()`, `areaCta()` in the generator | Edit, regenerate |
-| `<head>` of generated pages | written out separately inside `servicePage()`, `indexPage()` and `areaHead()` — there is no shared head function | Make the same change in each one that is flagged |
+| `<head>` of generated pages | `head(o)` in the generator: one helper used by `servicePage()`, `indexPage()` and `areaHead()` (`o.title`, `o.desc`, optional `o.og`, optional `o.jsonld`). `tail(depth)` closes `<main>` and writes the footer, sticky bar and scripts | Edit `head()` for a tag every page needs; edit the caller for one page type's title, description or schema |
 | Home page featured-services grid | `FEATURED` + the `services-grid-root.html` partial | Edit `FEATURED`, regenerate, paste |
 | Home page head, loader, hero markup, services heading, process, stats, service-area block, CTA band | `index.html` itself | Hand edit, that section only |
 | Booking modal and chat markup | built at runtime by `assets/booking.js` / `assets/chat.js` | Not editable. Restyle through `ui.css` if that fixes the flag; otherwise log an open flag |

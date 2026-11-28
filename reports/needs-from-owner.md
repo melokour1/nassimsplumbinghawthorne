@@ -24,9 +24,9 @@ tell us to remove it.
 
 | # | Claim on the site | Where | Unlocks if confirmed |
 | --- | --- | --- | --- |
-| 2a | "15 — Years on the tools" (counter) | `index.html:231` | years in business in pages, schema `foundingDate`, listings |
+| 2a | "15 — Years on the tools" (counter) | was `index.html` stats row (home page, first counter). **Removed 2026-11-28 by site-update** (design-audit `before`, item 11: years in business). The slot now shows "20 — Plumbing services", a count of the service pages in this repo. **Restore when owner confirms** the number of years in business. | years in business in pages, schema `foundingDate`, listings |
 | 2b | "24 — Hour emergency line" (counter), "24/7 response", "Emergency line — call anytime", "Same-day and after-hours response" | `index.html:233,150,346`; `tools/build-services.cjs:48,55,292,436` | stating 24/7 emergency availability in schema hours and in listings |
-| 2c | "100% — Licensed & insured" (counter) and "Insured" in the hero, footer badges and chat | `index.html:113,126,234,298,300,364`; `tools/build-services.cjs:407,409,454` | "insured" in listings and schema; the "100%" figure has no source and should probably go |
+| 2c | "100% — Licensed & insured" (counter) and "Insured" in the hero, footer badges and chat | Counter: was `index.html` stats row (home page, last counter). **Removed 2026-11-28 by site-update** (design-audit `before`, item 11: percentage with no source). The slot now shows "16 — South Bay cities covered", a count of the site's own city list. **Restore when owner confirms** insurance, and without the percentage. The "Insured" wording elsewhere was not flagged and is unchanged: home hero and footer in `index.html`; footer in `tools/build-services.cjs` (`footer()`); chat | "insured" in listings and schema |
 | 2d | "No trip charge for a quote in the service area" | `index.html:278`; `tools/build-services.cjs:647,697` | stating free estimates in listings |
 | 2e | "Flat quotes before we touch a wrench", "Flat quote", "honest pricing, every single time" | `index.html:112-113,219-220,297`; `tools/build-services.cjs:406,666` | pricing approach in listings |
 | 2f | "a same-week slot is usually there for the asking" | `index.html:248` | scheduling claims |
