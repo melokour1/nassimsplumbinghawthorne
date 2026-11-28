@@ -34,7 +34,8 @@ Applies to every page.
 
 The first two sentences of the main content after the H1 say what the page is
 about and who provides it where. The first two sentences are taken from the
-`<p>` paragraphs that follow the H1, in order (headings are skipped). Proxy,
+`<p>` paragraphs that follow the H1, in order (headings are skipped, and so is
+the "Last updated <date>" line of item 6, which is a date stamp). Proxy,
 decided by the script. PASS only if all four hold:
 
 1. They contain the page's topic term: the service name on a service page; the

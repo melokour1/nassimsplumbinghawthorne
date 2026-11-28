@@ -127,34 +127,55 @@ function loadReport(kind, when) {
   const order = [];
   const agg = new Map();
   const perPage = {};
-  const visit = (items, pid) => {
+  // The three audit scripts write:
+  //   pages[].items[]   one result per page and item  -> counted (passes, of pages checked)
+  //   site[]            seo-audit: site-wide checks    -> pass/fail, never counted as a page
+  //   items[] (seo-audit) / summary.items[] (design-audit, geo-audit)
+  //                     the audit's own verdict per item -> decides pass/fail, never counted
+  // Item fields are {id, name, status: pass|fail|na|n/a, flags}. Flags are not read here.
+  const visit = (items, pid, mode) => {
     items.forEach((it, i) => {
       const rawId = it.id ?? it.n ?? it.number ?? i + 1;
       const key = String(rawId);
       const pass = itemPass(it);
       if (!agg.has(key)) {
         order.push(key);
-        agg.set(key, { rawId, label: it.label || it.title || it.name || it.item || it.check || `Item ${key}`, passed: 0, total: 0 });
+        agg.set(key, { rawId, label: it.label || it.title || it.name || it.item || it.check || `Item ${key}`, passed: 0, total: 0, site: null, verdict: null });
       }
       if (pass === null) return;
       const a = agg.get(key);
+      if (mode === 'site') { a.site = pass; return; }
+      if (mode === 'verdict') { a.verdict = pass; return; }
       a.total += 1;
       if (pass) a.passed += 1;
       if (pid) (perPage[pid] = perPage[pid] || {})[key] = pass;
     });
   };
-  (pages || []).forEach(p => visit(itemsOf(p), pageId(p)));
-  if (Array.isArray(report.items)) visit(report.items, null); // site-wide items
+  (pages || []).forEach(p => visit(itemsOf(p), pageId(p), 'count'));
+  if (Array.isArray(report.site)) visit(report.site, null, 'site');
+  if (pages) {
+    const verdicts = Array.isArray(report.items) ? report.items : Array.isArray(s.items) ? s.items : [];
+    visit(verdicts, null, 'verdict');
+  } else if (Array.isArray(report.items)) visit(report.items, null, 'count'); // a flat report: one result per item
+  if (order.every(k => /^\d+$/.test(k))) order.sort((x, y) => Number(x) - Number(y));
   const items = order.map(key => {
     const a = agg.get(key);
+    const counted = a.total > 0;
+    // allPass: the audit's own verdict when it gives one, else worked out from the results read above.
+    const derived = counted ? a.passed === a.total && a.site !== false : a.site;
     return {
       key,
       id: typeof a.rawId === 'number' ? num(a.rawId, source) : txt(a.rawId, source),
       label: txt(a.label, source),
-      passed: num(a.passed, source),
-      total: num(a.total, source)
+      passed: counted ? num(a.passed, source) : null,
+      total: counted ? num(a.total, source) : null,
+      siteWide: !counted && a.site !== null,
+      allPass: a.verdict !== null ? a.verdict : derived
     };
   });
+  if (typeof s.score === 'string' && s.score.trim() !== `${s.itemsPassed}/${s.itemsTotal}`) {
+    warnings.push(`${source}: summary.score is "${s.score}", which is not itemsPassed/itemsTotal; the page shows items passed of items total only.`);
+  }
   return {
     source, found: true,
     label: txt(report.label, source),
@@ -175,17 +196,14 @@ function mergeItems(before, after) {
   const find = (r, k) => (r.items || []).find(i => i.key === k) || null;
   return keys.map(k => {
     const b = find(before, k), a = find(after, k);
-    const full = x => x && x.total.value > 0 && x.passed.value === x.total.value;
+    const measured = x => !!x && typeof x.allPass === 'boolean';
     let status;
-    if (!a || a.total.value === 0) status = L.NOT_MEASURED;
-    else if (full(a)) status = b && b.total.value > 0 && !full(b) ? 'fixed' : 'passing';
+    if (!measured(a)) status = L.NOT_MEASURED;
+    else if (a.allPass) status = measured(b) && !b.allPass ? 'fixed' : 'passing';
     else status = 'open';
-    return {
-      id: (a || b).id, label: (a || b).label,
-      before: b && b.total.value > 0 ? { passed: b.passed, total: b.total } : null,
-      after: a && a.total.value > 0 ? { passed: a.passed, total: a.total } : null,
-      status
-    };
+    // passed/total are null for a site-wide check: it has a pass/fail result, not a page count.
+    const side = x => (measured(x) ? { passed: x.passed, total: x.total, allPass: x.allPass, siteWide: x.siteWide, source: x.label.source } : null);
+    return { id: (a || b).id, label: (a || b).label, before: side(b), after: side(a), status };
   });
 }
 
@@ -250,8 +268,9 @@ function readFlags(audits) {
   for (const kind of ['design', 'seo', 'geo']) {
     for (const it of audits[kind].items) {
       if (it.status !== 'open' || !it.after) continue;
-      const failing = it.after.total.value - it.after.passed.value;
-      flags.push({ audit: kind, id: it.id, label: it.label, failing: num(failing, it.after.total.source), total: it.after.total });
+      // failing is null when no page fails but a site-wide check does (or the item is site-wide only).
+      const failing = it.after.total ? it.after.total.value - it.after.passed.value : 0;
+      flags.push({ audit: kind, id: it.id, label: it.label, failing: failing > 0 ? num(failing, it.after.total.source) : null, total: failing > 0 ? it.after.total : null });
     }
   }
   return flags;
@@ -369,7 +388,8 @@ function main() {
   console.log(`collect: wrote ${file}`);
   for (const k of ['design', 'seo', 'geo']) {
     const a = audits[k];
-    const show = r => (r.found ? `score ${r.score ? r.score.value : L.NOT_MEASURED}` : 'missing');
+    const show = r => (!r.found ? 'missing'
+      : `${r.itemsPassed && r.itemsTotal ? `${r.itemsPassed.value}/${r.itemsTotal.value} items passed` : `items passed ${L.NOT_MEASURED}`}${r.score ? `, score ${r.score.value}` : ''}`);
     console.log(`  ${k.padEnd(6)} before: ${show(a.before)} (${a.before.source}) | after: ${show(a.after)} (${a.after.source})`);
   }
   console.log(`  pages: ${pages ? `${pages.added.length} added, ${pages.changed.length} changed (${pages.source})` : 'none'}; open flags: ${flags.length}; sample: ${sample}`);

@@ -50,7 +50,10 @@ What that means in practice:
   `''` or `https://host` (https, no trailing slash, no path). Any other
   generator (for example one that writes `areas/`) reads it from there and
   never declares its own.
-- While it is empty: audit items 6 (canonical) and 10 (sitemap) stay failing.
+- While it is empty: audit items 6 (canonical), 9 (robots.txt: the audit wants
+  a `Sitemap:` line), 10 (sitemap) and 15 (Open Graph: `og:url`) stay failing
+  on every page, each with the flag `SITE_URL unknown`. That is the expected
+  end state of the loop, not a defect to work round; log the four as open.
   Do not "fix" them with a relative canonical, a placeholder domain or a
   `*.vercel.app` address. If a stale `sitemap.xml` exists, the generator
   deletes it.
@@ -91,10 +94,10 @@ What that means in practice:
 
    | Item | Where the fix belongs |
    | --- | --- |
-   | 1 title, 2 meta description (generated pages) | `tools/build-services.cjs`: add `title` and `desc` fields per row of `SERVICES` and use them in the head template of `servicePage()`; the fixed strings in `indexPage()`. Today's template (`<name> in the South Bay, CA \| Nassim's Plumbing`) runs past 60 characters for the longer names, and the description is `lede.slice(0,155)`, which cuts mid-word: replace both with written values, do not just shorten the slice. |
+   | 1 title, 2 meta description (generated pages) | `tools/build-services.cjs`: add `title` and `desc` fields per row of `SERVICES` and use them in the head template of `servicePage()`; the fixed strings in `indexPage()`. Today's template (`<name> in the South Bay, CA \| Nassim's Plumbing`) runs past 60 characters for the longer names, and the description is `lede.slice(0,155)`, which cuts mid-word: replace both with written values, do not just shorten the slice. Add the field only to the rows the audit flags and let the template fall back to today's pattern for the rest (`${svc.title \|\| plain + ' in the South Bay, CA'}`), so unflagged pages come out byte-identical. The template appends ` \| Nassim's Plumbing` (20 characters), which leaves 40 for the written part. Write `&amp;` for an ampersand in a `title` field. |
    | 1, 2 (`index.html`) | Hand edit of the `<title>` and `<meta name="description">` lines in the `index.html` head. |
    | 1, 2 (city pages) | The data table of the generator that writes `areas/<slug>.html`. |
-   | 3 one H1, 4 heading order | The page template in the generator. The footer's `h4` headings come from `footer()`; if they are what breaks the order, fix `footer()`, re-run, and paste `tools/footer-root.html` over the footer block in `index.html` (README partial rule). Keep the class names and the look; if the fix would change the rendered design, log it as open instead. `index.html` body headings: hand edit, never the hero `<h1>`. |
+   | 3 one H1, 4 heading order | The page template in the generator. The footer's `h4` headings come from `footer()`; if they are what breaks the order, fix `footer()`, re-run, and paste `tools/footer-root.html` over the footer block in `index.html` (README partial rule). Keep the class names and the look; if the fix would change the rendered design, log it as open instead. Tested 2026-11-28: turning the footer `<h4>` into `<h3>` (with the `.foot-tg h4` rules in `assets/site.css` renamed to match) clears this item on every page but makes design-audit item 2 fail on every page ("heading text is set in Inter, brief says Fraunces"), because the brief records the footer label as `.foot-tg h4`. Do not make that change on your own: log item 4 as open with that reason, for the orchestrator to settle together with the brief. The `<h3>` cards directly under the `<h1>` on `services/index.html` are a second, separate flag (`indexPage()`). `index.html` body headings: hand edit, never the hero `<h1>`. |
    | 5 image alt | `nav()` / `footer()` / page templates in the generator, then paste the changed partial into `index.html`. Alt text for the logo is the business name (`Nassim's Plumbing` / `Nassim's Plumbing LLC`), nothing added. |
    | 6 canonical | Generator head template, emitted only when `SITE_URL !== ''`, as `SITE_URL + '/' + <the page's path exactly as the site links to it>` (home page: `SITE_URL + '/'`). `index.html`: the `seo:head` block (step 6). Empty `SITE_URL`: leave failing. |
    | 7 Plumber schema | `index.html` JSON-LD, by hand or through the optional `seo:plumber` block (step 6). `name` `Nassim's Plumbing LLC` (straight apostrophe), `telephone` `+13106179503`, address parts exactly as `AGENTS.md` section 1. Remove any rating, review or hours key. `url` only when `SITE_URL` is set. |
@@ -105,7 +108,7 @@ What that means in practice:
    | 12 service ↔ city links | In the generators: service pages link to city pages `../areas/<slug>.html`, city pages link to `../services/<slug>.html`, driven by the data tables (2 to 4 city links per service page, plain anchors such as "Drain cleaning in Hawthorne, CA"). Only cities in `AGENTS.md` section 2, only pages that exist. If there are no city pages yet, log the item as open: creating them is `site-update`'s job. |
    | 13 broken internal links | The template or data row that produces the link (`rel` slugs, `nav()`, `footer()`); in `index.html`, the pasted partial or a hand edit outside the hero. |
    | 14 viewport | Head template in the generator; `index.html` head by hand. |
-   | 15 Open Graph | Head templates in the generator (`servicePage()` has three tags; `indexPage()` has none): `og:title`, `og:description`, `og:type`, and `og:image` / `og:url` under the SITE_URL rule. `index.html`: its head, with `og:image` / `og:url` inside the `seo:head` block. Do not reuse `svc.short` where it carries an unverified claim (for example "24/7 response"). |
+   | 15 Open Graph | Head templates in the generator (`servicePage()` has three tags; `indexPage()` has none): `og:title`, `og:description`, `og:type`, and `og:image` / `og:url` under the SITE_URL rule: while `SITE_URL` is empty emit a relative `og:image` (`../assets/logo.png`; the audit then only needs it non-empty) and no `og:url`; when it is set emit `SITE_URL + '/assets/logo.png'` and `og:url`. One helper that returns the canonical, `og:url` and `og:image` lines for a page path keeps the head templates (`servicePage()`, `indexPage()`, `areaHead()`) the same. `index.html`: its head, with `og:image` / `og:url` inside the `seo:head` block. Do not reuse `svc.short` where it carries an unverified claim (for example "24/7 response"). |
    | 16 page weight | Add `width`, `height` and `loading="lazy"` (not on above-the-fold images) to `img` tags in `nav()` / `footer()` and paste the partials. `assets/logo.png` (900 × 720, shown at 144 × 115 px) may be resized or re-encoded only if the result is visually unchanged at every rendered size in `brief/design-brief.md` section 5 and the transparent background is kept, using tools already installed; there is no image library in this repo and none may be added without a devDependency decision by the orchestrator. If that cannot be shown, leave the file and log item 16 as open. |
 
    Titles and descriptions: follow the keyword pattern in `AGENTS.md`
@@ -133,7 +136,10 @@ What that means in practice:
       `url` in step with `BIZ` and `SITE_URL`, keeps every other key as it
       is, and removes rating, review and hours keys.
    c. Run `node .claude/skills/seo-apply-fixes/scripts/sync-index-head.cjs --root . --check`
-      and then the same without `--check`.
+      and then the same without `--check`. `--check` exits 3 and prints
+      "would change" when the block is out of date (that is the normal first
+      result), 0 when in sync, 1 on a refusal. It refuses until step 4 has put
+      `SITE_URL` in the generator, so do step 4 first.
    The script never inserts markers and never executes the generator. It
    refuses, changing nothing, when the markers are missing or duplicated or
    outside `<head>`, when a tag it owns also exists outside its block, when
@@ -144,7 +150,12 @@ What that means in practice:
 7. **Rebuild and self-check the build (not a grade).**
    `node tools/build-services.cjs`, then paste any changed `tools/*-root.html`
    partial over its block in `index.html` (top bar, nav, featured grid, footer,
-   sticky bar, scripts), then run the sync script. Run `git status --short` and
+   sticky bar, scripts), then run the sync script. Paste with
+   `node .claude/skills/site-update/scripts/paste-partials.cjs --root .` (dry
+   run, then `--write`): it finds the blocks by marker and refuses to touch
+   the hero code. Run the generator twice; the second run must change nothing.
+   site-update's `check-diff-scope.cjs` lists `robots.txt` and `sitemap.xml`
+   as out of scope unless run with `--allow robots.txt,sitemap.xml`. Run `git status --short` and
    `git diff --stat`: every changed file must be one you meant to change, and
    none of the do-not-touch paths may appear. Go through `checklist.md`.
 

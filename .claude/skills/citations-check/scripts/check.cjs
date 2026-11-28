@@ -482,7 +482,10 @@ function scoreDraft(file, facts, judgment) {
     5: item5(d, facts, comparedWith), 6: item6(d, facts), 7: item7(d, dir),
   };
   const key = d.directory + '/' + d.writer + '-r' + d.round;
-  const j = (judgment && judgment[key]) || [];
+  // a draft the judgment file does not list was not read aloud: "not recorded", never "pass"
+  const recorded = !!judgment && Object.prototype.hasOwnProperty.call(judgment, key);
+  if (recorded && !Array.isArray(judgment[key])) die('--judgment: the value for "' + key + '" must be a list of flags (an empty list for a pass)');
+  const j = recorded ? judgment[key] : [];
   for (const f of j) flagsById[4].push('Read-aloud test (auditor): ' + f);
   const items = ITEMS.map((it) => ({ id: it.id, name: it.name, status: flagsById[it.id].length ? 'fail' : 'pass', flags: flagsById[it.id] }));
   let score = 10;
@@ -493,7 +496,7 @@ function scoreDraft(file, facts, judgment) {
   return {
     directory: d.directory, writer: d.writer, round: d.round, score, pass: score >= PASS_AT, items,
     draft: path.relative(REPO, path.resolve(file)).replace(/\\/g, '/'),
-    gatesFailed: gateFailed, comparedWith, readAloudJudgment: j.length ? 'fail' : (judgment ? 'pass' : 'not recorded'),
+    gatesFailed: gateFailed, comparedWith, readAloudJudgment: j.length ? 'fail' : (recorded ? 'pass' : 'not recorded'),
   };
 }
 
@@ -585,6 +588,10 @@ function main() {
       for (const f of it.flags) console.log('       - ' + f);
     }
     console.log('Report: ' + rel + '/' + r.directory + '/' + r.writer + '-r' + r.round + '.{json,md}');
+  }
+  if (judgment) {
+    const unread = results.filter((r) => r.readAloudJudgment === 'not recorded').map((r) => r.directory + '/' + r.writer + '-r' + r.round);
+    if (unread.length) console.log('\nRead-aloud judgment not recorded for: ' + unread.join(', ') + ' (add each key to the --judgment file; an empty list is a pass)');
   }
   process.exit(results.every((r) => r.pass) ? 0 : 1);
 }

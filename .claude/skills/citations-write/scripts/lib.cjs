@@ -115,6 +115,9 @@ function readFacts(agentsPath) {
   facts.hours_lines = hm ? [hm[1], hm[2]] : [];
   if (!hm) missing.push('hours wording');
 
+  // AGENTS.md section 2 heading "### Email — NONE": no contact email exists.
+  facts.email_none = /^###\s+Email\s+—\s+NONE/m.test(md);
+
   if (missing.length) fail('Could not read these facts from ' + agentsPath + ': ' + missing.join(', ') + '. Fix AGENTS.md or the parser; never type the values by hand.');
   return facts;
 }
@@ -283,7 +286,7 @@ function readScore(file) {
     flags.push((id != null ? '[' + id + '] ' : '') + t);
   };
   for (const it of Array.isArray(j.items) ? j.items : []) push(it.flags, it.id != null ? it.id : it.item);
-  return { score: j.score, flags };
+  return { score: j.score, flags, draftSha256: typeof j.draftSha256 === 'string' ? j.draftSha256 : null };
 }
 
 module.exports = {

@@ -25,7 +25,8 @@ function load(label) {
   if (!fs.existsSync(p)) { console.error('before-after: missing ' + p); process.exit(2); }
   return JSON.parse(fs.readFileSync(p, 'utf8'));
 }
-const passed = it => it.status === true || /^pass/i.test(String(it.status));
+/* "n/a" (item does not apply to that page type) is not a failure and not an open flag. */
+const passed = it => it.status === true || /^(pass|n\/?a)/i.test(String(it.status));
 const failing = pg => (pg && pg.items ? pg.items.filter(it => !passed(it)).map(it => it.id) : []);
 const val = v => (v === undefined || v === null ? '-' : String(v));
 

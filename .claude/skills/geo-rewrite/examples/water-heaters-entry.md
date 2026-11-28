@@ -56,7 +56,9 @@ Straight after the H1 (first two sentences on the page):
 <p class="lede">…existing lede, unchanged…</p>
 ```
 
-The visible FAQ section (existing `.band` / `.sec` / `.prose` styles, no new CSS):
+The visible FAQ section (existing `.band` / `.sec` / `.prose` styles, no new
+CSS), rendered as the last band inside `<main>`, after the closing CTA band,
+so nothing but `</main>` follows the last answer:
 
 ```html
 <!-- ##### SECTION: MARKUP / FAQ ##### -->

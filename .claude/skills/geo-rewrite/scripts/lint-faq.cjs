@@ -9,6 +9,12 @@
           [--generator tools/build-services.cjs] [--allow-missing]
           [--max-shared 4]
 
+   --allow-missing is for a round whose audit flagged only some pages or
+   some items: an entry with neither field is skipped, an entry with only
+   `answer` or only `faq` is checked for the field it has, and a generator
+   with no LAST_UPDATED at all is accepted. Whatever is present is still
+   checked in full (a computed LAST_UPDATED still fails).
+
    How the tables are read (never by running the generator for real):
      1. If the generator source has a `require.main === module` guard AND
         `module.exports`, it is require()d and SERVICES / CITIES /
@@ -141,12 +147,14 @@ const FIRST_PERSON = /\b(?:we|we're|we'll|we've|we'd|our|ours)\b/i;
 const FIRST_PERSON_US = /\bus\b/; // lowercase only, so "US" the country is fine
 
 /* ----------------------------------------------------------------- checks */
-function lintEntry(kind, e, fails) {
+function lintEntry(kind, e, fails, allowMissing) {
   const id = kind + '/' + (e.slug || e.name || '?');
   const f = msg => fails.push(id + ': ' + msg);
 
   /* direct answer */
-  if (typeof e.answer !== 'string' || !e.answer.trim()) {
+  if (e.answer === undefined && allowMissing) {
+    /* --allow-missing: the audit flagged the FAQ on this page but not the answer */
+  } else if (typeof e.answer !== 'string' || !e.answer.trim()) {
     f('no `answer` (two-sentence direct answer rendered straight after the H1)');
   } else {
     if (/<[a-z/][^>]*>|&[a-z#0-9]+;/i.test(e.answer)) f('answer: contains HTML markup or an entity; write plain text (straight apostrophe), the template escapes it');
@@ -165,6 +173,7 @@ function lintEntry(kind, e, fails) {
   }
 
   /* FAQ */
+  if (e.faq === undefined && allowMissing) return;
   if (!Array.isArray(e.faq)) { f('no `faq` array of {q, a}'); return; }
   if (e.faq.length < 3) f('faq: ' + e.faq.length + ' questions (min 3)');
   if (e.faq.length > 6) f('faq: ' + e.faq.length + ' questions (max 6)');
@@ -211,7 +220,7 @@ function main() {
     const id = kind + '/' + (e.slug || e.name || '?');
     if (args.allowMissing && e.answer === undefined && e.faq === undefined) { skipped.push(id); return; }
     entries++;
-    lintEntry(kind, e, fails);
+    lintEntry(kind, e, fails, args.allowMissing);
 
     (Array.isArray(e.faq) ? e.faq : []).forEach(x => {
       if (!x || typeof x.q !== 'string') return;
@@ -278,7 +287,10 @@ function main() {
 
   /* LAST_UPDATED: a hand-set ISO literal, never build time */
   const lit = loaded.src.match(/\b(?:const|let|var)\s+LAST_UPDATED\s*=\s*(['"])(\d{4}-\d{2}-\d{2})\1/);
-  if (!lit) fails.push('generator: no `const LAST_UPDATED = \'YYYY-MM-DD\'` string literal (it must be set by hand, not computed)');
+  const declared = /\b(?:const|let|var)\s+LAST_UPDATED\b/.test(loaded.src);
+  if (!lit && !declared && args.allowMissing) {
+    /* --allow-missing: the date (audit item 6) is not part of this round */
+  } else if (!lit) fails.push('generator: no `const LAST_UPDATED = \'YYYY-MM-DD\'` string literal (it must be set by hand, not computed)');
   else {
     const d = new Date(lit[2] + 'T00:00:00Z');
     if (isNaN(d.getTime()) || d.toISOString().slice(0, 10) !== lit[2]) fails.push('generator: LAST_UPDATED "' + lit[2] + '" is not a real date');

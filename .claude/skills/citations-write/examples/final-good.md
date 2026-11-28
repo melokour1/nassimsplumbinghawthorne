@@ -133,6 +133,7 @@ CA Lic. No 1155035
 
 - Website — see reports/needs-from-owner.md
 - Hours — see reports/needs-from-owner.md
+- Email — see reports/needs-from-owner.md
 
 ---
 

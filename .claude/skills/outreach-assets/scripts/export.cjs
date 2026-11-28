@@ -12,7 +12,9 @@
  * records whether Fraunces and Inter really loaded.
  *
  * Usage:
- *   node .claude/skills/outreach-assets/scripts/export.cjs [--out <dir>] [--font-timeout <ms>]
+ *   node .claude/skills/outreach-assets/scripts/export.cjs [--out <dir>] [--only <text>] [--font-timeout <ms>]
+ *     --only <text>   export only the assets whose file name contains the text
+ *                     (e.g. --only social); other exports and manifest entries stay
  * Browser: CHROME_PATH, else installed Chrome, else installed Edge.
  */
 const fs = require('fs');
@@ -44,8 +46,19 @@ function describe(file) {
 }
 
 async function main() {
-  const files = L.listAssets(outDir);
-  if (!files.length) throw new Error(`No .html or .svg files in ${outDir}. Run build.cjs first.`);
+  const all = L.listAssets(outDir);
+  if (!all.length) throw new Error(`No .html or .svg files in ${outDir}. Run build.cjs first.`);
+  // --only <text>: export just the assets whose file name contains the text
+  // (for example "social"). The other files keep their exports and their
+  // manifest entries.
+  const only = typeof args.only === 'string' ? args.only : null;
+  const files = only ? all.filter(f => f.includes(only)) : all;
+  if (!files.length) throw new Error(`--only ${only}: no asset file name in ${outDir} contains that text.`);
+  const manifestFile = path.join(outDir, 'export-manifest.json');
+  let kept = [];
+  if (only && fs.existsSync(manifestFile)) {
+    try { kept = JSON.parse(fs.readFileSync(manifestFile, 'utf8')).files.filter(m => all.includes(m.file) && !files.includes(m.file)); } catch (e) { kept = []; }
+  }
   const puppeteer = require('puppeteer-core');
   const pngDir = path.join(outDir, 'png'), pdfDir = path.join(outDir, 'pdf');
   fs.mkdirSync(pngDir, { recursive: true });
@@ -126,8 +139,10 @@ async function main() {
   } finally {
     await browser.close();
   }
-  fs.writeFileSync(path.join(outDir, 'export-manifest.json'), JSON.stringify(manifest, null, 2) + '\n');
-  console.log(`export: ${manifest.files.length} file(s) exported; manifest at ${path.join(outDir, 'export-manifest.json')}`);
+  const exportedNow = manifest.files.length;
+  manifest.files = manifest.files.concat(kept).sort((a, b) => (a.file < b.file ? -1 : a.file > b.file ? 1 : 0));
+  fs.writeFileSync(manifestFile, JSON.stringify(manifest, null, 2) + '\n');
+  console.log(`export: ${exportedNow} file(s) exported${kept.length ? `, ${kept.length} earlier export(s) kept` : ''}; manifest at ${manifestFile}`);
 }
 
 main().catch(e => { console.error(`export: ${e.message}`); process.exit(1); });

@@ -87,8 +87,8 @@ must report `same` for all six.
    | 4 | No clipped or overflowing text | CSS at the flagged width; the copy in `SERVICES` / `CITIES` only when one string is the cause |
    | 5 | Logo per the brief | `nav()` / `footer()` markup, `.brand-chip` / `.foot-brand-card` CSS, then paste |
    | 6 | Consistent spacing | CSS; inline `style` in the generator templates |
-   | 7 | One clear call to action above the fold | the hero block of the flagged page type: `servicePage()`, `indexPage()`, `cityPage()`, `areasIndexPage()`, or the home hero markup |
-   | 8 | Phone shown and linked | `BIZ` and the template that dropped it; an `index.html` own section |
+   | 7 | One clear call to action above the fold | the hero block of the flagged page type: `servicePage()`, `indexPage()`, `cityPage()`, `areasIndexPage()`, or the home hero markup; or `stickyBar()` when the flag is at 390 only. The audit counts every solid-aqua button in the first viewport: the nav "Book online" at 1440, the sticky bar's `.primary` cell at 390, and any `.btn-solid` in a hero. All of them must lead to the same action. Do not put `.primary` on the right-hand sticky cell: the chat launcher sits over it at 390 (`ui.css` sets `.chat-launch` `bottom` twice and the later rule wins), so the audit sees no call to action there |
+   | 8 | Phone shown and linked | `BIZ` and the template that dropped it; an `index.html` own section. Known case: the callout in `servicePage()` ("Not sure which one it is?") opens with `<button class="btn" type="button" data-book>` and closes with `</a>` around `Call ${BIZ.phone}` — replace the opening tag with `<a class="btn" href="tel:${BIZ.tel}">` so the pair matches and the number is a link |
    | 9 | Licence number shown | the template or section named by the selector (`BIZ.lic`; the full form is `CA Lic. No 1155035`) |
    | 10 | No placeholder text | wherever the selector points |
    | 11 | No invented figures | see "Flagged figures and unverified claims" below |
@@ -143,6 +143,15 @@ must report `same` for all six.
 ## Part B — city pages (`areas/`)
 
 Skip to Part C if the task is findings only and the city pages already exist.
+
+Asked for one city only (or a few): steps 8 to 12 are the same, with just
+those `CITIES` entries; the generator code (blocks A to F) goes in once. Link
+only the cities that have a page in step 10. Self-check with
+`check-city-copy.cjs --root . --allow-partial` while the set is incomplete. A
+city page needs two sibling pages to link to, so a lone city fails C7 until
+two of its four neighbours in site order exist: build those too, or hand off
+with C7 and checklist items 14 and 15 recorded as open flags naming the
+missing cities.
 
 7. **Take the city list from `AGENTS.md` §2**, in site order, names exactly as
    written (16 names; "Palos Verdes" as is). Slug = lower case, spaces to
@@ -218,6 +227,10 @@ Skip to Part C if the task is findings only and the city pages already exist.
     `reports/needs-from-owner.md`; `reports/site-update/<label>.md`. Revert
     anything else (`git checkout -- <path>`). A changed generated page with
     no generator change means someone hand-edited it: regenerate.
+    The generator writes LF line endings. On a checkout made with
+    `core.autocrlf=true`, `git status --short` can list every regenerated
+    page as modified while `git diff --stat` shows nothing for it; go by
+    `git diff --stat` and this script, which compare content.
 
 15. **Go through `checklist.md`**, item by item, and record pass/fail for
     each in `reports/site-update/<label>.md`. This is completeness, not a

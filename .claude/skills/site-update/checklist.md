@@ -18,7 +18,7 @@ changed; the rest always apply.
    generated pages through `tools/build-services.cjs`; `index.html` by hand
    only in its own sections.
 4. No file under `services/` or `areas/` was edited by hand: running
-   `node tools/build-services.cjs` again leaves `git status` unchanged.
+   `node tools/build-services.cjs` again leaves `git diff --stat` unchanged.
 5. `check-diff-scope.cjs --root .` exits 0: no change under `api/`,
    `supabase/`, to `admin.html`, `operator.html`, `assets/booking.js` or
    `assets/chat.js`, and the Three.js hero code is byte-identical.

@@ -31,9 +31,14 @@ and CDN script the pages already reference.
 
    Options: `--out <dir>` (reports; default `reports/design-audit/`),
    `--shots <dir>` (screenshots; default `reports/screenshots/<label>/`),
-   `--only <text>` (only pages whose path contains the text),
+   `--only <text>` (one page when the text is its exact path, such as
+   `index.html` or `services/drain-cleaning.html`; otherwise every page whose
+   path contains the text, such as `services/`),
    `--brief <file>`, `--concurrency <1-8>` (default 4). `CHROME_PATH` selects
    the browser.
+
+   When asked to check or re-check one page, use `--only <its path>` and say
+   in the result that the score covers that page only, not the site.
 
 3. Read the exit code: `0` every item passes, `1` at least one item fails,
    `2` the run itself failed (bad arguments, no browser, no pages). On `2`,

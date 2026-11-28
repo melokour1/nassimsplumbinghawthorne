@@ -17,7 +17,9 @@
 
 const fs = require('fs');
 const path = require('path');
+const crypto = require('crypto');
 const L = require('./lib.cjs');
+const STALE_MARGIN_MS = 2000;
 
 const args = L.parseArgs(process.argv, { base: 'value', directories: 'value' });
 const base = path.resolve(args.base || L.DEFAULT_BASE);
@@ -41,7 +43,22 @@ for (const d of dirs) {
       const sc = L.readScore(path.join(base, 'scores', d.slug, id + '.json'));
       if (!sc) { notes.push(id + ' has no score file'); continue; }
       if (sc.error) { notes.push(id + ' score unreadable: ' + sc.error); continue; }
-      const text = fs.readFileSync(path.join(base, 'drafts', d.slug, id + '.md'), 'utf8');
+      const draftFile = path.join(base, 'drafts', d.slug, id + '.md');
+      const text = fs.readFileSync(draftFile, 'utf8');
+      // A score only counts for the text it was given for: a draft saved after
+      // its score file was written is unscored and never reaches a final sheet.
+      // If the score file carries a hash of the draft (draftSha256) that decides;
+      // otherwise the file times do, with a margin so that a copy or a git
+      // checkout (all files written within moments) is not mistaken for an edit.
+      const scoreFile = path.join(base, 'scores', d.slug, id + '.json');
+      const changed = sc.draftSha256
+        ? sc.draftSha256 !== crypto.createHash('sha256').update(fs.readFileSync(draftFile)).digest('hex')
+        : fs.statSync(draftFile).mtimeMs > fs.statSync(scoreFile).mtimeMs + STALE_MARGIN_MS;
+      if (changed) {
+        notes.push(id + ' was changed after it was scored and was skipped — the auditor runs citations-check again (check.cjs --all), then re-run finalize.cjs');
+        allPass = false;
+        continue;
+      }
       if (L.stripComments(text).includes(L.TODO)) { notes.push(id + ' still contains ' + L.TODO + ' and was skipped'); continue; }
       if (!best || sc.score >= best.score) best = { writer: w, round: r, id, score: sc.score, flags: sc.flags, text };
     }
@@ -64,6 +81,7 @@ for (const d of dirs) {
   const sheet = buildSheet(d, chosen, passed);
   fs.writeFileSync(target, sheet.text, 'utf8');
   if (sheet.over.length) allPass = false;
+  sheet.warnings.forEach((w) => notes.push('WARNING: ' + w));
   rows.push({ d, chosen, passed, notes, over: sheet.over, unfilled: sheet.unfilled, other: cands.find((c) => c !== chosen) });
 }
 
@@ -94,7 +112,10 @@ function buildSheet(d, c, passed) {
   const unfilled = [];
   const over = [];
   const out = [];
-  out.push('# ' + d.name + ' — listing ready to paste', '');
+  out.push('# ' + d.name + (passed ? ' — listing ready to paste' : ' — NOT READY TO PASTE (below the pass mark)'), '');
+  if (!passed) {
+    out.push('**Do not paste this sheet.** The best-scoring draft is kept here for the record, but it still has the open flags listed at the end. Resolve them and have the listing re-checked first.', '');
+  }
   out.push('- Directory: ' + d.name + ' (`' + d.slug + '`)');
   out.push('- Chosen draft: writer ' + c.writer.toUpperCase() + ', round ' + c.round + ' (`citations/drafts/' + d.slug + '/' + c.id + '.md`)');
   out.push('- citations-check score: ' + c.score + ' / 10 — ' + (passed ? 'pass' : 'BELOW PASS (best-scoring round kept; open flags are listed at the end)'));
@@ -154,16 +175,33 @@ function buildSheet(d, c, passed) {
     out.push('---', '', 'No field of their own on the ' + d.name + ' form (per directories.json). Kept here for reference; see each note.', '');
     extra.forEach((k) => section(k, 0));
   }
+  // Email is the optional twelfth draft section: logged as unknown, so listed here too.
+  const email = fields.email;
+  if (email != null && (email === '' || /^UNKNOWN\b/.test(email))) {
+    unfilled.push('Email — ' + (email.replace(/^UNKNOWN\s*[—-]\s*/, '') || 'missing from the chosen draft'));
+  }
+  // Where the form has no licence field, the licence has to be in the
+  // description or it is lost when the owner pastes the sheet.
+  const warnings = [];
+  const lic = d.fields.licence;
+  if (lic && lic.label && /stated in the description/i.test(lic.label) && fields.licence && !(fields.long_description || '').includes(fields.licence)) {
+    warnings.push('Licence: the form note says the licence is stated in the description, but the long description does not contain `' + fields.licence + '`. The writer adds it in a revision (SKILL.md step 3.5); it is not retyped by hand.');
+  }
   out.push('## Not filled — needs owner', '');
   if (unfilled.length) unfilled.forEach((u) => out.push('- ' + u)); else out.push('- Nothing: every field above has a value.');
   out.push('');
+  if (warnings.length) {
+    out.push('## Warnings', '');
+    warnings.forEach((w) => out.push('- ' + w));
+    out.push('');
+  }
   if (!passed) {
     out.push('## Open flags (draft is below the pass mark)', '');
     (c.flags.length ? c.flags : ['(no flags listed in the score file)']).forEach((f) => out.push('- ' + f));
     out.push('');
   }
   out.push('---', '', FOOTER, '');
-  return { text: out.join('\n'), over, unfilled };
+  return { text: out.join('\n'), over, unfilled, warnings };
 }
 
 function writeReadme() {

@@ -39,6 +39,7 @@ function parseArgs(argv) {
   for (let i = 2; i < argv.length; i++) {
     const k = argv[i];
     if (!k.startsWith('--')) fail(`Unexpected argument: ${k}`);
+    if (!['--root', '--label', '--out', '--overrides', '--date'].includes(k)) fail(`Unknown option: ${k}`);
     const v = argv[i + 1];
     if (v === undefined || v.startsWith('--')) fail(`Missing value for ${k}`);
     a[k.slice(2)] = v; i++;
@@ -197,7 +198,9 @@ function classify(rel) {
 /* ---------- item 1 ---------- */
 function introSentences(blocks) {
   const h1 = blocks.findIndex((b) => b.tag === 'h1');
-  const after = blocks.slice(h1 + 1).filter((b) => !headingLevel(b.tag));
+  // the "Last updated <date>" line (item 6) is a date stamp, not a sentence of the answer
+  const isDateStamp = (b) => /^(?:last\s+)?updated\b/i.test(norm(b.text).trim()) && words(b.text) <= 8;
+  const after = blocks.slice(h1 + 1).filter((b) => !headingLevel(b.tag) && !isDateStamp(b));
   let cand = after.filter((b) => b.tag === 'p');
   if (!cand.length) cand = after.filter((b) => words(b.text) >= 6);
   const out = [];

@@ -109,6 +109,13 @@ function draft(d, w, facts) {
     if (notes.length) out.push(comment(notes));
     out.push(value, '');
   }
+  // Optional twelfth section (draft-format.md): AGENTS.md says the missing
+  // email is logged as unknown in every citation draft.
+  if (facts.email_none) {
+    out.push('## Email');
+    out.push(comment(['no contact email exists (AGENTS.md section 2): logged as unknown, never guessed. Leave this line as it is.']));
+    out.push(UNKNOWN, '');
+  }
   return out.join('\n');
 }
 

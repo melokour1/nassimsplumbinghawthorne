@@ -81,6 +81,11 @@ a report. This is a CHECK skill:
    how many pages fail it; any overturns and why; the two report paths. Say
    nothing that is not on the checklist.
 
+   When the task is to check or re-check one page: the script has no
+   single-page option. Run the whole audit as in step 3, then report that
+   page's row from the "Pages" table (its score and its seven results) and its
+   flags, plus the site score, and say which is which.
+
 ## Output
 
 `reports/geo-audit/<label>.json`:

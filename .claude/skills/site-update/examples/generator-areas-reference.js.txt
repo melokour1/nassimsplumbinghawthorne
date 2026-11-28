@@ -2,9 +2,11 @@
    Not a script: it uses BIZ, SERVICES, BY_SLUG, I, topbar(), nav(), footer(),
    stickyBar(), scripts() and plate() from the generator, so it only runs there.
    Each block is headed by "//// BLOCK <id> :: <where it goes>".
-   The two CITIES entries are complete examples of good output; what they
-   render to is in lawndale.rendered.md and hawthorne.rendered.md.
-   Tested end to end against a temp copy of the generator on 2026-11-28. */
+   The two CITIES entries are complete examples of good output; what the
+   Lawndale one renders to is in city-example.md.
+   Tested end to end against a temp copy of the generator on 2026-11-28.
+   Every place the phone number is printed in a template is a tel: link
+   (design-audit item 8 fails a page that shows the number as plain text). */
 
 //// BLOCK A :: insert directly after the line `const BY_SLUG = Object.fromEntries(SERVICES.map(s => [s.slug, s]));`
 
@@ -193,7 +195,7 @@ function areaCta(heading){
   <div class="wrap" data-rev>
     <div class="eyebrow" style="justify-content:center">Ready when you are</div>
     <h2>${heading}</h2>
-    <p>Call ${BIZ.phone} or book a visit online. ${BIZ.legal}, CA Lic. No ${BIZ.lic}.</p>
+    <p>Call <a href="tel:${BIZ.tel}">${BIZ.phone}</a> or book a visit online. ${BIZ.legal}, CA Lic. No ${BIZ.lic}.</p>
     <div class="cta-row">
       <button class="btn btn-solid" type="button" data-book>Book a visit</button>
       <a class="btn btn-ghost" href="tel:${BIZ.tel}">Call ${BIZ.phone}</a>

@@ -251,7 +251,10 @@
             "total": {
               "value": 3,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/before.json"
-            }
+            },
+            "allPass": false,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/before.json"
           },
           "after": {
             "passed": {
@@ -261,7 +264,10 @@
             "total": {
               "value": 5,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
-            }
+            },
+            "allPass": true,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
           },
           "status": "fixed"
         },
@@ -282,7 +288,10 @@
             "total": {
               "value": 3,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/before.json"
-            }
+            },
+            "allPass": true,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/before.json"
           },
           "after": {
             "passed": {
@@ -292,7 +301,10 @@
             "total": {
               "value": 5,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
-            }
+            },
+            "allPass": true,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
           },
           "status": "passing"
         },
@@ -313,7 +325,10 @@
             "total": {
               "value": 3,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/before.json"
-            }
+            },
+            "allPass": false,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/before.json"
           },
           "after": {
             "passed": {
@@ -323,7 +338,10 @@
             "total": {
               "value": 5,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
-            }
+            },
+            "allPass": true,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
           },
           "status": "fixed"
         },
@@ -344,7 +362,10 @@
             "total": {
               "value": 3,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/before.json"
-            }
+            },
+            "allPass": false,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/before.json"
           },
           "after": {
             "passed": {
@@ -354,7 +375,10 @@
             "total": {
               "value": 5,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
-            }
+            },
+            "allPass": true,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
           },
           "status": "fixed"
         },
@@ -375,7 +399,10 @@
             "total": {
               "value": 3,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/before.json"
-            }
+            },
+            "allPass": true,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/before.json"
           },
           "after": {
             "passed": {
@@ -385,7 +412,10 @@
             "total": {
               "value": 5,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
-            }
+            },
+            "allPass": true,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
           },
           "status": "passing"
         },
@@ -406,7 +436,10 @@
             "total": {
               "value": 3,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/before.json"
-            }
+            },
+            "allPass": false,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/before.json"
           },
           "after": {
             "passed": {
@@ -416,7 +449,10 @@
             "total": {
               "value": 5,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
-            }
+            },
+            "allPass": true,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
           },
           "status": "fixed"
         },
@@ -437,7 +473,10 @@
             "total": {
               "value": 3,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/before.json"
-            }
+            },
+            "allPass": false,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/before.json"
           },
           "after": {
             "passed": {
@@ -447,7 +486,10 @@
             "total": {
               "value": 5,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
-            }
+            },
+            "allPass": true,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
           },
           "status": "fixed"
         },
@@ -468,7 +510,10 @@
             "total": {
               "value": 3,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/before.json"
-            }
+            },
+            "allPass": true,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/before.json"
           },
           "after": {
             "passed": {
@@ -478,7 +523,10 @@
             "total": {
               "value": 5,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
-            }
+            },
+            "allPass": true,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
           },
           "status": "passing"
         },
@@ -499,7 +547,10 @@
             "total": {
               "value": 3,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/before.json"
-            }
+            },
+            "allPass": true,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/before.json"
           },
           "after": {
             "passed": {
@@ -509,7 +560,10 @@
             "total": {
               "value": 5,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
-            }
+            },
+            "allPass": true,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
           },
           "status": "passing"
         },
@@ -530,7 +584,10 @@
             "total": {
               "value": 3,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/before.json"
-            }
+            },
+            "allPass": true,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/before.json"
           },
           "after": {
             "passed": {
@@ -540,7 +597,10 @@
             "total": {
               "value": 5,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
-            }
+            },
+            "allPass": true,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
           },
           "status": "passing"
         },
@@ -561,7 +621,10 @@
             "total": {
               "value": 3,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/before.json"
-            }
+            },
+            "allPass": false,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/before.json"
           },
           "after": {
             "passed": {
@@ -571,7 +634,10 @@
             "total": {
               "value": 5,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
-            }
+            },
+            "allPass": false,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/design-audit/after.json"
           },
           "status": "open"
         }
@@ -648,7 +714,10 @@
             "total": {
               "value": 3,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
-            }
+            },
+            "allPass": false,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
           },
           "after": {
             "passed": {
@@ -658,7 +727,10 @@
             "total": {
               "value": 5,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
-            }
+            },
+            "allPass": true,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
           },
           "status": "fixed"
         },
@@ -679,7 +751,10 @@
             "total": {
               "value": 3,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
-            }
+            },
+            "allPass": false,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
           },
           "after": {
             "passed": {
@@ -689,7 +764,10 @@
             "total": {
               "value": 5,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
-            }
+            },
+            "allPass": true,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
           },
           "status": "fixed"
         },
@@ -710,7 +788,10 @@
             "total": {
               "value": 3,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
-            }
+            },
+            "allPass": true,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
           },
           "after": {
             "passed": {
@@ -720,7 +801,10 @@
             "total": {
               "value": 5,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
-            }
+            },
+            "allPass": true,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
           },
           "status": "passing"
         },
@@ -741,7 +825,10 @@
             "total": {
               "value": 3,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
-            }
+            },
+            "allPass": false,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
           },
           "after": {
             "passed": {
@@ -751,7 +838,10 @@
             "total": {
               "value": 5,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
-            }
+            },
+            "allPass": true,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
           },
           "status": "fixed"
         },
@@ -772,7 +862,10 @@
             "total": {
               "value": 3,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
-            }
+            },
+            "allPass": true,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
           },
           "after": {
             "passed": {
@@ -782,7 +875,10 @@
             "total": {
               "value": 5,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
-            }
+            },
+            "allPass": true,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
           },
           "status": "passing"
         },
@@ -803,7 +899,10 @@
             "total": {
               "value": 3,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
-            }
+            },
+            "allPass": false,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
           },
           "after": {
             "passed": {
@@ -813,7 +912,10 @@
             "total": {
               "value": 5,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
-            }
+            },
+            "allPass": false,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
           },
           "status": "open"
         },
@@ -834,7 +936,10 @@
             "total": {
               "value": 3,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
-            }
+            },
+            "allPass": true,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
           },
           "after": {
             "passed": {
@@ -844,7 +949,10 @@
             "total": {
               "value": 5,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
-            }
+            },
+            "allPass": true,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
           },
           "status": "passing"
         },
@@ -865,7 +973,10 @@
             "total": {
               "value": 3,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
-            }
+            },
+            "allPass": false,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
           },
           "after": {
             "passed": {
@@ -875,7 +986,10 @@
             "total": {
               "value": 5,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
-            }
+            },
+            "allPass": true,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
           },
           "status": "fixed"
         },
@@ -896,7 +1010,10 @@
             "total": {
               "value": 3,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
-            }
+            },
+            "allPass": false,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
           },
           "after": {
             "passed": {
@@ -906,7 +1023,10 @@
             "total": {
               "value": 5,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
-            }
+            },
+            "allPass": true,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
           },
           "status": "fixed"
         },
@@ -927,7 +1047,10 @@
             "total": {
               "value": 3,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
-            }
+            },
+            "allPass": false,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
           },
           "after": {
             "passed": {
@@ -937,7 +1060,10 @@
             "total": {
               "value": 5,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
-            }
+            },
+            "allPass": false,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
           },
           "status": "open"
         },
@@ -958,7 +1084,10 @@
             "total": {
               "value": 3,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
-            }
+            },
+            "allPass": true,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
           },
           "after": {
             "passed": {
@@ -968,7 +1097,10 @@
             "total": {
               "value": 5,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
-            }
+            },
+            "allPass": true,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
           },
           "status": "passing"
         },
@@ -989,7 +1121,10 @@
             "total": {
               "value": 3,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
-            }
+            },
+            "allPass": false,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
           },
           "after": {
             "passed": {
@@ -999,7 +1134,10 @@
             "total": {
               "value": 5,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
-            }
+            },
+            "allPass": true,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
           },
           "status": "fixed"
         },
@@ -1020,7 +1158,10 @@
             "total": {
               "value": 3,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
-            }
+            },
+            "allPass": true,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
           },
           "after": {
             "passed": {
@@ -1030,7 +1171,10 @@
             "total": {
               "value": 5,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
-            }
+            },
+            "allPass": true,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
           },
           "status": "passing"
         },
@@ -1051,7 +1195,10 @@
             "total": {
               "value": 3,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
-            }
+            },
+            "allPass": true,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
           },
           "after": {
             "passed": {
@@ -1061,7 +1208,10 @@
             "total": {
               "value": 5,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
-            }
+            },
+            "allPass": true,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
           },
           "status": "passing"
         },
@@ -1082,7 +1232,10 @@
             "total": {
               "value": 3,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
-            }
+            },
+            "allPass": false,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
           },
           "after": {
             "passed": {
@@ -1092,7 +1245,10 @@
             "total": {
               "value": 5,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
-            }
+            },
+            "allPass": true,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
           },
           "status": "fixed"
         },
@@ -1113,7 +1269,10 @@
             "total": {
               "value": 3,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
-            }
+            },
+            "allPass": false,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json"
           },
           "after": {
             "passed": {
@@ -1123,7 +1282,10 @@
             "total": {
               "value": 5,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
-            }
+            },
+            "allPass": true,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
           },
           "status": "fixed"
         }
@@ -1206,7 +1368,10 @@
             "total": {
               "value": 3,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/before.json"
-            }
+            },
+            "allPass": false,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/before.json"
           },
           "after": {
             "passed": {
@@ -1216,7 +1381,10 @@
             "total": {
               "value": 5,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/after.json"
-            }
+            },
+            "allPass": true,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/after.json"
           },
           "status": "fixed"
         },
@@ -1237,7 +1405,10 @@
             "total": {
               "value": 3,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/before.json"
-            }
+            },
+            "allPass": true,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/before.json"
           },
           "after": {
             "passed": {
@@ -1247,7 +1418,10 @@
             "total": {
               "value": 5,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/after.json"
-            }
+            },
+            "allPass": true,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/after.json"
           },
           "status": "passing"
         },
@@ -1268,7 +1442,10 @@
             "total": {
               "value": 3,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/before.json"
-            }
+            },
+            "allPass": false,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/before.json"
           },
           "after": {
             "passed": {
@@ -1278,7 +1455,10 @@
             "total": {
               "value": 5,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/after.json"
-            }
+            },
+            "allPass": true,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/after.json"
           },
           "status": "fixed"
         },
@@ -1299,7 +1479,10 @@
             "total": {
               "value": 3,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/before.json"
-            }
+            },
+            "allPass": false,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/before.json"
           },
           "after": {
             "passed": {
@@ -1309,7 +1492,10 @@
             "total": {
               "value": 5,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/after.json"
-            }
+            },
+            "allPass": true,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/after.json"
           },
           "status": "fixed"
         },
@@ -1330,7 +1516,10 @@
             "total": {
               "value": 3,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/before.json"
-            }
+            },
+            "allPass": false,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/before.json"
           },
           "after": {
             "passed": {
@@ -1340,7 +1529,10 @@
             "total": {
               "value": 5,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/after.json"
-            }
+            },
+            "allPass": false,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/after.json"
           },
           "status": "open"
         },
@@ -1361,7 +1553,10 @@
             "total": {
               "value": 3,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/before.json"
-            }
+            },
+            "allPass": false,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/before.json"
           },
           "after": {
             "passed": {
@@ -1371,7 +1566,10 @@
             "total": {
               "value": 5,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/after.json"
-            }
+            },
+            "allPass": true,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/after.json"
           },
           "status": "fixed"
         },
@@ -1392,7 +1590,10 @@
             "total": {
               "value": 3,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/before.json"
-            }
+            },
+            "allPass": true,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/before.json"
           },
           "after": {
             "passed": {
@@ -1402,7 +1603,10 @@
             "total": {
               "value": 5,
               "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/after.json"
-            }
+            },
+            "allPass": true,
+            "siteWide": false,
+            "source": ".claude/skills/outreach-assets/examples/sample-reports/geo-audit/after.json"
           },
           "status": "passing"
         }
@@ -1410,32 +1614,10 @@
     }
   },
   "pages": {
-    "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json, .claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json",
-    "basis": "audit",
-    "added": [
-      {
-        "text": "service-areas/sample-city-a.html",
-        "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json, .claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
-      },
-      {
-        "text": "service-areas/sample-city-b.html",
-        "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json, .claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
-      }
-    ],
-    "changed": [
-      {
-        "text": "index.html",
-        "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json, .claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
-      },
-      {
-        "text": "services/index.html",
-        "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json, .claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
-      },
-      {
-        "text": "services/sample-service-a.html",
-        "source": ".claude/skills/outreach-assets/examples/sample-reports/seo-audit/before.json, .claude/skills/outreach-assets/examples/sample-reports/seo-audit/after.json"
-      }
-    ]
+    "basis": "git",
+    "source": "git diff --name-status origin/main",
+    "added": [],
+    "changed": []
   },
   "flags": [
     {
@@ -1614,116 +1796,9 @@
     }
   ],
   "needs": {
-    "source": "reports/needs-from-owner.md",
-    "found": true,
-    "items": [
-      {
-        "heading": {
-          "text": "Live site URL (the public address of the website)",
-          "source": "reports/needs-from-owner.md"
-        },
-        "missing": {
-          "text": "not found anywhere in the repo (no canonical tag, no og:url, no url in the schema, nothing in README, vercel.json, package.json or api/).",
-          "source": "reports/needs-from-owner.md"
-        },
-        "unlocks": {
-          "text": "canonical tags on every page, sitemap.xml and the sitemap line in robots.txt, og:url and absolute og:image, url in the Plumber schema, the website field in all ten directory listings.",
-          "source": "reports/needs-from-owner.md"
-        }
-      },
-      {
-        "heading": {
-          "text": "Existing claims on the site that are not confirmed",
-          "source": "reports/needs-from-owner.md"
-        },
-        "missing": null,
-        "unlocks": null
-      },
-      {
-        "heading": {
-          "text": "Cities served — confirm the list",
-          "source": "reports/needs-from-owner.md"
-        },
-        "missing": {
-          "text": "your confirmation that all 16 are right, and what \"Palos Verdes\" means (Palos Verdes Estates, Rancho Palos Verdes, or the whole peninsula).",
-          "source": "reports/needs-from-owner.md"
-        },
-        "unlocks": {
-          "text": "final per-city service-area pages and the service-area field in listings.",
-          "source": "reports/needs-from-owner.md"
-        }
-      },
-      {
-        "heading": {
-          "text": "Business hours",
-          "source": "reports/needs-from-owner.md"
-        },
-        "missing": {
-          "text": "opening days and times. The site only says \"Scheduled work — by appointment\" and \"Emergency line — call anytime\".",
-          "source": "reports/needs-from-owner.md"
-        },
-        "unlocks": {
-          "text": "openingHoursSpecification in the schema and the hours field in every directory listing.",
-          "source": "reports/needs-from-owner.md"
-        }
-      },
-      {
-        "heading": {
-          "text": "Contact email",
-          "source": "reports/needs-from-owner.md"
-        },
-        "missing": {
-          "text": "no email address is on the site.",
-          "source": "reports/needs-from-owner.md"
-        },
-        "unlocks": {
-          "text": "the email field in directory listings and schema.",
-          "source": "reports/needs-from-owner.md"
-        }
-      },
-      {
-        "heading": {
-          "text": "Google Business Profile and existing listings",
-          "source": "reports/needs-from-owner.md"
-        },
-        "missing": {
-          "text": "whether a Google Business Profile, Yelp page or any other listing already exists, and their links.",
-          "source": "reports/needs-from-owner.md"
-        },
-        "unlocks": {
-          "text": "sameAs links in schema, a \"find us on Google\" link, updating existing listings instead of creating duplicates.",
-          "source": "reports/needs-from-owner.md"
-        }
-      },
-      {
-        "heading": {
-          "text": "Reviews and testimonials",
-          "source": "reports/needs-from-owner.md"
-        },
-        "missing": {
-          "text": "any real customer reviews you are happy to have quoted, with permission.",
-          "source": "reports/needs-from-owner.md"
-        },
-        "unlocks": {
-          "text": "a testimonials section. (Review schema stays off regardless unless you ask for it.)",
-          "source": "reports/needs-from-owner.md"
-        }
-      },
-      {
-        "heading": {
-          "text": "Years in business, awards, team size, response times, prices",
-          "source": "reports/needs-from-owner.md"
-        },
-        "missing": {
-          "text": "all of them.",
-          "source": "reports/needs-from-owner.md"
-        },
-        "unlocks": {
-          "text": "stating them in pages and listings, each only as you confirm it.",
-          "source": "reports/needs-from-owner.md"
-        }
-      }
-    ]
+    "source": ".claude/skills/outreach-assets/examples/sample-reports/needs-from-owner.md",
+    "found": false,
+    "items": []
   },
   "social": [
     {
@@ -1748,5 +1823,7 @@
       "slug": "water-leak-detection"
     }
   ],
-  "warnings": []
+  "warnings": [
+    ".claude/skills/outreach-assets/examples/sample-reports/needs-from-owner.md not found: the owner list will read \"not available\"."
+  ]
 }

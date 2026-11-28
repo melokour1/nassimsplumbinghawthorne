@@ -40,8 +40,18 @@ What that means here:
 - `reports/seo-audit/before.json` and `after.json`
 - `reports/geo-audit/before.json` and `after.json`
 - `reports/needs-from-owner.md`
-- Report shape: `{label, date, pages:[{path, items:[{id, label, pass}]}],
-  summary:{itemsTotal, itemsPassed, score}}` (geo also `averagePageScore`).
+- Report shape, as the three audit scripts write it: `{label, date,
+  pages:[{path, items:[{id, name, status, flags}]}], summary:{itemsTotal,
+  itemsPassed, score, …}}`. `status` is `pass`, `fail`, `na` or `n/a`.
+  seo-audit adds `site:[…]` (site-wide checks such as robots.txt) and a
+  top-level `items:[…]` with its verdict per item; design-audit and geo-audit
+  keep their verdicts in `summary.items`. `summary.score` is a string
+  (`"14/16"`) in design-audit and seo-audit and a number (percent of items
+  passed) in geo-audit, which also has `averagePageScore`. `collect.cjs` counts
+  page results from `pages` only, takes pass/fail from the audit's own
+  verdicts, shows a site-wide check as "site check: pass/fail", and never
+  reads flag text. The big figure on every score card is items passed /
+  items total.
 - The "before" titles and meta descriptions come from git:
   `git show <before-ref>:<path>`. The default ref is `origin/main`.
 
@@ -70,10 +80,15 @@ What that means here:
    generated HTML and never `data.json`.
 6. Export:
    `node .claude/skills/outreach-assets/scripts/export.cjs`
+   To redo one kind only, rebuild and export just that kind, then run step 7
+   as usual: `build.cjs --only social` then `export.cjs --only social`
+   (`--only` on export matches file names; the other exports are kept).
    It needs Chrome or Edge (`CHROME_PATH` overrides the path) and network
    access to Google Fonts for Fraunces and Inter.
 7. Run the full self-check:
    `node .claude/skills/outreach-assets/scripts/verify.cjs`
+   If check K fails, a figure in `data.json` no longer equals its source
+   report: run step 3 again. Never edit `data.json`.
    If check J says content is outside its page, rebuild with lower list caps
    and export again: `build.cjs --max-flags <n> --max-pages <n> --max-fixed <n>
    --max-needs <n>` (defaults 5, 24, 5, 6). The page then says that more items
@@ -120,7 +135,7 @@ the chain, use a temp folder:
 node .claude/skills/outreach-assets/scripts/collect.cjs --reports .claude/skills/outreach-assets/examples/sample-reports --sample --out <temp dir>
 node .claude/skills/outreach-assets/scripts/build.cjs  --out <temp dir>
 node .claude/skills/outreach-assets/scripts/export.cjs --out <temp dir>
-node .claude/skills/outreach-assets/scripts/verify.cjs --out <temp dir>
+node .claude/skills/outreach-assets/scripts/verify.cjs --out <temp dir> --reports .claude/skills/outreach-assets/examples/sample-reports
 ```
 
 ## Scripts
@@ -129,6 +144,6 @@ node .claude/skills/outreach-assets/scripts/verify.cjs --out <temp dir>
 | --- | --- |
 | `scripts/collect.cjs` | Reads the audit reports, `needs-from-owner.md`, `AGENTS.md` and git; writes `outreach/data.json` with a source on every number |
 | `scripts/build.cjs` | Renders `templates/` from `data.json` only |
-| `scripts/export.cjs` | PNG (social exact size, pages at 2x) and PDF (Letter, backgrounds on); waits for fonts; writes `export-manifest.json` |
+| `scripts/export.cjs` | PNG (social exact size, pages at 2x) and PDF (Letter, backgrounds on); waits for fonts; writes `export-manifest.json`; `--only <text>` exports matching files only |
 | `scripts/verify.cjs` | Build-side self-check, PASS or FAIL per check. Not a grade |
 | `scripts/lib.cjs` | Shared helpers and the fixed wording (figure rule, honest line, banned words) |

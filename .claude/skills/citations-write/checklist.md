@@ -13,7 +13,9 @@ scoring belongs to `citations-check` and the auditor.
    slugs exactly as in `directories.json`.
 3. Every draft has all eleven headings, in order: Business name, Address,
    Phone, Licence, Website, Hours, Primary category, Secondary categories,
-   Short description, Long description, Services.
+   Short description, Long description, Services; and, where the scaffold
+   added it, a twelfth `Email` section that still reads
+   `UNKNOWN — see reports/needs-from-owner.md`.
 4. No draft contains the text `TODO(writer)`.
 5. Business name, Address, Phone and Licence are the scaffold's pasted values,
    unchanged (pasted, not retyped): `Nassim's Plumbing LLC`,
@@ -54,6 +56,7 @@ scoring belongs to `citations-check` and the auditor.
     any draft that stopped at the cap are logged in `reports/PROGRESS.md`.
 19. `finalize.cjs` ran after the last scores were written;
     `citations/final/` holds one `<directory-slug>.md` per directory plus
-    `README.md`, and no sheet shows `OVER LIMIT`.
+    `README.md`, no sheet shows `OVER LIMIT`, and the script reported no draft
+    as "changed after it was scored".
 20. Every final sheet ends with the line saying nothing has been submitted
     anywhere, and nothing was submitted, posted or sent to any directory.

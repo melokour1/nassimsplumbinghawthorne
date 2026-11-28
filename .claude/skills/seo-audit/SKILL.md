@@ -54,6 +54,28 @@ Rules of a check skill, all binding:
    number of failing pages, and the path of the report. Nothing else. The
    fixes belong to `seo-apply-fixes`, run by the builder.
 
+   When the task is to check or re-check one page: still run the whole audit
+   as in step 3 (there is no single-page mode, because titles, descriptions,
+   links and the sitemap are judged against the other pages). Then return that
+   page's own line from the "Pages" table (pass rate, failed items) and its
+   flags from "Flags by page", plus the site score, and say which is which.
+
+## Report shape (JSON)
+
+`reports/seo-audit/<label>.json`:
+
+```
+{ label, date, root, siteUrl, siteUrlSource,
+  pages: [ { path, passPct, passed, applicable, htmlBytes, assetBytes,
+             items: [ { id, name, status: "pass"|"fail", flags: [text] } ] } ],
+  site:  site-level results (items 9, 10, 11, 12),
+  items: [ one entry per checklist item, with id, name and status ],
+  summary: { itemsTotal: 16, itemsPassed, score: "N/16", pagesAudited,
+             averagePagePassPct, budget, heaviest } }
+```
+
+A page's `items` holds only the items that apply to it.
+
 ## What the script reads
 
 - Public pages: every `.html` file under the root, except the folders

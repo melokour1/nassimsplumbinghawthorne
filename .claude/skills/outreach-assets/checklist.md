@@ -6,7 +6,7 @@ with design-audit. The letter in brackets is the `verify.cjs` check that
 covers the item; items marked (look) are checked by eye.
 
 1. `outreach/data.json` exists and was written by `collect.cjs` in this run, not edited by hand. (look)
-2. Every number in `data.json` has a `source` file path. [A]
+2. Every number in `data.json` has a `source` file path, and the headline figures equal the figures in that source report. [A] [K]
 3. Every number shown on every page is in `data.json` with a source. Only the phone, address, ZIP, licence, pixel sizes and dates are exempt. [B]
 4. Every figure has a "Source: …" footnote under it that names its report file. [C]
 5. A figure that is missing from the reports reads "not measured". No number stands in for it. [C] (look)

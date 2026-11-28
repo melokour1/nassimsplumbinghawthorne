@@ -104,7 +104,16 @@ person ("a plumber can…"), not "we" or "our".
 6. Item 4 (FAQPage JSON-LD): render both the visible section and the schema
    from the SAME `faq` array, so they cannot diverge. Add two helpers to the
    generator and call them from the service and city page templates:
-   - `faqSection(entry)`: a band placed after the process steps, using only
+   - `faqSection(entry)`: the LAST band inside `<main>`, after the closing
+     CTA band (in `servicePage()` put `${faqSection(svc)}` directly before
+     `</main>`, with the helper's string ending in one newline so a page with
+     no `faq` comes out byte-identical). Why last: geo-audit reads a FAQ
+     answer as all the text up to the next question or the next `<h2>`, and
+     every other band opens with an `.eyebrow` div, cards or `<h3>` steps
+     before its heading. Tested 2026-11-28: placed after the process steps,
+     item 4 fails with "Schema answer differs from the visible answer"
+     because the last answer swallows the Related band; placed last, items 3
+     and 4 pass. It also keeps `.band` / `.band-navy` alternating. Uses only
      existing classes: `.band.band-navy` > `section.sec#faq` > `.wrap` >
      `.prose[data-rev]` holding `.eyebrow`, one `<h2>`, then one `<h3>` (the
      question) and one `<p>` (the answer) per item. Text goes through one
@@ -124,7 +133,10 @@ person ("a plumber can…"), not "we" or "our".
    returns `<span class="updated">Last updated <time
    datetime="YYYY-MM-DD">Month D, YYYY</time></span>` (month name from a fixed
    array, not from the locale) and put it in the footer's `.foot-bottom` row,
-   so every generated page and `tools/footer-root.html` carry it.
+   so every generated page and `tools/footer-root.html` carry it. This one
+   change touches every page (the footer is shared), and the date takes the
+   `.foot-bottom` text colour, so it shares that row's design-audit contrast
+   result.
 
 8. Items 5 (unsourced statistic) and 7 (vague filler): reword the exact phrase
    the auditor quotes, in the field it lives in (`lede`, `intro`, `includes`,
@@ -138,7 +150,9 @@ person ("a plumber can…"), not "we" or "our".
 
 9. `index.html` (hand-edited): never edit inside the hero block. The date
    arrives by pasting the regenerated `tools/footer-root.html` over the footer
-   block, as `AGENTS.md` §7 describes. Other flagged items are fixed only in
+   block, as `AGENTS.md` §7 describes
+   (`node .claude/skills/site-update/scripts/paste-partials.cjs --root .`,
+   then `--write`; only `footer` may say `differs`). Other flagged items are fixed only in
    the page's own sections outside the hero, and never by repeating a claim
    listed in `AGENTS.md` §4. If an item on `index.html` can only be met by
    changing the hero, leave it and log it as an open flag.
@@ -154,7 +168,9 @@ person ("a plumber can…"), not "we" or "our".
 
     The lint is a build-side check, not a grade. Fix every line it prints
     before regenerating. `--allow-missing` skips entries that have neither
-    field yet (use it only when the audit flagged some pages and not others).
+    field yet, checks an entry with only `answer` or only `faq` for the field
+    it has, and accepts a generator with no `LAST_UPDATED` (use it only when
+    the audit, or the task, covers some pages or some items and not others).
     The second generator run must leave `git status` unchanged from the first.
     Then go through `checklist.md`.
 

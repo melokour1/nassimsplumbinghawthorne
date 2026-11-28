@@ -8,7 +8,7 @@
 
    Usage:
      node .claude/skills/design-audit/scripts/audit.cjs --root <dir> --label <name>
-          [--out <dir>] [--brief <file>] [--shots <dir>] [--only <substr>]
+          [--out <dir>] [--brief <file>] [--shots <dir>] [--only <path|substr>]
           [--concurrency <n>]
 
    Exit code: 0 every item passes, 1 at least one item fails, 2 the run
@@ -952,7 +952,7 @@ function toMarkdown(rep) {
 (async function main() {
   const args = parseArgs(process.argv);
   if (!args.root || !args.label || args.root === 'true' || args.label === 'true') {
-    die('usage: node audit.cjs --root <dir> --label <name> [--out <dir>] [--brief <file>] [--shots <dir>] [--only <substr>] [--concurrency <n>]');
+    die('usage: node audit.cjs --root <dir> --label <name> [--out <dir>] [--brief <file>] [--shots <dir>] [--only <path|substr>] [--concurrency <n>]');
   }
   if (!/^[\w.\-]+$/.test(args.label)) die('--label may only contain letters, digits, dot, dash and underscore');
   const root = path.resolve(args.root);
@@ -969,8 +969,15 @@ function toMarkdown(rep) {
     { name: 'mobile', width: tokens.mobileWidth || 390, height: VIEWPORT_HEIGHT.mobile, mobile: true }
   ];
   let pages = discover(root);
-  if (args.only && args.only !== 'true') pages = pages.filter(p => p.indexOf(args.only) >= 0);
   if (!pages.length) die('no public HTML pages found under ' + root);
+  if (args.only && args.only !== 'true') {
+    // an exact page path selects that one page (so 'index.html' is the home page only);
+    // anything else is a substring filter
+    const want = String(args.only).split('\\').join('/').replace(/^\.\//, '');
+    const exact = pages.filter(p => p === want);
+    pages = exact.length ? exact : pages.filter(p => p.indexOf(want) >= 0);
+    if (!pages.length) die('--only ' + args.only + ' matches no public page under ' + root);
+  }
 
   const exe = findBrowser();
   if (!exe) die('no Chrome or Edge found; set CHROME_PATH');

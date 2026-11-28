@@ -18,9 +18,12 @@
  *   H  PNG sizes: social exact, Letter pages at 2x
  *   I  one-pager PDFs are exactly one page
  *   J  export manifest: fonts loaded, no broken image, nothing clipped
+ *   K  the headline figures in data.json still equal the figures in the
+ *      audit report each one names as its source (catches a hand-edited value)
  *
  * Usage:
- *   node .claude/skills/outreach-assets/scripts/verify.cjs [--out <dir>] [--data <file>] [--no-exports]
+ *   node .claude/skills/outreach-assets/scripts/verify.cjs [--out <dir>] [--data <file>] [--reports <dir>] [--no-exports]
+ *     --reports <dir>  the reports folder collect.cjs was given, when it was not reports/
  * Exit code 0 when every check passes, 1 otherwise.
  */
 const fs = require('fs');
@@ -66,6 +69,34 @@ function main() {
   });
   if (data.figureRule !== L.FIGURE_RULE) aProblems.push('data.json does not carry the figure rule verbatim');
   check('A', 'data.json: every number and text carries a source', aProblems);
+
+  // ---- K: headline figures still equal the figures in their source report
+  const kProblems = [];
+  const sourceBase = typeof args.reports === 'string' ? path.dirname(path.resolve(args.reports)) : L.REPO;
+  for (const kind of Object.keys(data.audits || {})) {
+    for (const when of ['before', 'after']) {
+      const r = data.audits[kind][when];
+      if (!r || !r.found) continue;
+      // collect.cjs writes a source relative to the repo when the report is in the repo,
+      // otherwise relative to the parent of the --reports folder.
+      const file = [path.resolve(L.REPO, r.source), path.resolve(sourceBase, r.source)].find(f => fs.existsSync(f)) || path.resolve(sourceBase, r.source);
+      if (!fs.existsSync(file)) { kProblems.push(`${kind} ${when}: source report ${r.source} not found (pass --reports <dir> if collect.cjs was given one)`); continue; }
+      let rep;
+      try { rep = JSON.parse(fs.readFileSync(file, 'utf8')); } catch (e) { kProblems.push(`${kind} ${when}: ${r.source} is not valid JSON`); continue; }
+      const s = rep.summary || {};
+      const want = {
+        itemsTotal: s.itemsTotal, itemsPassed: s.itemsPassed, score: s.score,
+        averagePageScore: s.averagePageScore ?? rep.averagePageScore,
+        pagesAudited: Array.isArray(rep.pages) ? rep.pages.length : null
+      };
+      for (const [k, v] of Object.entries(want)) {
+        const inReport = typeof v === 'number' && Number.isFinite(v) ? v : null;
+        const inData = r[k] && typeof r[k].value === 'number' ? r[k].value : null;
+        if (inData !== inReport) kProblems.push(`${kind} ${when}: ${k} is ${inData === null ? 'absent' : inData} in data.json but ${inReport === null ? 'not a number' : inReport} in ${r.source} (re-run collect.cjs; never edit data.json)`);
+      }
+    }
+  }
+  check('K', 'headline figures equal the figures in their source report', kProblems);
 
   // exempt strings: phone, address (with ZIP), licence, dates, source paths
   const b = data.business || {};

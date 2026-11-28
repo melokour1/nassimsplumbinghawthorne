@@ -69,6 +69,12 @@ Files in this folder:
    { "yelp/a-r1": [], "angi/b-r1": ["Long description: \"<quoted sentence>\" exists only to carry keywords."] }
    ```
 
+   `<round>` in the file name is the round of the loop being scored (the
+   highest round among the drafts); each key carries its own draft's round.
+   Every draft scored in this run needs a key: a draft that is not listed is
+   reported as "Read-aloud judgment: not recorded", not as a pass, and the
+   scorer prints its name.
+
    Then run step 3 again with `--judgment citations/scores/judgment-r<round>.json`
    added. Each flag in the file fails item 4 for that draft, and the reports
    show the judgment as recorded.

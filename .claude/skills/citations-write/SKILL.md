@@ -34,9 +34,34 @@ state a limit or a category from memory.
 
 A draft has these eleven headings, in this order: Business name, Address,
 Phone, Licence, Website, Hours, Primary category, Secondary categories, Short
-description, Long description, Services. The format is defined by
+description, Long description, Services. While `AGENTS.md` says there is no
+contact email, the scaffold adds a twelfth, `Email`, pre-filled with the
+UNKNOWN line (the format's optional section), so the missing email is logged
+in every draft. The format is defined by
 `.claude/skills/citations-check/draft-format.md`; the scaffold's output follows
 it. See `examples/draft-good.md`.
+
+## Who runs which step
+
+The citation writers have no shell. They do step 1, step 3 and the writing
+half of step 5, and nothing else. The orchestrator (or the `builder`) runs the
+scripts in steps 2, 5 and 7; the `auditor` runs step 4. One full pass, from
+the repo root:
+
+```
+node .claude/skills/citations-write/scripts/scaffold.cjs                      # step 2, once
+#   writers A and B fill their own r1 files (separate contexts)               # step 3
+node .claude/skills/citations-check/scripts/check.cjs --all citations/drafts --out citations/scores   # step 4, auditor
+node .claude/skills/citations-write/scripts/scaffold.cjs --next-round         # step 5: copies failed drafts to the next round, prints the flags
+#   writers revise only their new r<n+1> files, from their own score files    # step 5
+#   repeat the last three lines until --next-round creates 0 files
+node .claude/skills/citations-check/scripts/check.cjs --all citations/drafts --out citations/scores   # last scores, auditor
+node .claude/skills/citations-write/scripts/finalize.cjs                      # step 7
+```
+
+`check.cjs` exits 1 while any draft is below 8; that is a result, not an
+error. The auditor's read-aloud judgment (`--judgment`, citations-check step
+6) is part of step 4.
 
 ## Steps
 
@@ -119,8 +144,21 @@ it. See `examples/draft-good.md`.
    saying nothing has been submitted anywhere. It also writes
    `citations/final/README.md`, an index with the score and chosen writer per
    directory. Exit code 1 means at least one directory has no passing draft,
-   a missing final or a field over its limit; the output names it. See
-   `examples/final-good.md`.
+   a missing final, a field over its limit, or a draft that was changed after
+   it was scored; the output names it. See `examples/final-good.md`.
+   - A draft saved after its score file was written is treated as unscored
+     and skipped: a score only counts for the text it was given for. Have the
+     auditor run `check.cjs --all` again, then re-run `finalize.cjs`. Never
+     edit a draft after its last score.
+   - A sheet built from a draft below 8 (round cap reached) is headed
+     "NOT READY TO PASTE" and lists its open flags. It is kept for the record
+     and is not for pasting.
+   - Each limit marked `unverified` in `directories.json` is repeated beside
+     its character count ("trust the form's own counter"). Leave those
+     warnings in.
+   - A "Warnings" section appears when the form has no licence field and the
+     chosen long description does not contain the licence. Report it; the
+     writer adds it in a revision.
 
 8. Hand over: list the files written, the score and writer per directory, the
    fields left as unknown, and any open flags. Do not submit, post or send

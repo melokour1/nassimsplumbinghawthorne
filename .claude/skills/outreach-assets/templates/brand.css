@@ -122,4 +122,4 @@ ol.needs li span.sub{display:block;color:var(--steel);font-size:10px}
 .canvas .frame{position:absolute;inset:28px;border:1px solid var(--line);border-radius:28px}
 .canvas .sample{position:absolute;top:46px;left:50%;transform:translateX(-50%);margin:0;white-space:nowrap;font-size:17px;padding:9px 24px;z-index:3}
 .pill{display:inline-flex;align-items:center;background:var(--aqua);color:var(--on-aqua);font-weight:700;border-radius:999px;white-space:nowrap}
-.lic{font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--steel);white-space:nowrap}
+.lic{font-weight:700;letter-spacing:.08em;color:var(--steel);white-space:nowrap}

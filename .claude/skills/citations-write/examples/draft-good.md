@@ -82,3 +82,7 @@ Call (310) 617-9503 to book. Scheduled work is by appointment.
 - Water Softeners
 - Commercial Plumbing
 - Service Agreements
+
+## Email
+<!-- no contact email exists (AGENTS.md section 2): logged as unknown, never guessed. Leave this line as it is. -->
+UNKNOWN — see reports/needs-from-owner.md

@@ -71,12 +71,15 @@ function scoreCards(data) {
     const side = (r, cls, label) => `
         <div class="${cls}">
           <span class="k">${label}</span>
-          <b class="v">${fig(r.score)}</b>
-          <span class="s">${isNum(r.itemsPassed) && isNum(r.itemsTotal) ? `${fig(r.itemsPassed)} of ${fig(r.itemsTotal)} items passed` : `items passed: ${NM}`}</span>
+          <b class="v">${isNum(r.itemsPassed) && isNum(r.itemsTotal) ? `${fig(r.itemsPassed)}/${fig(r.itemsTotal)}` : NM}</b>
+          <span class="s">${isNum(r.itemsPassed) && isNum(r.itemsTotal) ? `${fig(r.itemsPassed)} of ${fig(r.itemsTotal)} items passed` : ''}</span>
         </div>`;
+    // The big figure is always items passed / items total, so the three cards read the same way.
+    // A report that also gives a numeric score (geo-audit: percent of items passed) gets its own line.
     const hasAvg = isNum(a.before.averagePageScore) || isNum(a.after.averagePageScore);
-    const extra = hasAvg || kind === 'geo'
-      ? `<p class="extra">Average page score: before ${fig(a.before.averagePageScore)} · after ${fig(a.after.averagePageScore)}</p>` : '';
+    const hasScore = isNum(a.before.score) || isNum(a.after.score);
+    const extra = (hasScore ? `<p class="extra">Report score: before ${fig(a.before.score)} · after ${fig(a.after.score)}</p>` : '') +
+      (hasAvg || kind === 'geo' ? `<p class="extra">Average page score: before ${fig(a.before.averagePageScore)} · after ${fig(a.after.averagePageScore)}</p>` : '');
     return `<article class="card score">
       <h3 class="eyebrow plain">${title} score</h3>
       <div class="ba">${side(a.before, 'before', 'Before')}
@@ -93,7 +96,12 @@ function statusCell(s) {
   if (!STATUS[s]) return NM;
   return `<i class="dot ${s}" aria-hidden="true"></i>${STATUS[s]}`;
 }
-const ratio = x => (x && isNum(x.passed) && isNum(x.total) ? `${fig(x.passed)} of ${fig(x.total)}` : NM);
+// A counted item shows passes of pages checked. A site-wide check has no page count: it shows its result in words.
+const ratio = x => {
+  if (!x) return NM;
+  if (isNum(x.passed) && isNum(x.total)) return `${fig(x.passed)} of ${fig(x.total)}`;
+  return typeof x.allPass === 'boolean' ? (x.allPass ? 'site check: pass' : 'site check: fail') : NM;
+};
 
 function seoTable(data) {
   const a = data.audits.seo;
@@ -146,7 +154,7 @@ function flagsBlock(data) {
   let html = '';
   if (data.flags.length) {
     html += `<ul class="list flags">${data.flags.slice(0, CAP).map(f =>
-      `<li><b>${label(f.audit)}</b> · ${t(f.label)} <span class="sub">fails on ${fig(f.failing)} of ${fig(f.total)} pages checked</span></li>`).join('')}</ul>`;
+      `<li><b>${label(f.audit)}</b> · ${t(f.label)} <span class="sub">${isNum(f.failing) && isNum(f.total) ? `fails on ${fig(f.failing)} of ${fig(f.total)} pages checked` : 'fails a site-wide check'}</span></li>`).join('')}</ul>`;
     if (data.flags.length > CAP) html += `<p class="pagelist" style="color:var(--steel)">More open items are listed in the after reports.</p>`;
   } else if (missing.length < AUDITS.length) {
     html += `<p class="pagelist">No checklist item is failing in the after reports that were found.</p>`;
@@ -173,7 +181,7 @@ function fixedBlock(data) {
   if (!pairs.length) return `<p class="pagelist">Items fixed: ${NM} (a before and an after report are both needed).</p>${srcNote(sources)}`;
   if (!fixed.length) return `<p class="pagelist">No checklist item moved from failing to passing between the before and after reports.</p>${srcNote(sources)}`;
   const li = fixed.slice(0, CAP).map(({ title, it }) =>
-    `<li><b>${title}</b> · ${t(it.label)} <span class="sub">passes before ${ratio(it.before)} · now ${ratio(it.after)} pages checked</span></li>`).join('');
+    `<li><b>${title}</b> · ${t(it.label)} <span class="sub">${it.after && isNum(it.after.total) ? `passes before ${ratio(it.before)} · now ${ratio(it.after)} pages checked` : `before ${ratio(it.before)} · now ${ratio(it.after)}`}</span></li>`).join('');
   const more = fixed.length > CAP ? `<p class="pagelist" style="color:var(--steel)">More fixed items are listed in the after reports.</p>` : '';
   return `<ul class="list">${li}</ul>${more}${srcNote(sources)}`;
 }
