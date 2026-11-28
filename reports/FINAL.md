@@ -190,9 +190,6 @@ Totals: 17 pages added, 22 pages changed (39 pages now).
 - **Contrast cannot be measured over canvas or SVG.** Text over the home
   page's 3D canvas and over SVG art on other pages is neither passed nor
   failed (`reports/design-audit/after.md`, notes). Check it by eye.
-- **`AGENTS.md` is partly out of date**: §5 and §6 still describe 22 public
-  pages and no `areas/` folder, and some line numbers have moved
-  (`reports/site-update/before.md`).
 - **Palos Verdes** page uses the name as the site lists it; which area it
   means is still to be confirmed (needs-from-owner item 3).
 
